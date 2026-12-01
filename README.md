@@ -107,6 +107,14 @@ python3 scripts/validate.py --links   # 可选：HEAD 请求检查所有链接�
 GITHUB_TOKEN=ghp_xxxx python3 scripts/update_metadata.py
 ```
 
+### 每日工具收录（新增内容）
+
+与上面对比：GitHub Actions 只刷新 Star / 更新时间，**不新增工具**。新增条目由本机的 WorkBuddy 定时任务「NasAtlas 每日工具收录」完成，每天 10:15（北京时间）跑一次：发现候选 → HTTP/GitHub 实探验证 → 去重 → 写入 `data/parts/*.json` → 重建 `catalog.json` → 提交推送 → Vercel 自动上线。依赖用户级 skill `~/.workbuddy/skills/nasatlas-daily/`。
+
+完整提示词单独存于 [`docs/daily-prompt.md`](docs/daily-prompt.md)，可脱离定时任务独立执行：
+
+> 读取 `docs/daily-prompt.md`，按里面的提示词完整执行一次 NasAtlas 每日收录。
+
 ## 部署
 
 站点是纯静态文件，任选其一：
