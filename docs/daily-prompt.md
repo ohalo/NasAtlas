@@ -55,4 +55,4 @@
 | `~/.workbuddy/skills/nasatlas-daily/scripts/nasatlas.py` | 六命令 CLI（status/discover/verify/add/commit/check-site） |
 | `~/.workbuddy/skills/nasatlas-daily/references/automation-prompt.md` | 本提示词的 skill 侧副本 |
 
-> 修改提示词时请同步仓库与 skill 两处副本；定时任务本身存的是第三份，改完需要同步更新 automation 的 prompt。
+> **修改收录规则 / 提示词时，一律先改本文件（仓库副本是唯一权威源）**，提交后再依次同步到 `~/.workbuddy/skills/nasatlas-daily/references/automation-prompt.md` 和 automation 自身的 prompt。不要在 skill 副本或 automation 里先改。
