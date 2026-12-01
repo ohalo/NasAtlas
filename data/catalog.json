@@ -5,7 +5,7 @@
     "slogan": "探索你的 NAS、自托管与开源工具",
     "description": "面向 NAS 玩家、开发者与运维工程师的开源工具导航站。收录自托管应用、数据库、存储、缓存、开发框架、中间件与学习资料，一站式找到你需要的全部工具。",
     "repo": "https://github.com/ohalo/NasAtlas",
-    "total": 135,
+    "total": 139,
     "sectionCount": 8,
     "updatedAt": "2026-12-01"
   },
@@ -283,6 +283,23 @@
               ],
               "stars": null,
               "pushedAt": null
+            },
+            {
+              "id": "n8n",
+              "name": "n8n",
+              "desc": "开源工作流自动化平台，用可视化编排把 NAS、云服务与 AI 能力串成自动化流程，可完全自托管。",
+              "github": "n8n-io/n8n",
+              "website": "https://n8n.io/",
+              "docs": "https://docs.n8n.io/",
+              "docker": "docker run -d --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n",
+              "tags": [
+                "Docker部署",
+                "自托管",
+                "进阶"
+              ],
+              "addedAt": "2026-12-01",
+              "stars": 212651,
+              "pushedAt": "2026-11-30T00:00:00Z"
             }
           ]
         },
@@ -361,6 +378,24 @@
               ],
               "stars": null,
               "pushedAt": null
+            },
+            {
+              "id": "memos",
+              "name": "Memos",
+              "desc": "轻量自托管笔记应用，把零散想法按时间线记录，支持 Markdown、标签与多用户，数据完全自主。",
+              "license": "MIT",
+              "github": "usememos/memos",
+              "website": "https://usememos.com/",
+              "docs": "https://www.usememos.com/docs",
+              "docker": "docker run -d --name memos -p 5230:5230 -v ~/.memos:/var/opt/memos neosmemo/memos:stable",
+              "tags": [
+                "Docker部署",
+                "NAS必备",
+                "笔记"
+              ],
+              "addedAt": "2026-12-01",
+              "stars": 64817,
+              "pushedAt": "2026-11-30T00:00:00Z"
             }
           ]
         },
@@ -540,6 +575,24 @@
               ],
               "stars": null,
               "pushedAt": null
+            },
+            {
+              "id": "glance",
+              "name": "Glance",
+              "desc": "自托管个人仪表盘，把 RSS、服务器状态、书签等聚合在一页，用一份 YAML 配置即可搭建专属首页。",
+              "license": "AGPL-3.0",
+              "github": "glanceapp/glance",
+              "website": "https://github.com/glanceapp/glance",
+              "docs": "https://github.com/glanceapp/glance/blob/main/docs/configuration.md",
+              "docker": "docker run -d --name glance -p 8080:8080 -v ./glance.yaml:/app/config.yaml -v ./glance-data:/app/data glanceapp/glance",
+              "tags": [
+                "Docker部署",
+                "自托管",
+                "监控"
+              ],
+              "addedAt": "2026-12-01",
+              "stars": 38437,
+              "pushedAt": "2026-11-30T00:00:00Z"
             }
           ]
         },
@@ -1974,6 +2027,23 @@
               "featured": true,
               "stars": null,
               "pushedAt": null
+            },
+            {
+              "id": "coolify",
+              "name": "Coolify",
+              "desc": "开源自托管 PaaS，一条命令把应用、数据库和静态站点部署到自己的服务器，替代 Vercel 与 Heroku。",
+              "license": "Apache-2.0",
+              "github": "coollabsio/coolify",
+              "website": "https://coolify.io/",
+              "docs": "https://coolify.io/docs/",
+              "tags": [
+                "Docker部署",
+                "自托管",
+                "企业级"
+              ],
+              "addedAt": "2026-12-01",
+              "stars": 67386,
+              "pushedAt": "2026-11-30T00:00:00Z"
             }
           ]
         },

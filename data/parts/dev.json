@@ -18,7 +18,10 @@
             "github": "spring-projects/spring-boot",
             "website": "https://spring.io/projects/spring-boot",
             "docs": "https://docs.spring.io/spring-boot/",
-            "tags": ["企业级", "后端"]
+            "tags": [
+              "企业级",
+              "后端"
+            ]
           },
           {
             "id": "django",
@@ -28,7 +31,10 @@
             "github": "django/django",
             "website": "https://www.djangoproject.com/",
             "docs": "https://docs.djangoproject.com/",
-            "tags": ["后端", "开源免费"]
+            "tags": [
+              "后端",
+              "开源免费"
+            ]
           },
           {
             "id": "fastapi",
@@ -38,7 +44,11 @@
             "github": "fastapi/fastapi",
             "website": "https://fastapi.tiangolo.com/",
             "docs": "https://fastapi.tiangolo.com/",
-            "tags": ["后端", "轻量", "AI相关"],
+            "tags": [
+              "后端",
+              "轻量",
+              "AI相关"
+            ],
             "featured": true
           },
           {
@@ -48,7 +58,11 @@
             "license": "MIT",
             "github": "gogf/gf",
             "website": "https://goframe.org/",
-            "tags": ["国产", "后端", "开源免费"]
+            "tags": [
+              "国产",
+              "后端",
+              "开源免费"
+            ]
           },
           {
             "id": "nestjs",
@@ -58,7 +72,10 @@
             "github": "nestjs/nest",
             "website": "https://nestjs.com/",
             "docs": "https://docs.nestjs.com/",
-            "tags": ["后端", "企业级"]
+            "tags": [
+              "后端",
+              "企业级"
+            ]
           },
           {
             "id": "gin",
@@ -68,7 +85,10 @@
             "github": "gin-gonic/gin",
             "website": "https://gin-gonic.com/",
             "docs": "https://gin-gonic.com/docs/",
-            "tags": ["后端", "轻量"]
+            "tags": [
+              "后端",
+              "轻量"
+            ]
           }
         ]
       },
@@ -84,7 +104,11 @@
             "github": "vuejs/core",
             "website": "https://vuejs.org/",
             "docs": "https://vuejs.org/guide/introduction.html",
-            "tags": ["前端", "开源免费", "国产"],
+            "tags": [
+              "前端",
+              "开源免费",
+              "国产"
+            ],
             "featured": true
           },
           {
@@ -94,7 +118,10 @@
             "license": "MIT",
             "github": "facebook/react",
             "website": "https://react.dev/",
-            "tags": ["前端", "企业级"]
+            "tags": [
+              "前端",
+              "企业级"
+            ]
           },
           {
             "id": "nextjs",
@@ -104,7 +131,11 @@
             "github": "vercel/next.js",
             "website": "https://nextjs.org/",
             "docs": "https://nextjs.org/docs",
-            "tags": ["前端", "后端", "云原生"]
+            "tags": [
+              "前端",
+              "后端",
+              "云原生"
+            ]
           },
           {
             "id": "nuxt",
@@ -114,7 +145,10 @@
             "github": "nuxt/nuxt",
             "website": "https://nuxt.com/",
             "docs": "https://nuxt.com/docs",
-            "tags": ["前端", "后端"]
+            "tags": [
+              "前端",
+              "后端"
+            ]
           },
           {
             "id": "svelte",
@@ -124,7 +158,10 @@
             "github": "sveltejs/svelte",
             "website": "https://svelte.dev/",
             "docs": "https://svelte.dev/docs",
-            "tags": ["前端", "轻量"]
+            "tags": [
+              "前端",
+              "轻量"
+            ]
           }
         ]
       },
@@ -140,7 +177,10 @@
             "github": "flutter/flutter",
             "website": "https://flutter.dev/",
             "docs": "https://docs.flutter.dev/",
-            "tags": ["前端", "开源免费"]
+            "tags": [
+              "前端",
+              "开源免费"
+            ]
           },
           {
             "id": "react-native",
@@ -150,7 +190,10 @@
             "github": "facebook/react-native",
             "website": "https://reactnative.dev/",
             "docs": "https://reactnative.dev/docs/getting-started",
-            "tags": ["前端", "开源免费"]
+            "tags": [
+              "前端",
+              "开源免费"
+            ]
           }
         ]
       },
@@ -166,7 +209,9 @@
             "github": "python/cpython",
             "website": "https://www.python.org/",
             "docs": "https://docs.python.org/",
-            "tags": ["开源免费"]
+            "tags": [
+              "开源免费"
+            ]
           },
           {
             "id": "nodejs",
@@ -175,7 +220,9 @@
             "license": "MIT",
             "github": "nodejs/node",
             "website": "https://nodejs.org/",
-            "tags": ["开源免费"]
+            "tags": [
+              "开源免费"
+            ]
           },
           {
             "id": "go",
@@ -184,7 +231,9 @@
             "license": "BSD-3-Clause",
             "github": "golang/go",
             "website": "https://go.dev/",
-            "tags": ["开源免费"]
+            "tags": [
+              "开源免费"
+            ]
           },
           {
             "id": "rust",
@@ -194,7 +243,9 @@
             "github": "rust-lang/rust",
             "website": "https://www.rust-lang.org/",
             "docs": "https://doc.rust-lang.org/",
-            "tags": ["开源免费"]
+            "tags": [
+              "开源免费"
+            ]
           },
           {
             "id": "deno",
@@ -204,7 +255,10 @@
             "github": "denoland/deno",
             "website": "https://deno.com/",
             "docs": "https://docs.deno.com/",
-            "tags": ["开源免费", "轻量"]
+            "tags": [
+              "开源免费",
+              "轻量"
+            ]
           }
         ]
       }
@@ -230,7 +284,10 @@
             "website": "https://www.docker.com/",
             "docs": "https://docs.docker.com/",
             "docker": "docker run -d --privileged --name dockerd docker:dind",
-            "tags": ["开源免费", "云原生"]
+            "tags": [
+              "开源免费",
+              "云原生"
+            ]
           },
           {
             "id": "docker-compose",
@@ -240,7 +297,10 @@
             "github": "docker/compose",
             "website": "https://docs.docker.com/compose/",
             "docs": "https://docs.docker.com/compose/",
-            "tags": ["Docker部署", "开源免费"]
+            "tags": [
+              "Docker部署",
+              "开源免费"
+            ]
           },
           {
             "id": "portainer",
@@ -251,8 +311,29 @@
             "website": "https://www.portainer.io/",
             "docs": "https://docs.portainer.io/",
             "docker": "docker run -d --name portainer -p 8000:8000 -p 9443:9443 --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce:latest",
-            "tags": ["Docker部署", "自托管", "企业级"],
+            "tags": [
+              "Docker部署",
+              "自托管",
+              "企业级"
+            ],
             "featured": true
+          },
+          {
+            "id": "coolify",
+            "name": "Coolify",
+            "desc": "开源自托管 PaaS，一条命令把应用、数据库和静态站点部署到自己的服务器，替代 Vercel 与 Heroku。",
+            "license": "Apache-2.0",
+            "github": "coollabsio/coolify",
+            "website": "https://coolify.io/",
+            "docs": "https://coolify.io/docs/",
+            "tags": [
+              "Docker部署",
+              "自托管",
+              "企业级"
+            ],
+            "addedAt": "2026-12-01",
+            "stars": 67386,
+            "pushedAt": "2026-11-30T00:00:00Z"
           }
         ]
       },
@@ -268,7 +349,10 @@
             "github": "kubernetes/kubernetes",
             "website": "https://kubernetes.io/",
             "docs": "https://kubernetes.io/docs/",
-            "tags": ["云原生", "企业级"]
+            "tags": [
+              "云原生",
+              "企业级"
+            ]
           },
           {
             "id": "k3s",
@@ -278,7 +362,11 @@
             "github": "k3s-io/k3s",
             "website": "https://k3s.io/",
             "docs": "https://docs.k3s.io/",
-            "tags": ["云原生", "轻量", "自托管"]
+            "tags": [
+              "云原生",
+              "轻量",
+              "自托管"
+            ]
           },
           {
             "id": "nomad",
@@ -287,7 +375,10 @@
             "github": "hashicorp/nomad",
             "website": "https://www.nomadproject.io/",
             "docs": "https://developer.hashicorp.com/nomad/docs",
-            "tags": ["云原生", "企业级"]
+            "tags": [
+              "云原生",
+              "企业级"
+            ]
           }
         ]
       },
@@ -304,7 +395,11 @@
             "website": "https://www.jenkins.io/",
             "docs": "https://www.jenkins.io/doc/",
             "docker": "docker run -d --name jenkins -p 8080:8080 -p 50000:50000 -v jenkins_home:/var/jenkins_home jenkins/jenkins:lts",
-            "tags": ["开源免费", "自托管", "企业级"]
+            "tags": [
+              "开源免费",
+              "自托管",
+              "企业级"
+            ]
           },
           {
             "id": "gitea",
@@ -315,7 +410,11 @@
             "website": "https://gitea.com/",
             "docs": "https://docs.gitea.com/",
             "docker": "docker run -d --name gitea -p 3000:3000 -p 222:22 -v gitea:/data gitea/gitea:latest",
-            "tags": ["自托管", "开源免费", "轻量"]
+            "tags": [
+              "自托管",
+              "开源免费",
+              "轻量"
+            ]
           },
           {
             "id": "gitlab-ci",
@@ -326,7 +425,11 @@
             "website": "https://about.gitlab.com/",
             "docs": "https://docs.gitlab.com/ee/ci/",
             "docker": "docker run -d --name gitlab -p 80:80 -p 443:443 -p 22:22 -v gitlab_config:/etc/gitlab -v gitlab_logs:/var/log/gitlab -v gitlab_data:/var/opt/gitlab gitlab/gitlab-ce:latest",
-            "tags": ["企业级", "自托管", "开源免费"]
+            "tags": [
+              "企业级",
+              "自托管",
+              "开源免费"
+            ]
           },
           {
             "id": "drone",
@@ -335,7 +438,11 @@
             "github": "drone/drone",
             "website": "https://www.drone.io/",
             "docs": "https://docs.drone.io/",
-            "tags": ["自托管", "云原生", "开源免费"]
+            "tags": [
+              "自托管",
+              "云原生",
+              "开源免费"
+            ]
           }
         ]
       },
@@ -352,7 +459,11 @@
             "website": "https://traefik.io/",
             "docs": "https://doc.traefik.io/traefik/",
             "docker": "docker run -d --name traefik -p 80:80 -p 8080:8080 -v /var/run/docker.sock:/var/run/docker.sock traefik:v3.0",
-            "tags": ["Docker部署", "云原生", "自托管"],
+            "tags": [
+              "Docker部署",
+              "云原生",
+              "自托管"
+            ],
             "featured": true
           },
           {
@@ -364,7 +475,10 @@
             "website": "https://caddyserver.com/",
             "docs": "https://caddyserver.com/docs/",
             "docker": "docker run -d --name caddy -p 80:80 -p 443:443 -v caddy_data:/data -v caddy_config:/config caddy:latest",
-            "tags": ["自托管", "轻量"]
+            "tags": [
+              "自托管",
+              "轻量"
+            ]
           },
           {
             "id": "haproxy",
@@ -374,7 +488,10 @@
             "github": "haproxy/haproxy",
             "website": "https://www.haproxy.org/",
             "docs": "https://docs.haproxy.org/",
-            "tags": ["企业级", "轻量"]
+            "tags": [
+              "企业级",
+              "轻量"
+            ]
           }
         ]
       }

@@ -19,7 +19,11 @@
             "website": "https://www.mysql.com/",
             "docs": "https://dev.mysql.com/doc/",
             "docker": "docker run -d --name mysql -e MYSQL_ROOT_PASSWORD=xxx -p 3306:3306 -v mysql-data:/var/lib/mysql mysql:8.0",
-            "tags": ["Docker部署", "开源免费", "企业级"],
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "企业级"
+            ],
             "featured": false
           },
           {
@@ -31,7 +35,11 @@
             "website": "https://www.postgresql.org/",
             "docs": "https://www.postgresql.org/docs/",
             "docker": "docker run -d --name pg -e POSTGRES_PASSWORD=xxx -p 5432:5432 -v pgdata:/var/lib/postgresql/data postgres:16",
-            "tags": ["Docker部署", "开源免费", "企业级"],
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "企业级"
+            ],
             "featured": true
           },
           {
@@ -43,7 +51,10 @@
             "website": "https://mariadb.org/",
             "docs": "https://mariadb.com/kb/en/documentation/",
             "docker": "docker run -d --name mariadb -e MARIADB_ROOT_PASSWORD=xxx -p 3306:3306 -v mariadb-data:/var/lib/mysql mariadb:11",
-            "tags": ["Docker部署", "开源免费"],
+            "tags": [
+              "Docker部署",
+              "开源免费"
+            ],
             "featured": false
           },
           {
@@ -54,7 +65,10 @@
             "github": "sqlite/sqlite",
             "website": "https://www.sqlite.org/",
             "docs": "https://www.sqlite.org/docs.html",
-            "tags": ["开源免费", "轻量"],
+            "tags": [
+              "开源免费",
+              "轻量"
+            ],
             "featured": false
           },
           {
@@ -64,7 +78,9 @@
             "license": "Proprietary",
             "website": "https://www.oracle.com/database/",
             "docs": "https://docs.oracle.com/en/database/",
-            "tags": ["企业级"],
+            "tags": [
+              "企业级"
+            ],
             "featured": false
           }
         ]
@@ -82,7 +98,10 @@
             "website": "https://www.mongodb.com/",
             "docs": "https://www.mongodb.com/docs/",
             "docker": "docker run -d --name mongo -p 27017:27017 -v mongodata:/data/db mongo:7",
-            "tags": ["Docker部署", "企业级"],
+            "tags": [
+              "Docker部署",
+              "企业级"
+            ],
             "featured": false
           },
           {
@@ -94,7 +113,11 @@
             "website": "https://redis.io/",
             "docs": "https://redis.io/docs/",
             "docker": "docker run -d --name redis-db -p 6379:6379 -v redisdata:/data redis:7-alpine",
-            "tags": ["Docker部署", "开源免费", "高性能"],
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "高性能"
+            ],
             "featured": false
           },
           {
@@ -106,7 +129,12 @@
             "website": "https://cassandra.apache.org/",
             "docs": "https://cassandra.apache.org/doc/latest/",
             "docker": "docker run -d --name cassandra -p 9042:9042 -v cassandra-data:/var/lib/cassandra cassandra:5",
-            "tags": ["Docker部署", "开源免费", "分布式", "高性能"],
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "分布式",
+              "高性能"
+            ],
             "featured": false
           },
           {
@@ -118,7 +146,10 @@
             "website": "https://neo4j.com/",
             "docs": "https://neo4j.com/docs/",
             "docker": "docker run -d --name neo4j -e NEO4J_AUTH=neo4j/xxx -p 7474:7474 -p 7687:7687 -v neo4j-data:/data neo4j:5",
-            "tags": ["Docker部署", "企业级"],
+            "tags": [
+              "Docker部署",
+              "企业级"
+            ],
             "featured": false
           }
         ]
@@ -136,7 +167,11 @@
             "website": "https://www.influxdata.com/",
             "docs": "https://docs.influxdata.com/influxdb/v2/",
             "docker": "docker run -d --name influxdb -p 8086:8086 -v influxdb-data:/var/lib/influxdb2 influxdb:2",
-            "tags": ["Docker部署", "开源免费", "高性能"],
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "高性能"
+            ],
             "featured": false
           },
           {
@@ -148,7 +183,10 @@
             "website": "https://www.timescale.com/",
             "docs": "https://docs.timescale.com/",
             "docker": "docker run -d --name timescaledb -e POSTGRES_PASSWORD=xxx -p 5432:5432 -v tsdata:/var/lib/postgresql/data timescale/timescaledb:latest-pg16",
-            "tags": ["Docker部署", "企业级"],
+            "tags": [
+              "Docker部署",
+              "企业级"
+            ],
             "featured": false
           },
           {
@@ -160,7 +198,11 @@
             "website": "https://victoriametrics.com/",
             "docs": "https://docs.victoriametrics.com/",
             "docker": "docker run -d --name victoriametrics -p 8428:8428 -v vmdata:/victoria-metrics-data victoriametrics/victoria-metrics:latest",
-            "tags": ["Docker部署", "开源免费", "高性能"],
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "高性能"
+            ],
             "featured": false
           }
         ]
@@ -178,7 +220,12 @@
             "website": "https://www.pingcap.com/",
             "docs": "https://docs.pingcap.com/tidb/stable",
             "docker": "docker run -d --name tidb -p 4000:4000 pingcap/tidb:latest",
-            "tags": ["Docker部署", "国产", "分布式", "企业级"],
+            "tags": [
+              "Docker部署",
+              "国产",
+              "分布式",
+              "企业级"
+            ],
             "featured": true
           },
           {
@@ -190,7 +237,11 @@
             "website": "https://www.cockroachlabs.com/",
             "docs": "https://www.cockroachlabs.com/docs/stable/",
             "docker": "docker run -d --name cockroach -p 26257:26257 -p 8080:8080 cockroachdb/cockroach:latest start-single-node --insecure",
-            "tags": ["Docker部署", "分布式", "企业级"],
+            "tags": [
+              "Docker部署",
+              "分布式",
+              "企业级"
+            ],
             "featured": false
           }
         ]
@@ -208,7 +259,12 @@
             "website": "https://milvus.io/",
             "docs": "https://milvus.io/docs",
             "docker": "docker run -d --name milvus -p 19530:19530 -p 9091:9091 -v milvus-data:/var/lib/milvus milvusdb/milvus:latest",
-            "tags": ["Docker部署", "开源免费", "AI相关", "分布式"],
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "AI相关",
+              "分布式"
+            ],
             "featured": false
           },
           {
@@ -220,7 +276,11 @@
             "website": "https://www.trychroma.com/",
             "docs": "https://docs.trychroma.com/",
             "docker": "docker run -d --name chroma -p 8000:8000 -v chroma-data:/chroma/chroma chromadb/chroma:latest",
-            "tags": ["Docker部署", "AI相关", "轻量"],
+            "tags": [
+              "Docker部署",
+              "AI相关",
+              "轻量"
+            ],
             "featured": false
           },
           {
@@ -232,7 +292,11 @@
             "website": "https://qdrant.tech/",
             "docs": "https://qdrant.tech/documentation/",
             "docker": "docker run -d --name qdrant -p 6333:6333 -p 6334:6334 -v qdrant-storage:/qdrant/storage qdrant/qdrant:latest",
-            "tags": ["Docker部署", "AI相关", "高性能"],
+            "tags": [
+              "Docker部署",
+              "AI相关",
+              "高性能"
+            ],
             "featured": false
           },
           {
@@ -244,7 +308,11 @@
             "website": "https://weaviate.io/",
             "docs": "https://docs.weaviate.io/",
             "docker": "docker run -d --name weaviate -p 8080:8080 -e AUTHENTICATION_ANONYMOUS_ACCESS_ENABLED=true -e PERSISTENCE_DATA_PATH=/var/lib/weaviate -v weaviate-data:/var/lib/weaviate semitechnologies/weaviate:latest",
-            "tags": ["Docker部署", "AI相关", "企业级"],
+            "tags": [
+              "Docker部署",
+              "AI相关",
+              "企业级"
+            ],
             "featured": false
           }
         ]
@@ -271,7 +339,12 @@
             "website": "https://min.io/",
             "docs": "https://min.io/docs/minio/linux/index.html",
             "docker": "docker run -d --name minio -e MINIO_ROOT_USER=admin -e MINIO_ROOT_PASSWORD=xxx -p 9000:9000 -p 9001:9001 -v minio-data:/data minio/minio:latest server /data --console-address :9001",
-            "tags": ["Docker部署", "自托管", "高性能", "企业级"],
+            "tags": [
+              "Docker部署",
+              "自托管",
+              "高性能",
+              "企业级"
+            ],
             "featured": true
           },
           {
@@ -283,7 +356,12 @@
             "website": "https://ceph.io/",
             "docs": "https://docs.ceph.com/",
             "docker": "docker run -d --name ceph -p 6789:6789 ceph/ceph:latest",
-            "tags": ["Docker部署", "开源免费", "分布式", "企业级"],
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "分布式",
+              "企业级"
+            ],
             "featured": false
           },
           {
@@ -294,7 +372,12 @@
             "github": "seaweedfs/seaweedfs",
             "docs": "https://github.com/seaweedfs/seaweedfs/wiki",
             "docker": "docker run -d --name seaweedfs -p 9333:9333 -p 8080:8080 -v seaweed-data:/data chrislusf/seaweedfs:latest server -dir=/data",
-            "tags": ["Docker部署", "开源免费", "分布式", "轻量"],
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "分布式",
+              "轻量"
+            ],
             "featured": false
           }
         ]
@@ -311,7 +394,11 @@
             "github": "juicedata/juicefs",
             "website": "https://juicefs.com/",
             "docs": "https://juicefs.com/docs/community/introduction/",
-            "tags": ["开源免费", "分布式", "进阶"],
+            "tags": [
+              "开源免费",
+              "分布式",
+              "进阶"
+            ],
             "featured": false
           },
           {
@@ -320,7 +407,12 @@
             "desc": "国产轻量分布式文件存储，按文件 ID 直接访问，适合图片与视频",
             "license": "GPL-3.0",
             "github": "happyfish100/fastdfs",
-            "tags": ["国产", "开源免费", "分布式", "轻量"],
+            "tags": [
+              "国产",
+              "开源免费",
+              "分布式",
+              "轻量"
+            ],
             "featured": false
           },
           {
@@ -332,7 +424,11 @@
             "website": "https://nextcloud.com/",
             "docs": "https://docs.nextcloud.com/",
             "docker": "docker run -d --name nextcloud -p 8080:80 -v nextcloud-data:/var/www/html nextcloud:latest",
-            "tags": ["Docker部署", "自托管", "企业级"],
+            "tags": [
+              "Docker部署",
+              "自托管",
+              "企业级"
+            ],
             "featured": true
           }
         ]
@@ -349,7 +445,11 @@
             "github": "openzfs/zfs",
             "website": "https://openzfs.org/",
             "docs": "https://openzfs.github.io/openzfs-docs/",
-            "tags": ["开源免费", "企业级", "进阶"],
+            "tags": [
+              "开源免费",
+              "企业级",
+              "进阶"
+            ],
             "featured": false
           },
           {
@@ -360,7 +460,11 @@
             "github": "gluster/glusterfs",
             "website": "https://www.gluster.org/",
             "docs": "https://docs.gluster.org/en/latest/",
-            "tags": ["开源免费", "分布式", "进阶"],
+            "tags": [
+              "开源免费",
+              "分布式",
+              "进阶"
+            ],
             "featured": false
           },
           {
@@ -370,7 +474,10 @@
             "license": "GPL-2.0",
             "github": "btrfs/linux-btrfs",
             "docs": "https://btrfs.readthedocs.io/en/latest/",
-            "tags": ["开源免费", "进阶"],
+            "tags": [
+              "开源免费",
+              "进阶"
+            ],
             "featured": false
           }
         ]
@@ -397,7 +504,11 @@
             "website": "https://redis.io/",
             "docs": "https://redis.io/docs/",
             "docker": "docker run -d --name redis -p 6379:6379 -v redis-data:/data redis:7-alpine",
-            "tags": ["Docker部署", "开源免费", "高性能"],
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "高性能"
+            ],
             "featured": true
           },
           {
@@ -409,7 +520,11 @@
             "website": "https://memcached.org/",
             "docs": "https://github.com/memcached/memcached/wiki",
             "docker": "docker run -d --name memcached -p 11211:11211 memcached:latest",
-            "tags": ["Docker部署", "开源免费", "轻量"],
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "轻量"
+            ],
             "featured": false
           },
           {
@@ -420,7 +535,11 @@
             "github": "SnapChat/KeyDB",
             "docs": "https://docs.keydb.dev/",
             "docker": "docker run -d --name keydb -p 6379:6379 -v keydb-data:/data eqalpha/keydb:latest",
-            "tags": ["Docker部署", "开源免费", "高性能"],
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "高性能"
+            ],
             "featured": false
           },
           {
@@ -432,7 +551,10 @@
             "website": "https://www.dragonflydb.io/",
             "docs": "https://www.dragonflydb.io/docs/",
             "docker": "docker run -d --name dragonfly -p 6379:6379 --ulimit memlock=-1 -v dragonfly-data:/data docker.dragonflydb.io/dragonflydb/dragonfly:latest",
-            "tags": ["Docker部署", "高性能"],
+            "tags": [
+              "Docker部署",
+              "高性能"
+            ],
             "featured": true
           }
         ]
@@ -459,7 +581,12 @@
             "website": "https://kafka.apache.org/",
             "docs": "https://kafka.apache.org/documentation/",
             "docker": "docker run -d --name kafka -p 9092:9092 apache/kafka:latest",
-            "tags": ["Docker部署", "开源免费", "分布式", "高性能"],
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "分布式",
+              "高性能"
+            ],
             "featured": true
           },
           {
@@ -471,7 +598,11 @@
             "website": "https://www.rabbitmq.com/",
             "docs": "https://www.rabbitmq.com/docs",
             "docker": "docker run -d --name rabbitmq -p 5672:5672 -p 15672:15672 -v rabbitmq-data:/var/lib/rabbitmq rabbitmq:3-management",
-            "tags": ["Docker部署", "开源免费", "企业级"],
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "企业级"
+            ],
             "featured": false
           },
           {
@@ -483,7 +614,12 @@
             "website": "https://rocketmq.apache.org/",
             "docs": "https://rocketmq.apache.org/docs/",
             "docker": "docker run -d --name rocketmq -p 9876:9876 -v rocketmq-data:/home/rocketmq/store apache/rocketmq:latest",
-            "tags": ["Docker部署", "国产", "分布式", "高性能"],
+            "tags": [
+              "Docker部署",
+              "国产",
+              "分布式",
+              "高性能"
+            ],
             "featured": false
           },
           {
@@ -495,7 +631,12 @@
             "website": "https://nats.io/",
             "docs": "https://docs.nats.io/",
             "docker": "docker run -d --name nats -p 4222:4222 -p 8222:8222 nats:latest -m 8222",
-            "tags": ["Docker部署", "开源免费", "轻量", "高性能"],
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "轻量",
+              "高性能"
+            ],
             "featured": false
           }
         ]
@@ -513,7 +654,11 @@
             "website": "https://konghq.com/",
             "docs": "https://docs.konghq.com/",
             "docker": "docker run -d --name kong -e KONG_DATABASE=off -p 8000:8000 -p 8001:8001 -p 8443:8443 kong:latest",
-            "tags": ["Docker部署", "企业级", "高性能"],
+            "tags": [
+              "Docker部署",
+              "企业级",
+              "高性能"
+            ],
             "featured": false
           },
           {
@@ -525,7 +670,11 @@
             "website": "https://apisix.apache.org/",
             "docs": "https://apisix.apache.org/docs/apisix/getting-started/",
             "docker": "docker run -d --name apisix -p 9080:9080 -p 9180:9180 apache/apisix:latest",
-            "tags": ["Docker部署", "国产", "高性能"],
+            "tags": [
+              "Docker部署",
+              "国产",
+              "高性能"
+            ],
             "featured": true
           },
           {
@@ -535,7 +684,10 @@
             "license": "Apache-2.0",
             "github": "alibaba/higress",
             "website": "https://higress.io/",
-            "tags": ["国产", "企业级"],
+            "tags": [
+              "国产",
+              "企业级"
+            ],
             "featured": false
           }
         ]
@@ -553,7 +705,11 @@
             "website": "https://nacos.io/",
             "docs": "https://nacos.io/docs/latest/",
             "docker": "docker run -d --name nacos -e MODE=standalone -p 8848:8848 -p 9848:9848 nacos/nacos-server:latest",
-            "tags": ["Docker部署", "国产", "企业级"],
+            "tags": [
+              "Docker部署",
+              "国产",
+              "企业级"
+            ],
             "featured": false
           },
           {
@@ -564,7 +720,11 @@
             "website": "https://www.consul.io/",
             "docs": "https://developer.hashicorp.com/consul/docs",
             "docker": "docker run -d --name consul -p 8500:8500 -p 8600:8600/udp hashicorp/consul:latest agent -dev -client=0.0.0.0",
-            "tags": ["Docker部署", "分布式", "企业级"],
+            "tags": [
+              "Docker部署",
+              "分布式",
+              "企业级"
+            ],
             "featured": false
           },
           {
@@ -576,7 +736,11 @@
             "website": "https://etcd.io/",
             "docs": "https://etcd.io/docs/latest/",
             "docker": "docker run -d --name etcd -p 2379:2379 -p 2380:2380 -v etcd-data:/etcd-data quay.io/coreos/etcd:latest",
-            "tags": ["Docker部署", "开源免费", "分布式"],
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "分布式"
+            ],
             "featured": false
           }
         ]
@@ -594,7 +758,11 @@
             "website": "https://www.elastic.co/elasticsearch/",
             "docs": "https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html",
             "docker": "docker run -d --name elasticsearch -e discovery.type=single-node -p 9200:9200 -v es-data:/usr/share/elasticsearch/data docker.elastic.co/elasticsearch/elasticsearch:8.12.0",
-            "tags": ["Docker部署", "企业级", "分布式"],
+            "tags": [
+              "Docker部署",
+              "企业级",
+              "分布式"
+            ],
             "featured": false
           },
           {
@@ -606,7 +774,12 @@
             "website": "https://fluentbit.io/",
             "docs": "https://docs.fluentbit.io/manual",
             "docker": "docker run -d --name fluent-bit -p 2020:2020 -v fluent-bit-config:/fluent-bit/etc fluent/fluent-bit:latest",
-            "tags": ["Docker部署", "开源免费", "轻量", "高性能"],
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "轻量",
+              "高性能"
+            ],
             "featured": false
           }
         ]
