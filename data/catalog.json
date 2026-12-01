@@ -1,9 +1,9 @@
 {
   "meta": {
-    "name": "ToolHarbor",
-    "nameZh": "工具港",
-    "slogan": "停靠你的 NAS、自托管与开源工具",
-    "description": "面向 NAS 玩家、开发者与运维工程师的开源工具导航站。收录自托管应用、数据库、存储、缓存、开发框架、中间件与学习资料，一站式停靠你需要的全部工具。",
+    "name": "NasAtlas",
+    "nameZh": "NasAtlas",
+    "slogan": "探索你的 NAS、自托管与开源工具",
+    "description": "面向 NAS 玩家、开发者与运维工程师的开源工具导航站。收录自托管应用、数据库、存储、缓存、开发框架、中间件与学习资料，一站式找到你需要的全部工具。",
     "repo": "https://github.com/ohalo/NasAtlas",
     "total": 135,
     "sectionCount": 8,

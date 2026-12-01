@@ -27,7 +27,7 @@ BUILD_SCRIPT = os.path.join(ROOT, "scripts", "build.py")
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
 HEADERS = {
     "Accept": "application/vnd.github+json",
-    "User-Agent": "ToolHarbor-AutoUpdate",
+    "User-Agent": "NasAtlas-AutoUpdate",
     "X-GitHub-Api-Version": "2022-11-28",
 }
 if TOKEN:

@@ -31,7 +31,7 @@ KNOWN_TAGS = {
 
 
 def check_link(url):
-    request = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "ToolHarbor-LinkCheck"})
+    request = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "NasAtlas-LinkCheck"})
     try:
         with urllib.request.urlopen(request, timeout=12) as response:
             return url, response.status, None
