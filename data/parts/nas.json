@@ -1,0 +1,653 @@
+[
+  {
+    "id": "nas",
+    "name": "NAS 与自托管",
+    "icon": "🗄️",
+    "accent": "teal",
+    "description": "把 NAS 变成全能私有云：影音、下载、相册、自动化与运维一网打尽",
+    "groups": [
+      {
+        "id": "media",
+        "name": "影音娱乐",
+        "items": [
+          {
+            "id": "plex",
+            "name": "Plex",
+            "desc": "把散落在硬盘里的影视资源整理成美观的媒体库，支持多端流畅串流与远程观看。",
+            "website": "https://www.plex.tv/",
+            "docs": "https://support.plex.tv/",
+            "docker": "docker run -d --name plex -p 32400:32400 -v /volume1/docker/plex/config:/config -v /volume1/docker/plex/transcode:/transcode -v /volume1/video:/media -e TZ=Asia/Shanghai plexinc/pms-docker",
+            "tags": ["Docker部署", "NAS必备", "影音"]
+          },
+          {
+            "id": "emby",
+            "name": "Emby",
+            "desc": "界面友好的媒体服务器，自动匹配海报与字幕，让家里任何设备都能直接播放收藏。",
+            "website": "https://emby.media/",
+            "docs": "https://support.emby.media/",
+            "docker": "docker run -d --name emby -p 8096:8096 -v /volume1/docker/emby/config:/config -v /volume1/video:/media -e TZ=Asia/Shanghai emby/embyserver",
+            "tags": ["Docker部署", "影音"]
+          },
+          {
+            "id": "jellyfin",
+            "name": "Jellyfin",
+            "desc": "完全开源的媒体服务器，把本地影视音乐整理成片库并推送到电视、手机等设备播放。",
+            "license": "GPL-2.0",
+            "github": "jellyfin/jellyfin",
+            "website": "https://jellyfin.org/",
+            "docs": "https://jellyfin.org/docs/",
+            "docker": "docker run -d --name jellyfin -p 8096:8096 -v /volume1/docker/jellyfin/config:/config -v /volume1/docker/jellyfin/cache:/cache -v /volume1/video:/media jellyfin/jellyfin",
+            "tags": ["Docker部署", "NAS必备", "开源免费", "影音"],
+            "featured": true
+          },
+          {
+            "id": "navidrome",
+            "name": "Navidrome",
+            "desc": "为私藏音乐搭建属于自己的流媒体服务，手机随时在线听歌，不依赖任何商业平台。",
+            "license": "GPL-3.0",
+            "github": "deluan/navidrome",
+            "website": "https://www.navidrome.org/",
+            "docs": "https://www.navidrome.org/docs/",
+            "docker": "docker run -d --name navidrome -p 4533:4533 -v /volume1/docker/navidrome:/data -v /volume1/music:/music -e ND_MUSICFOLDER=/music deluan/navidrome",
+            "tags": ["Docker部署", "开源免费", "影音"]
+          },
+          {
+            "id": "audiobookshelf",
+            "name": "Audiobookshelf",
+            "desc": "专门管理有声书与播客，自动记录收听进度，网页和手机都能接着上次的位置继续听。",
+            "license": "GPL-3.0",
+            "github": "advplyr/audiobookshelf",
+            "website": "https://www.audiobookshelf.org/",
+            "docker": "docker run -d --name audiobookshelf -p 13378:80 -v /volume1/docker/audiobookshelf/config:/config -v /volume1/docker/audiobookshelf/metadata:/metadata -v /volume1/audiobooks:/audiobooks advplyr/audiobookshelf",
+            "tags": ["Docker部署", "开源免费", "影音"]
+          }
+        ]
+      },
+      {
+        "id": "download",
+        "name": "下载工具",
+        "items": [
+          {
+            "id": "qbittorrent",
+            "name": "qBittorrent",
+            "desc": "轻量级 BT 下载客户端，支持 Web 界面远程管理种子，NAS 挂机下载更省心。",
+            "license": "GPL-2.0",
+            "github": "qbittorrent/qBittorrent",
+            "website": "https://www.qbittorrent.org/",
+            "docker": "docker run -d --name qbittorrent -p 8080:8080 -p 6881:6881 -p 6881:6881/udp -v /volume1/docker/qbittorrent/config:/config -v /volume1/downloads:/downloads -e PUID=1000 -e PGID=1000 -e TZ=Asia/Shanghai linuxserver/qbittorrent",
+            "tags": ["Docker部署", "NAS必备", "开源免费", "下载"],
+            "featured": true
+          },
+          {
+            "id": "transmission",
+            "name": "Transmission",
+            "desc": "资源占用极低的 BT 客户端，Web 界面简洁好用，适合在 NAS 上长期挂着做种。",
+            "license": "GPL-2.0",
+            "github": "transmission/transmission",
+            "website": "https://transmissionbt.com/",
+            "docker": "docker run -d --name transmission -p 9091:9091 -p 51413:51413 -p 51413:51413/udp -v /volume1/docker/transmission/config:/config -v /volume1/downloads:/downloads -e PUID=1000 -e PGID=1000 -e TZ=Asia/Shanghai linuxserver/transmission",
+            "tags": ["Docker部署", "开源免费", "下载"]
+          },
+          {
+            "id": "aria2",
+            "name": "aria2",
+            "desc": "支持 HTTP、FTP、BT 多协议并发下载，命令行运行省资源，适合批量抓取资源。",
+            "license": "GPL-2.0",
+            "github": "aria2/aria2",
+            "website": "https://aria2.github.io/",
+            "docker": "docker run -d --name aria2 -p 6800:6800 -v /volume1/docker/aria2/config:/config -v /volume1/downloads:/downloads -e PUID=1000 -e PGID=1000 p3terx/aria2-pro",
+            "tags": ["Docker部署", "开源免费", "下载"]
+          },
+          {
+            "id": "file-browser",
+            "name": "File Browser",
+            "desc": "给 NAS 目录套上一个网页文件管理器，上传、改名、分享都能在浏览器里完成。",
+            "license": "MIT",
+            "github": "filebrowser/filebrowser",
+            "website": "https://filebrowser.org/",
+            "docker": "docker run -d --name filebrowser -p 8080:80 -v /volume1/docker/filebrowser:/database -v /volume1:/srv filebrowser/filebrowser",
+            "tags": ["Docker部署", "开源免费", "自托管"]
+          },
+          {
+            "id": "syncthing",
+            "name": "Syncthing",
+            "desc": "点对点文件同步工具，几台设备之间直接互传，不经第三方服务器，隐私更有保障。",
+            "license": "MPL-2.0",
+            "github": "syncthing/syncthing",
+            "website": "https://syncthing.net/",
+            "docs": "https://docs.syncthing.net/",
+            "docker": "docker run -d --name syncthing -p 8384:8384 -p 22000:22000/tcp -p 22000:22000/udp -v /volume1/docker/syncthing/config:/config -v /volume1/sync:/data -e PUID=1000 -e PGID=1000 linuxserver/syncthing",
+            "tags": ["Docker部署", "开源免费", "自托管"]
+          }
+        ]
+      },
+      {
+        "id": "home",
+        "name": "家庭自动化",
+        "items": [
+          {
+            "id": "home-assistant",
+            "name": "Home Assistant",
+            "desc": "把不同品牌的智能家居设备统一接入一个界面，用自动化规则联动全屋设备。",
+            "license": "Apache-2.0",
+            "github": "home-assistant/core",
+            "website": "https://www.home-assistant.io/",
+            "docs": "https://www.home-assistant.io/docs/",
+            "docker": "docker run -d --name homeassistant --privileged --restart=unless-stopped -p 8123:8123 -v /volume1/docker/homeassistant:/config -e TZ=Asia/Shanghai ghcr.io/home-assistant/home-assistant:stable",
+            "tags": ["Docker部署", "NAS必备", "开源免费", "自托管"],
+            "featured": true
+          },
+          {
+            "id": "node-red",
+            "name": "Node-RED",
+            "desc": "用拖拽连线的方式编排设备与服务的自动化流程，不用写多少代码就能串起各种联动。",
+            "license": "Apache-2.0",
+            "github": "node-red/node-red",
+            "website": "https://nodered.org/",
+            "docs": "https://nodered.org/docs/",
+            "docker": "docker run -d --name nodered -p 1880:1880 -v /volume1/docker/nodered:/data -e TZ=Asia/Shanghai nodered/node-red",
+            "tags": ["Docker部署", "开源免费", "自托管"]
+          },
+          {
+            "id": "mosquitto",
+            "name": "Eclipse Mosquitto",
+            "desc": "轻量 MQTT 消息代理，作为智能家居设备之间通信的中转站，消息传递稳定又省资源。",
+            "license": "EPL-2.0",
+            "github": "eclipse/mosquitto",
+            "website": "https://mosquitto.org/",
+            "docs": "https://mosquitto.org/documentation/",
+            "docker": "docker run -d --name mosquitto -p 1883:1883 -p 9001:9001 -v /volume1/docker/mosquitto/config:/mosquitto/config -v /volume1/docker/mosquitto/data:/mosquitto/data -v /volume1/docker/mosquitto/log:/mosquitto/log eclipse-mosquitto",
+            "tags": ["Docker部署", "开源免费", "自托管"]
+          },
+          {
+            "id": "zigbee2mqtt",
+            "name": "Zigbee2MQTT",
+            "desc": "把 Zigbee 设备接入 MQTT，摆脱厂商网关，让便宜传感器直接融入家庭自动化系统。",
+            "license": "GPL-3.0",
+            "github": "Koenkk/zigbee2mqtt",
+            "website": "https://www.zigbee2mqtt.io/",
+            "docs": "https://www.zigbee2mqtt.io/guide/installation/",
+            "docker": "docker run -d --name zigbee2mqtt -p 8080:8080 -v /volume1/docker/zigbee2mqtt:/app/data --device=/dev/ttyACM0 koenkk/zigbee2mqtt",
+            "tags": ["Docker部署", "开源免费", "自托管", "进阶"]
+          },
+          {
+            "id": "esphome",
+            "name": "ESPHome",
+            "desc": "用简单配置给单片机生成固件，自制传感器即可无缝接入家庭自动化平台。",
+            "license": "GPL-3.0",
+            "github": "esphome/esphome",
+            "website": "https://esphome.io/",
+            "docker": "docker run -d --name esphome -p 6052:6052 -v /volume1/docker/esphome:/config esphome/esphome",
+            "tags": ["Docker部署", "开源免费", "自托管"]
+          }
+        ]
+      },
+      {
+        "id": "notes",
+        "name": "笔记与知识库",
+        "items": [
+          {
+            "id": "siyuan",
+            "name": "思源笔记",
+            "desc": "本地优先的双链笔记软件，数据存在自己硬盘上，支持块级引用与多端同步。",
+            "license": "AGPL-3.0",
+            "github": "siyuan-note/siyuan",
+            "website": "https://b3log.org/siyuan/",
+            "tags": ["开源免费", "国产", "笔记"]
+          },
+          {
+            "id": "obsidian-sync",
+            "name": "Obsidian 同步方案",
+            "desc": "借助 Syncthing 或 LiveSync 插件在多设备间同步笔记库，数据始终留在自己手里。",
+            "website": "https://obsidian.md/",
+            "tags": ["自托管", "笔记"]
+          },
+          {
+            "id": "outline",
+            "name": "Outline",
+            "desc": "团队知识库工具，把文档按空间组织起来，支持协作编辑与全文搜索，适合自建。",
+            "github": "outline/outline",
+            "website": "https://www.getoutline.com/",
+            "tags": ["开源免费", "自托管", "笔记"]
+          },
+          {
+            "id": "trilium",
+            "name": "Trilium Notes",
+            "desc": "树形结构的个人知识库，支持层级笔记、属性与脚本扩展，单机网页都能使用。",
+            "license": "AGPL-3.0",
+            "github": "zadam/trilium",
+            "website": "https://triliumnotes.org/",
+            "docker": "docker run -d --name trilium -p 8080:8080 -v /volume1/docker/trilium:/home/node/trilium-data zadam/trilium",
+            "tags": ["Docker部署", "开源免费", "笔记"]
+          },
+          {
+            "id": "joplin",
+            "name": "Joplin",
+            "desc": "开源笔记应用，支持 Markdown 与端到端加密，网页剪藏后可在所有设备间同步。",
+            "license": "AGPL-3.0",
+            "github": "laurent22/joplin",
+            "website": "https://joplinapp.org/",
+            "docs": "https://joplinapp.org/help/",
+            "tags": ["开源免费", "笔记"]
+          }
+        ]
+      },
+      {
+        "id": "photo",
+        "name": "相册管理",
+        "items": [
+          {
+            "id": "immich",
+            "name": "Immich",
+            "desc": "自建的相册备份服务，自动识别人脸与地点，手机上传后即可在任意设备浏览回忆。",
+            "license": "AGPL-3.0",
+            "github": "immich-app/immich",
+            "website": "https://immich.app/",
+            "docs": "https://immich.app/docs/",
+            "tags": ["NAS必备", "开源免费", "相册"],
+            "featured": true
+          },
+          {
+            "id": "photoprism",
+            "name": "PhotoPrism",
+            "desc": "用 AI 给照片自动打标签、分类和去重，把多年积累的散乱图片变成可搜索的相册。",
+            "license": "AGPL-3.0",
+            "github": "photoprism/photoprism",
+            "website": "https://photoprism.app/",
+            "docs": "https://docs.photoprism.app/",
+            "docker": "docker run -d --name photoprism -p 2342:2342 -v /volume1/docker/photoprism:/photoprism/storage -v /volume1/photos:/photoprism/originals photoprism/photoprism",
+            "tags": ["Docker部署", "开源免费", "相册", "AI相关"]
+          },
+          {
+            "id": "lychee",
+            "name": "Lychee",
+            "desc": "清爽的自托管相册，按相册与标签整理照片，还能生成链接分享给家人朋友。",
+            "license": "AGPL-3.0",
+            "github": "LycheeOrg/Lychee",
+            "website": "https://lycheeorg.github.io/",
+            "docs": "https://lycheeorg.github.io/docs/",
+            "tags": ["开源免费", "相册", "自托管"]
+          },
+          {
+            "id": "piwigo",
+            "name": "Piwigo",
+            "desc": "老牌相册系统，插件和主题丰富，适合搭建带权限管理的家庭或团队图片站。",
+            "license": "GPL-2.0",
+            "github": "Piwigo/Piwigo",
+            "website": "https://piwigo.org/",
+            "tags": ["开源免费", "相册", "自托管"]
+          },
+          {
+            "id": "librephotos",
+            "name": "LibrePhotos",
+            "desc": "带人脸识别和地图视图的开源相册，能自动整理照片并支持按人物与地点查找。",
+            "license": "GPL-3.0",
+            "github": "LibrePhotos/librephotos",
+            "website": "https://librephotos.com/",
+            "tags": ["开源免费", "相册", "AI相关"]
+          }
+        ]
+      },
+      {
+        "id": "monitor",
+        "name": "监控运维",
+        "items": [
+          {
+            "id": "uptime-kuma",
+            "name": "Uptime Kuma",
+            "desc": "自建网站存活监测面板，服务一掉线就通过微信、邮件等方式提醒你。",
+            "license": "MIT",
+            "github": "louislam/uptime-kuma",
+            "website": "https://github.com/louislam/uptime-kuma",
+            "docker": "docker run -d --name uptime-kuma -p 3001:3001 -v /volume1/docker/uptime-kuma:/app/data louislam/uptime-kuma",
+            "tags": ["Docker部署", "NAS必备", "开源免费", "监控"],
+            "featured": true
+          },
+          {
+            "id": "prometheus",
+            "name": "Prometheus",
+            "desc": "按时序拉取并存储指标数据，配合告警规则及时发现服务器和应用异常。",
+            "license": "Apache-2.0",
+            "github": "prometheus/prometheus",
+            "website": "https://prometheus.io/",
+            "docs": "https://prometheus.io/docs/",
+            "docker": "docker run -d --name prometheus -p 9090:9090 -v /volume1/docker/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml -v /volume1/docker/prometheus/data:/prometheus prom/prometheus",
+            "tags": ["Docker部署", "开源免费", "监控", "进阶"]
+          },
+          {
+            "id": "grafana",
+            "name": "Grafana",
+            "desc": "把各种来源的监控数据画成可视化大屏，一眼看清服务器负载与业务趋势。",
+            "license": "AGPL-3.0",
+            "github": "grafana/grafana",
+            "website": "https://grafana.com/",
+            "docs": "https://grafana.com/docs/grafana/latest/",
+            "docker": "docker run -d --name grafana -p 3000:3000 -v /volume1/docker/grafana:/var/lib/grafana -e GF_SECURITY_ADMIN_PASSWORD=admin grafana/grafana",
+            "tags": ["Docker部署", "开源免费", "监控"]
+          },
+          {
+            "id": "netdata",
+            "name": "Netdata",
+            "desc": "安装即用实时监控服务器各项指标，网页面板细到每个进程的处理器与内存占用。",
+            "license": "GPL-3.0",
+            "github": "netdata/netdata",
+            "website": "https://www.netdata.cloud/",
+            "docs": "https://learn.netdata.cloud/docs/",
+            "docker": "docker run -d --name netdata -p 19999:19999 --cap-add SYS_PTRACE --security-opt apparmor=unconfined -v /volume1/docker/netdata:/etc/netdata netdata/netdata",
+            "tags": ["Docker部署", "开源免费", "监控"]
+          },
+          {
+            "id": "loki",
+            "name": "Grafana Loki",
+            "desc": "轻量日志聚合系统，只索引标签不存全文，配合 Grafana 查日志省空间又快。",
+            "license": "AGPL-3.0",
+            "github": "grafana/loki",
+            "website": "https://grafana.com/oss/loki/",
+            "docs": "https://grafana.com/docs/loki/latest/",
+            "tags": ["开源免费", "监控", "进阶"]
+          }
+        ]
+      },
+      {
+        "id": "network",
+        "name": "网络工具",
+        "items": [
+          {
+            "id": "nginx-proxy-manager",
+            "name": "Nginx Proxy Manager",
+            "desc": "用网页界面管理反向代理和免费证书，把多个内网服务安全地映射到域名上。",
+            "license": "MIT",
+            "github": "NginxProxyManager/nginx-proxy-manager",
+            "website": "https://nginxproxymanager.com/",
+            "docs": "https://nginxproxymanager.com/guide/",
+            "docker": "docker run -d --name npm -p 80:80 -p 81:81 -p 443:443 -v /volume1/docker/npm/data:/data -v /volume1/docker/npm/letsencrypt:/etc/letsencrypt jc21/nginx-proxy-manager:latest",
+            "tags": ["Docker部署", "NAS必备", "开源免费", "网络"],
+            "featured": true
+          },
+          {
+            "id": "cloudflared",
+            "name": "Cloudflare Tunnel",
+            "desc": "无需公网 IP 和端口映射，把内网服务安全地暴露出去，还能套上访问验证。",
+            "github": "cloudflare/cloudflared",
+            "website": "https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/",
+            "tags": ["自托管", "网络", "进阶"]
+          },
+          {
+            "id": "wireguard",
+            "name": "WireGuard",
+            "desc": "轻量的现代 VPN，配置简单速度快，在外网也能安全地连回家里局域网。",
+            "license": "GPL-2.0",
+            "github": "WireGuard/wireguard-tools",
+            "website": "https://www.wireguard.com/",
+            "docs": "https://www.wireguard.com/quickstart/",
+            "docker": "docker run -d --name wireguard -p 51820:51820/udp --cap-add NET_ADMIN --sysctl net.ipv4.conf.all.src_valid_mark=1 -v /volume1/docker/wireguard:/config linuxserver/wireguard",
+            "tags": ["开源免费", "网络", "自托管"]
+          },
+          {
+            "id": "tailscale",
+            "name": "Tailscale",
+            "desc": "基于组网工具快速搭建私有网络，设备之间直连互通，不用折腾端口转发。",
+            "github": "tailscale/tailscale",
+            "website": "https://tailscale.com/",
+            "docs": "https://tailscale.com/kb/",
+            "tags": ["网络", "自托管", "进阶"]
+          },
+          {
+            "id": "adguard-home",
+            "name": "AdGuard Home",
+            "desc": "全网广告过滤与 DNS 加速，家里每台设备都受益，还能查看域名解析记录。",
+            "license": "GPL-3.0",
+            "github": "AdguardTeam/AdGuardHome",
+            "website": "https://adguard.com/en/adguard-home/overview.html",
+            "docs": "https://github.com/AdguardTeam/AdGuardHome/wiki",
+            "docker": "docker run -d --name adguardhome -p 3000:3000 -p 53:53/tcp -p 53:53/udp -v /volume1/docker/adguardhome/work:/opt/adguardhome/work -v /volume1/docker/adguardhome/conf:/opt/adguardhome/conf adguard/adguardhome",
+            "tags": ["Docker部署", "NAS必备", "开源免费", "网络"]
+          }
+        ]
+      },
+      {
+        "id": "personal",
+        "name": "个人服务",
+        "items": [
+          {
+            "id": "vaultwarden",
+            "name": "Vaultwarden",
+            "desc": "兼容官方客户端的密码仓库服务端，自己托管密码库，浏览器插件多端自动填充。",
+            "license": "GPL-3.0",
+            "github": "dani-garcia/vaultwarden",
+            "website": "https://github.com/dani-garcia/vaultwarden",
+            "docs": "https://github.com/dani-garcia/vaultwarden/wiki",
+            "docker": "docker run -d --name vaultwarden -p 8222:80 -v /volume1/docker/vaultwarden:/data -e TZ=Asia/Shanghai vaultwarden/server:latest",
+            "tags": ["Docker部署", "NAS必备", "开源免费", "密码管理"],
+            "featured": true
+          },
+          {
+            "id": "linkwarden",
+            "name": "Linkwarden",
+            "desc": "收藏网页链接并自动保存快照，标签分类加全文搜索，再也不怕喜欢的文章失效。",
+            "license": "AGPL-3.0",
+            "website": "https://linkwarden.app/",
+            "docs": "https://docs.linkwarden.app/",
+            "tags": ["自托管", "开源免费", "笔记"]
+          },
+          {
+            "id": "plausible-analytics",
+            "name": "Plausible Analytics",
+            "desc": "轻量透明的网站统计，不看个人身份信息，几行代码就能嵌入并查看访问趋势。",
+            "license": "AGPL-3.0",
+            "github": "plausible/analytics",
+            "website": "https://plausible.io/",
+            "docs": "https://plausible.io/docs/",
+            "tags": ["开源免费", "自托管", "进阶"]
+          },
+          {
+            "id": "gotify",
+            "name": "Gotify",
+            "desc": "自建消息推送服务，服务器告警和脚本通知都能实时推到手机，不依赖第三方。",
+            "license": "MIT",
+            "github": "gotify/server",
+            "website": "https://gotify.net/",
+            "docs": "https://gotify.net/docs/",
+            "docker": "docker run -d --name gotify -p 8080:80 -v /volume1/docker/gotify:/app/data gotify/server",
+            "tags": ["Docker部署", "开源免费", "自托管"]
+          },
+          {
+            "id": "homarr",
+            "name": "Homarr",
+            "desc": "把 NAS 上所有服务做成一张自定义仪表盘，常用入口和状态卡片一屏看全。",
+            "license": "MIT",
+            "github": "homarr-labs/homarr",
+            "website": "https://homarr.dev/",
+            "docs": "https://homarr.dev/docs/",
+            "docker": "docker run -d --name homarr -p 7575:7575 -v /volume1/docker/homarr:/appdata ghcr.io/homarr-labs/homarr:latest",
+            "tags": ["Docker部署", "开源免费", "自托管"]
+          },
+          {
+            "id": "mealie",
+            "name": "Mealie",
+            "desc": "集中管理菜谱与购物清单，支持从网页导入食谱，家里做饭再也不用到处翻收藏。",
+            "license": "MIT",
+            "github": "hay-kot/mealie",
+            "website": "https://mealie.io/",
+            "docs": "https://docs.mealie.io/",
+            "docker": "docker run -d --name mealie -p 9000:9000 -v /volume1/docker/mealie:/app/data ghcr.io/hay-kot/mealie:latest",
+            "tags": ["Docker部署", "开源免费", "自托管"]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "learning",
+    "name": "学习资料库",
+    "icon": "📚",
+    "accent": "violet",
+    "description": "从 NAS 入门到自托管实战，收录可长期查阅的教程、文档与阅读资源",
+    "groups": [
+      {
+        "id": "nas-guide",
+        "name": "NAS 入门与搭建",
+        "items": [
+          {
+            "id": "learn-synology",
+            "name": "群晖官方支持中心",
+            "desc": "群晖官方帮助文档与教程，DSM 设置、套件安装和备份方案都能查到权威说明。",
+            "website": "https://www.synology.com/zh-cn/support",
+            "tags": ["学习资料", "NAS必备"]
+          },
+          {
+            "id": "learn-qnap",
+            "name": "威联通官方支持中心",
+            "desc": "威联通官方知识与下载中心，包含 QTS 系统、存储管理和应用使用的中文教程。",
+            "website": "https://www.qnap.com/zh-cn/support",
+            "tags": ["学习资料", "NAS必备"]
+          },
+          {
+            "id": "learn-unraid",
+            "name": "Unraid 官方文档",
+            "desc": "从系统安装、磁盘阵列到 Docker 与虚拟机，官方手册覆盖 Unraid 全部核心玩法。",
+            "website": "https://docs.unraid.net/",
+            "tags": ["学习资料", "NAS必备"]
+          },
+          {
+            "id": "learn-fnos",
+            "name": "飞牛 NAS 官方网站",
+            "desc": "国产飞牛系统的官方站点，了解系统特性、应用中心与新手上手信息。",
+            "website": "https://www.fnos.cn/",
+            "tags": ["学习资料", "国产", "NAS必备"]
+          },
+          {
+            "id": "learn-docker",
+            "name": "Docker 官方文档",
+            "desc": "容器入门到镜像构建的权威手册，是学会在 NAS 上部署各种应用的第一课。",
+            "website": "https://docs.docker.com/",
+            "tags": ["学习资料", "Docker部署"]
+          }
+        ]
+      },
+      {
+        "id": "selfhosted",
+        "name": "自托管实战",
+        "items": [
+          {
+            "id": "learn-awesome-selfhosted",
+            "name": "Awesome Selfhosted",
+            "desc": "按功能分类的自托管软件清单，找工具时先来这里筛一遍，几乎覆盖所有场景。",
+            "website": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+            "tags": ["学习资料", "自托管"]
+          },
+          {
+            "id": "learn-docker-compose",
+            "name": "Docker Compose 官方文档",
+            "desc": "多容器应用的编排指南，学会写 compose 文件后部署一整套服务会轻松很多。",
+            "website": "https://docs.docker.com/compose/",
+            "tags": ["学习资料", "Docker部署", "进阶"]
+          },
+          {
+            "id": "learn-linuxserver",
+            "name": "LinuxServer.io 文档",
+            "desc": "常用容器镜像的官方说明，环境变量、路径映射和权限设置都写得很清楚。",
+            "website": "https://docs.linuxserver.io/",
+            "tags": ["学习资料", "Docker部署"]
+          },
+          {
+            "id": "learn-traefik-example",
+            "name": "Traefik 官方入门示例",
+            "desc": "官方提供的 Docker Compose 快速上手例子，适合理解反向代理与自动证书配置。",
+            "website": "https://doc.traefik.io/traefik/user-guides/docker-compose/basic-example/",
+            "tags": ["学习资料", "网络", "进阶"]
+          },
+          {
+            "id": "learn-reddit-selfhosted",
+            "name": "r/selfhosted 社区",
+            "desc": "活跃的自托管讨论区，能看到真实部署经验、硬件选型和踩坑记录。",
+            "website": "https://www.reddit.com/r/selfhosted/",
+            "tags": ["学习资料", "自托管"]
+          }
+        ]
+      },
+      {
+        "id": "docs",
+        "name": "技术文档合集",
+        "items": [
+          {
+            "id": "learn-mdn",
+            "name": "MDN Web Docs 中文",
+            "desc": "前端与 Web 技术的标准参考手册，查接口、看示例都极为可靠。",
+            "website": "https://developer.mozilla.org/zh-CN/",
+            "tags": ["学习资料"]
+          },
+          {
+            "id": "learn-runoob",
+            "name": "菜鸟教程",
+            "desc": "中文编程入门站点，语言、数据库和运维工具都有简明示例，适合快速查语法。",
+            "website": "https://www.runoob.com/",
+            "tags": ["学习资料", "国产"]
+          },
+          {
+            "id": "learn-postgresql",
+            "name": "PostgreSQL 官方文档",
+            "desc": "数据库权威手册，索引、执行计划与参数调优章节尤其值得反复阅读。",
+            "website": "https://www.postgresql.org/docs/",
+            "tags": ["学习资料", "进阶"]
+          },
+          {
+            "id": "learn-redis",
+            "name": "Redis 官方文档",
+            "desc": "从数据类型到持久化和缓存策略，自建服务做缓存前应先读完这份文档。",
+            "website": "https://redis.io/docs/",
+            "tags": ["学习资料", "进阶"]
+          },
+          {
+            "id": "learn-mysql",
+            "name": "MySQL 参考手册",
+            "desc": "官方参考手册，建表、索引与性能调优问题基本都能在这里找到答案。",
+            "website": "https://dev.mysql.com/doc/",
+            "tags": ["学习资料", "进阶"]
+          }
+        ]
+      },
+      {
+        "id": "reading",
+        "name": "电子书与博客",
+        "items": [
+          {
+            "id": "learn-ruanyifeng",
+            "name": "阮一峰的网络日志",
+            "desc": "经营多年的中文技术博客，科技评论与开发教程都写得通俗耐读。",
+            "website": "https://www.ruanyifeng.com/blog/",
+            "tags": ["学习资料", "国产"]
+          },
+          {
+            "id": "learn-liaoxuefeng",
+            "name": "廖雪峰的官方网站",
+            "desc": "编程入门教程站点，Git、Python 等系列教程适合系统性地从头学起。",
+            "website": "https://www.liaoxuefeng.com/",
+            "tags": ["学习资料", "国产"]
+          },
+          {
+            "id": "learn-coolshell",
+            "name": "酷壳 CoolShell",
+            "desc": "已故开发者陈皓留下的技术博客，对编程习惯和工程思维的讨论至今仍有启发。",
+            "website": "https://coolshell.cn/",
+            "tags": ["学习资料", "国产"]
+          },
+          {
+            "id": "learn-sspai",
+            "name": "少数派",
+            "desc": "数码效率社区，NAS 选购、家庭影院和自动化实践文章数量多且可操作性强。",
+            "website": "https://sspai.com/",
+            "tags": ["学习资料", "国产"]
+          },
+          {
+            "id": "learn-free-books",
+            "name": "免费编程书籍中文项目",
+            "desc": "持续维护的免费编程书单，按语言与方向分类，能找到不少可在线阅读的中文书。",
+            "website": "https://github.com/justjavac/free-programming-books-zh_CN",
+            "tags": ["学习资料", "国产"]
+          }
+        ]
+      }
+    ]
+  }
+]

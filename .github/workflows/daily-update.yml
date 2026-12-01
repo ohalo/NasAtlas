@@ -1,0 +1,43 @@
+name: Daily catalog refresh
+
+on:
+  schedule:
+    # 每天 UTC 02:00（北京时间 10:00）自动刷新 Star 与更新时间
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Validate catalog data
+        run: python3 scripts/validate.py
+
+      - name: Refresh GitHub metadata
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_metadata.py
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No metadata changes today."
+          else
+            git commit -m "chore: refresh catalog metadata $(date -u +%F)"
+            git push
+          fi

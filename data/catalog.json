@@ -1,0 +1,2436 @@
+{
+  "meta": {
+    "name": "ToolHarbor",
+    "nameZh": "工具港",
+    "slogan": "停靠你的 NAS、自托管与开源工具",
+    "description": "面向 NAS 玩家、开发者与运维工程师的开源工具导航站。收录自托管应用、数据库、存储、缓存、开发框架、中间件与学习资料，一站式停靠你需要的全部工具。",
+    "repo": "https://github.com/ohalo/NasAtlas",
+    "total": 135,
+    "sectionCount": 8,
+    "updatedAt": "2026-12-01"
+  },
+  "sections": [
+    {
+      "id": "nas",
+      "name": "NAS 与自托管",
+      "icon": "🗄️",
+      "accent": "teal",
+      "description": "把 NAS 变成全能私有云：影音、下载、相册、自动化与运维一网打尽",
+      "groups": [
+        {
+          "id": "media",
+          "name": "影音娱乐",
+          "items": [
+            {
+              "id": "plex",
+              "name": "Plex",
+              "desc": "把散落在硬盘里的影视资源整理成美观的媒体库，支持多端流畅串流与远程观看。",
+              "website": "https://www.plex.tv/",
+              "docs": "https://support.plex.tv/",
+              "docker": "docker run -d --name plex -p 32400:32400 -v /volume1/docker/plex/config:/config -v /volume1/docker/plex/transcode:/transcode -v /volume1/video:/media -e TZ=Asia/Shanghai plexinc/pms-docker",
+              "tags": [
+                "Docker部署",
+                "NAS必备",
+                "影音"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "emby",
+              "name": "Emby",
+              "desc": "界面友好的媒体服务器，自动匹配海报与字幕，让家里任何设备都能直接播放收藏。",
+              "website": "https://emby.media/",
+              "docs": "https://support.emby.media/",
+              "docker": "docker run -d --name emby -p 8096:8096 -v /volume1/docker/emby/config:/config -v /volume1/video:/media -e TZ=Asia/Shanghai emby/embyserver",
+              "tags": [
+                "Docker部署",
+                "影音"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "jellyfin",
+              "name": "Jellyfin",
+              "desc": "完全开源的媒体服务器，把本地影视音乐整理成片库并推送到电视、手机等设备播放。",
+              "license": "GPL-2.0",
+              "github": "jellyfin/jellyfin",
+              "website": "https://jellyfin.org/",
+              "docs": "https://jellyfin.org/docs/",
+              "docker": "docker run -d --name jellyfin -p 8096:8096 -v /volume1/docker/jellyfin/config:/config -v /volume1/docker/jellyfin/cache:/cache -v /volume1/video:/media jellyfin/jellyfin",
+              "tags": [
+                "Docker部署",
+                "NAS必备",
+                "开源免费",
+                "影音"
+              ],
+              "featured": true,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "navidrome",
+              "name": "Navidrome",
+              "desc": "为私藏音乐搭建属于自己的流媒体服务，手机随时在线听歌，不依赖任何商业平台。",
+              "license": "GPL-3.0",
+              "github": "deluan/navidrome",
+              "website": "https://www.navidrome.org/",
+              "docs": "https://www.navidrome.org/docs/",
+              "docker": "docker run -d --name navidrome -p 4533:4533 -v /volume1/docker/navidrome:/data -v /volume1/music:/music -e ND_MUSICFOLDER=/music deluan/navidrome",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "影音"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "audiobookshelf",
+              "name": "Audiobookshelf",
+              "desc": "专门管理有声书与播客，自动记录收听进度，网页和手机都能接着上次的位置继续听。",
+              "license": "GPL-3.0",
+              "github": "advplyr/audiobookshelf",
+              "website": "https://www.audiobookshelf.org/",
+              "docker": "docker run -d --name audiobookshelf -p 13378:80 -v /volume1/docker/audiobookshelf/config:/config -v /volume1/docker/audiobookshelf/metadata:/metadata -v /volume1/audiobooks:/audiobooks advplyr/audiobookshelf",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "影音"
+              ],
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "download",
+          "name": "下载工具",
+          "items": [
+            {
+              "id": "qbittorrent",
+              "name": "qBittorrent",
+              "desc": "轻量级 BT 下载客户端，支持 Web 界面远程管理种子，NAS 挂机下载更省心。",
+              "license": "GPL-2.0",
+              "github": "qbittorrent/qBittorrent",
+              "website": "https://www.qbittorrent.org/",
+              "docker": "docker run -d --name qbittorrent -p 8080:8080 -p 6881:6881 -p 6881:6881/udp -v /volume1/docker/qbittorrent/config:/config -v /volume1/downloads:/downloads -e PUID=1000 -e PGID=1000 -e TZ=Asia/Shanghai linuxserver/qbittorrent",
+              "tags": [
+                "Docker部署",
+                "NAS必备",
+                "开源免费",
+                "下载"
+              ],
+              "featured": true,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "transmission",
+              "name": "Transmission",
+              "desc": "资源占用极低的 BT 客户端，Web 界面简洁好用，适合在 NAS 上长期挂着做种。",
+              "license": "GPL-2.0",
+              "github": "transmission/transmission",
+              "website": "https://transmissionbt.com/",
+              "docker": "docker run -d --name transmission -p 9091:9091 -p 51413:51413 -p 51413:51413/udp -v /volume1/docker/transmission/config:/config -v /volume1/downloads:/downloads -e PUID=1000 -e PGID=1000 -e TZ=Asia/Shanghai linuxserver/transmission",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "下载"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "aria2",
+              "name": "aria2",
+              "desc": "支持 HTTP、FTP、BT 多协议并发下载，命令行运行省资源，适合批量抓取资源。",
+              "license": "GPL-2.0",
+              "github": "aria2/aria2",
+              "website": "https://aria2.github.io/",
+              "docker": "docker run -d --name aria2 -p 6800:6800 -v /volume1/docker/aria2/config:/config -v /volume1/downloads:/downloads -e PUID=1000 -e PGID=1000 p3terx/aria2-pro",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "下载"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "file-browser",
+              "name": "File Browser",
+              "desc": "给 NAS 目录套上一个网页文件管理器，上传、改名、分享都能在浏览器里完成。",
+              "license": "MIT",
+              "github": "filebrowser/filebrowser",
+              "website": "https://filebrowser.org/",
+              "docker": "docker run -d --name filebrowser -p 8080:80 -v /volume1/docker/filebrowser:/database -v /volume1:/srv filebrowser/filebrowser",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "自托管"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "syncthing",
+              "name": "Syncthing",
+              "desc": "点对点文件同步工具，几台设备之间直接互传，不经第三方服务器，隐私更有保障。",
+              "license": "MPL-2.0",
+              "github": "syncthing/syncthing",
+              "website": "https://syncthing.net/",
+              "docs": "https://docs.syncthing.net/",
+              "docker": "docker run -d --name syncthing -p 8384:8384 -p 22000:22000/tcp -p 22000:22000/udp -v /volume1/docker/syncthing/config:/config -v /volume1/sync:/data -e PUID=1000 -e PGID=1000 linuxserver/syncthing",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "自托管"
+              ],
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "home",
+          "name": "家庭自动化",
+          "items": [
+            {
+              "id": "home-assistant",
+              "name": "Home Assistant",
+              "desc": "把不同品牌的智能家居设备统一接入一个界面，用自动化规则联动全屋设备。",
+              "license": "Apache-2.0",
+              "github": "home-assistant/core",
+              "website": "https://www.home-assistant.io/",
+              "docs": "https://www.home-assistant.io/docs/",
+              "docker": "docker run -d --name homeassistant --privileged --restart=unless-stopped -p 8123:8123 -v /volume1/docker/homeassistant:/config -e TZ=Asia/Shanghai ghcr.io/home-assistant/home-assistant:stable",
+              "tags": [
+                "Docker部署",
+                "NAS必备",
+                "开源免费",
+                "自托管"
+              ],
+              "featured": true,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "node-red",
+              "name": "Node-RED",
+              "desc": "用拖拽连线的方式编排设备与服务的自动化流程，不用写多少代码就能串起各种联动。",
+              "license": "Apache-2.0",
+              "github": "node-red/node-red",
+              "website": "https://nodered.org/",
+              "docs": "https://nodered.org/docs/",
+              "docker": "docker run -d --name nodered -p 1880:1880 -v /volume1/docker/nodered:/data -e TZ=Asia/Shanghai nodered/node-red",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "自托管"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "mosquitto",
+              "name": "Eclipse Mosquitto",
+              "desc": "轻量 MQTT 消息代理，作为智能家居设备之间通信的中转站，消息传递稳定又省资源。",
+              "license": "EPL-2.0",
+              "github": "eclipse/mosquitto",
+              "website": "https://mosquitto.org/",
+              "docs": "https://mosquitto.org/documentation/",
+              "docker": "docker run -d --name mosquitto -p 1883:1883 -p 9001:9001 -v /volume1/docker/mosquitto/config:/mosquitto/config -v /volume1/docker/mosquitto/data:/mosquitto/data -v /volume1/docker/mosquitto/log:/mosquitto/log eclipse-mosquitto",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "自托管"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "zigbee2mqtt",
+              "name": "Zigbee2MQTT",
+              "desc": "把 Zigbee 设备接入 MQTT，摆脱厂商网关，让便宜传感器直接融入家庭自动化系统。",
+              "license": "GPL-3.0",
+              "github": "Koenkk/zigbee2mqtt",
+              "website": "https://www.zigbee2mqtt.io/",
+              "docs": "https://www.zigbee2mqtt.io/guide/installation/",
+              "docker": "docker run -d --name zigbee2mqtt -p 8080:8080 -v /volume1/docker/zigbee2mqtt:/app/data --device=/dev/ttyACM0 koenkk/zigbee2mqtt",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "自托管",
+                "进阶"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "esphome",
+              "name": "ESPHome",
+              "desc": "用简单配置给单片机生成固件，自制传感器即可无缝接入家庭自动化平台。",
+              "license": "GPL-3.0",
+              "github": "esphome/esphome",
+              "website": "https://esphome.io/",
+              "docker": "docker run -d --name esphome -p 6052:6052 -v /volume1/docker/esphome:/config esphome/esphome",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "自托管"
+              ],
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "notes",
+          "name": "笔记与知识库",
+          "items": [
+            {
+              "id": "siyuan",
+              "name": "思源笔记",
+              "desc": "本地优先的双链笔记软件，数据存在自己硬盘上，支持块级引用与多端同步。",
+              "license": "AGPL-3.0",
+              "github": "siyuan-note/siyuan",
+              "website": "https://b3log.org/siyuan/",
+              "tags": [
+                "开源免费",
+                "国产",
+                "笔记"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "obsidian-sync",
+              "name": "Obsidian 同步方案",
+              "desc": "借助 Syncthing 或 LiveSync 插件在多设备间同步笔记库，数据始终留在自己手里。",
+              "website": "https://obsidian.md/",
+              "tags": [
+                "自托管",
+                "笔记"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "outline",
+              "name": "Outline",
+              "desc": "团队知识库工具，把文档按空间组织起来，支持协作编辑与全文搜索，适合自建。",
+              "github": "outline/outline",
+              "website": "https://www.getoutline.com/",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "笔记"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "trilium",
+              "name": "Trilium Notes",
+              "desc": "树形结构的个人知识库，支持层级笔记、属性与脚本扩展，单机网页都能使用。",
+              "license": "AGPL-3.0",
+              "github": "zadam/trilium",
+              "website": "https://triliumnotes.org/",
+              "docker": "docker run -d --name trilium -p 8080:8080 -v /volume1/docker/trilium:/home/node/trilium-data zadam/trilium",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "笔记"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "joplin",
+              "name": "Joplin",
+              "desc": "开源笔记应用，支持 Markdown 与端到端加密，网页剪藏后可在所有设备间同步。",
+              "license": "AGPL-3.0",
+              "github": "laurent22/joplin",
+              "website": "https://joplinapp.org/",
+              "docs": "https://joplinapp.org/help/",
+              "tags": [
+                "开源免费",
+                "笔记"
+              ],
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "photo",
+          "name": "相册管理",
+          "items": [
+            {
+              "id": "immich",
+              "name": "Immich",
+              "desc": "自建的相册备份服务，自动识别人脸与地点，手机上传后即可在任意设备浏览回忆。",
+              "license": "AGPL-3.0",
+              "github": "immich-app/immich",
+              "website": "https://immich.app/",
+              "docs": "https://immich.app/docs/",
+              "tags": [
+                "NAS必备",
+                "开源免费",
+                "相册"
+              ],
+              "featured": true,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "photoprism",
+              "name": "PhotoPrism",
+              "desc": "用 AI 给照片自动打标签、分类和去重，把多年积累的散乱图片变成可搜索的相册。",
+              "license": "AGPL-3.0",
+              "github": "photoprism/photoprism",
+              "website": "https://photoprism.app/",
+              "docs": "https://docs.photoprism.app/",
+              "docker": "docker run -d --name photoprism -p 2342:2342 -v /volume1/docker/photoprism:/photoprism/storage -v /volume1/photos:/photoprism/originals photoprism/photoprism",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "相册",
+                "AI相关"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "lychee",
+              "name": "Lychee",
+              "desc": "清爽的自托管相册，按相册与标签整理照片，还能生成链接分享给家人朋友。",
+              "license": "AGPL-3.0",
+              "github": "LycheeOrg/Lychee",
+              "website": "https://lycheeorg.github.io/",
+              "docs": "https://lycheeorg.github.io/docs/",
+              "tags": [
+                "开源免费",
+                "相册",
+                "自托管"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "piwigo",
+              "name": "Piwigo",
+              "desc": "老牌相册系统，插件和主题丰富，适合搭建带权限管理的家庭或团队图片站。",
+              "license": "GPL-2.0",
+              "github": "Piwigo/Piwigo",
+              "website": "https://piwigo.org/",
+              "tags": [
+                "开源免费",
+                "相册",
+                "自托管"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "librephotos",
+              "name": "LibrePhotos",
+              "desc": "带人脸识别和地图视图的开源相册，能自动整理照片并支持按人物与地点查找。",
+              "license": "GPL-3.0",
+              "github": "LibrePhotos/librephotos",
+              "website": "https://librephotos.com/",
+              "tags": [
+                "开源免费",
+                "相册",
+                "AI相关"
+              ],
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "monitor",
+          "name": "监控运维",
+          "items": [
+            {
+              "id": "uptime-kuma",
+              "name": "Uptime Kuma",
+              "desc": "自建网站存活监测面板，服务一掉线就通过微信、邮件等方式提醒你。",
+              "license": "MIT",
+              "github": "louislam/uptime-kuma",
+              "website": "https://github.com/louislam/uptime-kuma",
+              "docker": "docker run -d --name uptime-kuma -p 3001:3001 -v /volume1/docker/uptime-kuma:/app/data louislam/uptime-kuma",
+              "tags": [
+                "Docker部署",
+                "NAS必备",
+                "开源免费",
+                "监控"
+              ],
+              "featured": true,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "prometheus",
+              "name": "Prometheus",
+              "desc": "按时序拉取并存储指标数据，配合告警规则及时发现服务器和应用异常。",
+              "license": "Apache-2.0",
+              "github": "prometheus/prometheus",
+              "website": "https://prometheus.io/",
+              "docs": "https://prometheus.io/docs/",
+              "docker": "docker run -d --name prometheus -p 9090:9090 -v /volume1/docker/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml -v /volume1/docker/prometheus/data:/prometheus prom/prometheus",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "监控",
+                "进阶"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "grafana",
+              "name": "Grafana",
+              "desc": "把各种来源的监控数据画成可视化大屏，一眼看清服务器负载与业务趋势。",
+              "license": "AGPL-3.0",
+              "github": "grafana/grafana",
+              "website": "https://grafana.com/",
+              "docs": "https://grafana.com/docs/grafana/latest/",
+              "docker": "docker run -d --name grafana -p 3000:3000 -v /volume1/docker/grafana:/var/lib/grafana -e GF_SECURITY_ADMIN_PASSWORD=admin grafana/grafana",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "监控"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "netdata",
+              "name": "Netdata",
+              "desc": "安装即用实时监控服务器各项指标，网页面板细到每个进程的处理器与内存占用。",
+              "license": "GPL-3.0",
+              "github": "netdata/netdata",
+              "website": "https://www.netdata.cloud/",
+              "docs": "https://learn.netdata.cloud/docs/",
+              "docker": "docker run -d --name netdata -p 19999:19999 --cap-add SYS_PTRACE --security-opt apparmor=unconfined -v /volume1/docker/netdata:/etc/netdata netdata/netdata",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "监控"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "loki",
+              "name": "Grafana Loki",
+              "desc": "轻量日志聚合系统，只索引标签不存全文，配合 Grafana 查日志省空间又快。",
+              "license": "AGPL-3.0",
+              "github": "grafana/loki",
+              "website": "https://grafana.com/oss/loki/",
+              "docs": "https://grafana.com/docs/loki/latest/",
+              "tags": [
+                "开源免费",
+                "监控",
+                "进阶"
+              ],
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "name": "网络工具",
+          "items": [
+            {
+              "id": "nginx-proxy-manager",
+              "name": "Nginx Proxy Manager",
+              "desc": "用网页界面管理反向代理和免费证书，把多个内网服务安全地映射到域名上。",
+              "license": "MIT",
+              "github": "NginxProxyManager/nginx-proxy-manager",
+              "website": "https://nginxproxymanager.com/",
+              "docs": "https://nginxproxymanager.com/guide/",
+              "docker": "docker run -d --name npm -p 80:80 -p 81:81 -p 443:443 -v /volume1/docker/npm/data:/data -v /volume1/docker/npm/letsencrypt:/etc/letsencrypt jc21/nginx-proxy-manager:latest",
+              "tags": [
+                "Docker部署",
+                "NAS必备",
+                "开源免费",
+                "网络"
+              ],
+              "featured": true,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "cloudflared",
+              "name": "Cloudflare Tunnel",
+              "desc": "无需公网 IP 和端口映射，把内网服务安全地暴露出去，还能套上访问验证。",
+              "github": "cloudflare/cloudflared",
+              "website": "https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/",
+              "tags": [
+                "自托管",
+                "网络",
+                "进阶"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "wireguard",
+              "name": "WireGuard",
+              "desc": "轻量的现代 VPN，配置简单速度快，在外网也能安全地连回家里局域网。",
+              "license": "GPL-2.0",
+              "github": "WireGuard/wireguard-tools",
+              "website": "https://www.wireguard.com/",
+              "docs": "https://www.wireguard.com/quickstart/",
+              "docker": "docker run -d --name wireguard -p 51820:51820/udp --cap-add NET_ADMIN --sysctl net.ipv4.conf.all.src_valid_mark=1 -v /volume1/docker/wireguard:/config linuxserver/wireguard",
+              "tags": [
+                "开源免费",
+                "网络",
+                "自托管"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "tailscale",
+              "name": "Tailscale",
+              "desc": "基于组网工具快速搭建私有网络，设备之间直连互通，不用折腾端口转发。",
+              "github": "tailscale/tailscale",
+              "website": "https://tailscale.com/",
+              "docs": "https://tailscale.com/kb/",
+              "tags": [
+                "网络",
+                "自托管",
+                "进阶"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "adguard-home",
+              "name": "AdGuard Home",
+              "desc": "全网广告过滤与 DNS 加速，家里每台设备都受益，还能查看域名解析记录。",
+              "license": "GPL-3.0",
+              "github": "AdguardTeam/AdGuardHome",
+              "website": "https://adguard.com/en/adguard-home/overview.html",
+              "docs": "https://github.com/AdguardTeam/AdGuardHome/wiki",
+              "docker": "docker run -d --name adguardhome -p 3000:3000 -p 53:53/tcp -p 53:53/udp -v /volume1/docker/adguardhome/work:/opt/adguardhome/work -v /volume1/docker/adguardhome/conf:/opt/adguardhome/conf adguard/adguardhome",
+              "tags": [
+                "Docker部署",
+                "NAS必备",
+                "开源免费",
+                "网络"
+              ],
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "personal",
+          "name": "个人服务",
+          "items": [
+            {
+              "id": "vaultwarden",
+              "name": "Vaultwarden",
+              "desc": "兼容官方客户端的密码仓库服务端，自己托管密码库，浏览器插件多端自动填充。",
+              "license": "GPL-3.0",
+              "github": "dani-garcia/vaultwarden",
+              "website": "https://github.com/dani-garcia/vaultwarden",
+              "docs": "https://github.com/dani-garcia/vaultwarden/wiki",
+              "docker": "docker run -d --name vaultwarden -p 8222:80 -v /volume1/docker/vaultwarden:/data -e TZ=Asia/Shanghai vaultwarden/server:latest",
+              "tags": [
+                "Docker部署",
+                "NAS必备",
+                "开源免费",
+                "密码管理"
+              ],
+              "featured": true,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "linkwarden",
+              "name": "Linkwarden",
+              "desc": "收藏网页链接并自动保存快照，标签分类加全文搜索，再也不怕喜欢的文章失效。",
+              "license": "AGPL-3.0",
+              "website": "https://linkwarden.app/",
+              "docs": "https://docs.linkwarden.app/",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "笔记"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "plausible-analytics",
+              "name": "Plausible Analytics",
+              "desc": "轻量透明的网站统计，不看个人身份信息，几行代码就能嵌入并查看访问趋势。",
+              "license": "AGPL-3.0",
+              "github": "plausible/analytics",
+              "website": "https://plausible.io/",
+              "docs": "https://plausible.io/docs/",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "进阶"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "gotify",
+              "name": "Gotify",
+              "desc": "自建消息推送服务，服务器告警和脚本通知都能实时推到手机，不依赖第三方。",
+              "license": "MIT",
+              "github": "gotify/server",
+              "website": "https://gotify.net/",
+              "docs": "https://gotify.net/docs/",
+              "docker": "docker run -d --name gotify -p 8080:80 -v /volume1/docker/gotify:/app/data gotify/server",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "自托管"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "homarr",
+              "name": "Homarr",
+              "desc": "把 NAS 上所有服务做成一张自定义仪表盘，常用入口和状态卡片一屏看全。",
+              "license": "MIT",
+              "github": "homarr-labs/homarr",
+              "website": "https://homarr.dev/",
+              "docs": "https://homarr.dev/docs/",
+              "docker": "docker run -d --name homarr -p 7575:7575 -v /volume1/docker/homarr:/appdata ghcr.io/homarr-labs/homarr:latest",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "自托管"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "mealie",
+              "name": "Mealie",
+              "desc": "集中管理菜谱与购物清单，支持从网页导入食谱，家里做饭再也不用到处翻收藏。",
+              "license": "MIT",
+              "github": "hay-kot/mealie",
+              "website": "https://mealie.io/",
+              "docs": "https://docs.mealie.io/",
+              "docker": "docker run -d --name mealie -p 9000:9000 -v /volume1/docker/mealie:/app/data ghcr.io/hay-kot/mealie:latest",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "自托管"
+              ],
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "database",
+      "name": "数据库",
+      "icon": "🗃️",
+      "accent": "blue",
+      "description": "从关系型到向量检索，覆盖 NAS 上常见的数据持久化与查询场景",
+      "groups": [
+        {
+          "id": "relational",
+          "name": "关系型数据库",
+          "items": [
+            {
+              "id": "mysql",
+              "name": "MySQL",
+              "desc": "使用最广的开源关系数据库，Web 应用与中小型系统的默认选择",
+              "license": "GPL-2.0",
+              "github": "mysql/mysql-server",
+              "website": "https://www.mysql.com/",
+              "docs": "https://dev.mysql.com/doc/",
+              "docker": "docker run -d --name mysql -e MYSQL_ROOT_PASSWORD=xxx -p 3306:3306 -v mysql-data:/var/lib/mysql mysql:8.0",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "企业级"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "postgresql",
+              "name": "PostgreSQL",
+              "desc": "功能最完备的开源关系数据库，支持 JSON、地理信息与复杂查询",
+              "license": "PostgreSQL",
+              "github": "postgres/postgres",
+              "website": "https://www.postgresql.org/",
+              "docs": "https://www.postgresql.org/docs/",
+              "docker": "docker run -d --name pg -e POSTGRES_PASSWORD=xxx -p 5432:5432 -v pgdata:/var/lib/postgresql/data postgres:16",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "企业级"
+              ],
+              "featured": true,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "mariadb",
+              "name": "MariaDB",
+              "desc": "MySQL 的开源分支，兼容原协议并加入多种存储引擎与性能优化",
+              "license": "GPL-2.0",
+              "github": "mariadb/server",
+              "website": "https://mariadb.org/",
+              "docs": "https://mariadb.com/kb/en/documentation/",
+              "docker": "docker run -d --name mariadb -e MARIADB_ROOT_PASSWORD=xxx -p 3306:3306 -v mariadb-data:/var/lib/mysql mariadb:11",
+              "tags": [
+                "Docker部署",
+                "开源免费"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "sqlite",
+              "name": "SQLite",
+              "desc": "嵌入式零配置数据库，单文件存储，适合本地应用与移动端离线数据",
+              "license": "Public-Domain",
+              "github": "sqlite/sqlite",
+              "website": "https://www.sqlite.org/",
+              "docs": "https://www.sqlite.org/docs.html",
+              "tags": [
+                "开源免费",
+                "轻量"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "oracle-db",
+              "name": "Oracle Database",
+              "desc": "商业闭源关系数据库，面向金融与关键业务的大型系统，需购买授权",
+              "license": "Proprietary",
+              "website": "https://www.oracle.com/database/",
+              "docs": "https://docs.oracle.com/en/database/",
+              "tags": [
+                "企业级"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "nosql",
+          "name": "NoSQL 数据库",
+          "items": [
+            {
+              "id": "mongodb",
+              "name": "MongoDB",
+              "desc": "文档型 NoSQL 数据库，用 BSON 保存嵌套结构，字段结构可灵活变更",
+              "license": "SSPL-1.0",
+              "github": "mongodb/mongo",
+              "website": "https://www.mongodb.com/",
+              "docs": "https://www.mongodb.com/docs/",
+              "docker": "docker run -d --name mongo -p 27017:27017 -v mongodata:/data/db mongo:7",
+              "tags": [
+                "Docker部署",
+                "企业级"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "redis-db",
+              "name": "Redis",
+              "desc": "内存键值数据库，兼具丰富数据结构与持久化，常作缓存和轻量消息中介",
+              "license": "BSD-3-Clause",
+              "github": "redis/redis",
+              "website": "https://redis.io/",
+              "docs": "https://redis.io/docs/",
+              "docker": "docker run -d --name redis-db -p 6379:6379 -v redisdata:/data redis:7-alpine",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "高性能"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "cassandra",
+              "name": "Apache Cassandra",
+              "desc": "分布式宽列数据库，无单点故障，可跨机房扩展，适合海量持续写入",
+              "license": "Apache-2.0",
+              "github": "apache/cassandra",
+              "website": "https://cassandra.apache.org/",
+              "docs": "https://cassandra.apache.org/doc/latest/",
+              "docker": "docker run -d --name cassandra -p 9042:9042 -v cassandra-data:/var/lib/cassandra cassandra:5",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "分布式",
+                "高性能"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "neo4j",
+              "name": "Neo4j",
+              "desc": "原生图数据库，用 Cypher 查询节点与关系，适合知识图谱和关联分析",
+              "license": "GPL-3.0",
+              "github": "neo4j/neo4j",
+              "website": "https://neo4j.com/",
+              "docs": "https://neo4j.com/docs/",
+              "docker": "docker run -d --name neo4j -e NEO4J_AUTH=neo4j/xxx -p 7474:7474 -p 7687:7687 -v neo4j-data:/data neo4j:5",
+              "tags": [
+                "Docker部署",
+                "企业级"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "timeseries",
+          "name": "时序数据库",
+          "items": [
+            {
+              "id": "influxdb",
+              "name": "InfluxDB",
+              "desc": "专为时间序列数据设计的数据库，高吞吐写入，运维监控场景常用",
+              "license": "MIT",
+              "github": "influxdata/influxdb",
+              "website": "https://www.influxdata.com/",
+              "docs": "https://docs.influxdata.com/influxdb/v2/",
+              "docker": "docker run -d --name influxdb -p 8086:8086 -v influxdb-data:/var/lib/influxdb2 influxdb:2",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "高性能"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "timescaledb",
+              "name": "TimescaleDB",
+              "desc": "基于 PostgreSQL 的时序扩展，兼容 SQL 并提供自动分区与压缩",
+              "license": "Apache-2.0",
+              "github": "timescale/timescaledb",
+              "website": "https://www.timescale.com/",
+              "docs": "https://docs.timescale.com/",
+              "docker": "docker run -d --name timescaledb -e POSTGRES_PASSWORD=xxx -p 5432:5432 -v tsdata:/var/lib/postgresql/data timescale/timescaledb:latest-pg16",
+              "tags": [
+                "Docker部署",
+                "企业级"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "victoriametrics",
+              "name": "VictoriaMetrics",
+              "desc": "高性能时序数据库，兼容 Prometheus 远程写入协议，资源占用较低",
+              "license": "Apache-2.0",
+              "github": "VictoriaMetrics/VictoriaMetrics",
+              "website": "https://victoriametrics.com/",
+              "docs": "https://docs.victoriametrics.com/",
+              "docker": "docker run -d --name victoriametrics -p 8428:8428 -v vmdata:/victoria-metrics-data victoriametrics/victoria-metrics:latest",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "高性能"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "newsql",
+          "name": "NewSQL 分布式数据库",
+          "items": [
+            {
+              "id": "tidb",
+              "name": "TiDB",
+              "desc": "国产分布式数据库，兼容 MySQL 协议，支持弹性扩缩容与 HTAP 混合负载",
+              "license": "Apache-2.0",
+              "github": "pingcap/tidb",
+              "website": "https://www.pingcap.com/",
+              "docs": "https://docs.pingcap.com/tidb/stable",
+              "docker": "docker run -d --name tidb -p 4000:4000 pingcap/tidb:latest",
+              "tags": [
+                "Docker部署",
+                "国产",
+                "分布式",
+                "企业级"
+              ],
+              "featured": true,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "cockroachdb",
+              "name": "CockroachDB",
+              "desc": "分布式 SQL 数据库，强一致并可跨区域部署，兼容 PostgreSQL 语法",
+              "license": "Apache-2.0",
+              "github": "cockroachdb/cockroach",
+              "website": "https://www.cockroachlabs.com/",
+              "docs": "https://www.cockroachlabs.com/docs/stable/",
+              "docker": "docker run -d --name cockroach -p 26257:26257 -p 8080:8080 cockroachdb/cockroach:latest start-single-node --insecure",
+              "tags": [
+                "Docker部署",
+                "分布式",
+                "企业级"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "vector",
+          "name": "向量数据库",
+          "items": [
+            {
+              "id": "milvus",
+              "name": "Milvus",
+              "desc": "开源向量数据库，面向十亿级相似度检索，是 AI 应用的主流底座",
+              "license": "Apache-2.0",
+              "github": "milvus-io/milvus",
+              "website": "https://milvus.io/",
+              "docs": "https://milvus.io/docs",
+              "docker": "docker run -d --name milvus -p 19530:19530 -p 9091:9091 -v milvus-data:/var/lib/milvus milvusdb/milvus:latest",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "AI相关",
+                "分布式"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "chroma",
+              "name": "Chroma",
+              "desc": "轻量嵌入式向量数据库，接口简洁，适合本地 RAG 应用快速原型开发",
+              "license": "Apache-2.0",
+              "github": "chroma-core/chroma",
+              "website": "https://www.trychroma.com/",
+              "docs": "https://docs.trychroma.com/",
+              "docker": "docker run -d --name chroma -p 8000:8000 -v chroma-data:/chroma/chroma chromadb/chroma:latest",
+              "tags": [
+                "Docker部署",
+                "AI相关",
+                "轻量"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "qdrant",
+              "name": "Qdrant",
+              "desc": "向量数据库，支持带条件过滤的相似度检索，Rust 实现且部署简单",
+              "license": "Apache-2.0",
+              "github": "qdrant/qdrant",
+              "website": "https://qdrant.tech/",
+              "docs": "https://qdrant.tech/documentation/",
+              "docker": "docker run -d --name qdrant -p 6333:6333 -p 6334:6334 -v qdrant-storage:/qdrant/storage qdrant/qdrant:latest",
+              "tags": [
+                "Docker部署",
+                "AI相关",
+                "高性能"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "weaviate",
+              "name": "Weaviate",
+              "desc": "向量数据库，内置向量化模块，支持混合检索与 GraphQL 查询接口",
+              "license": "BSD-3-Clause",
+              "github": "weaviate/weaviate",
+              "website": "https://weaviate.io/",
+              "docs": "https://docs.weaviate.io/",
+              "docker": "docker run -d --name weaviate -p 8080:8080 -e AUTHENTICATION_ANONYMOUS_ACCESS_ENABLED=true -e PERSISTENCE_DATA_PATH=/var/lib/weaviate -v weaviate-data:/var/lib/weaviate semitechnologies/weaviate:latest",
+              "tags": [
+                "Docker部署",
+                "AI相关",
+                "企业级"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "storage",
+      "name": "存储系统",
+      "icon": "💾",
+      "accent": "cyan",
+      "description": "从单盘文件系统到分布式对象存储，搭建 NAS 数据底座的核心组件",
+      "groups": [
+        {
+          "id": "distributed",
+          "name": "分布式存储",
+          "items": [
+            {
+              "id": "minio",
+              "name": "MinIO",
+              "desc": "兼容 S3 协议的高性能对象存储，适合自建私有云与异地备份",
+              "license": "AGPL-3.0",
+              "github": "minio/minio",
+              "website": "https://min.io/",
+              "docs": "https://min.io/docs/minio/linux/index.html",
+              "docker": "docker run -d --name minio -e MINIO_ROOT_USER=admin -e MINIO_ROOT_PASSWORD=xxx -p 9000:9000 -p 9001:9001 -v minio-data:/data minio/minio:latest server /data --console-address :9001",
+              "tags": [
+                "Docker部署",
+                "自托管",
+                "高性能",
+                "企业级"
+              ],
+              "featured": true,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "ceph",
+              "name": "Ceph",
+              "desc": "成熟的统一分布式存储，同时提供对象、块与文件三种访问接口",
+              "license": "LGPL-2.1",
+              "github": "ceph/ceph",
+              "website": "https://ceph.io/",
+              "docs": "https://docs.ceph.com/",
+              "docker": "docker run -d --name ceph -p 6789:6789 ceph/ceph:latest",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "分布式",
+                "企业级"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "seaweedfs",
+              "name": "SeaweedFS",
+              "desc": "轻量分布式对象存储，擅长海量小文件存取，部署和运维相对简单",
+              "license": "Apache-2.0",
+              "github": "seaweedfs/seaweedfs",
+              "docs": "https://github.com/seaweedfs/seaweedfs/wiki",
+              "docker": "docker run -d --name seaweedfs -p 9333:9333 -p 8080:8080 -v seaweed-data:/data chrislusf/seaweedfs:latest server -dir=/data",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "分布式",
+                "轻量"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "object",
+          "name": "对象与文件存储",
+          "items": [
+            {
+              "id": "juicefs",
+              "name": "JuiceFS",
+              "desc": "云原生分布式文件系统，把对象存储挂载为可共享的 POSIX 目录",
+              "license": "Apache-2.0",
+              "github": "juicedata/juicefs",
+              "website": "https://juicefs.com/",
+              "docs": "https://juicefs.com/docs/community/introduction/",
+              "tags": [
+                "开源免费",
+                "分布式",
+                "进阶"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "fastdfs",
+              "name": "FastDFS",
+              "desc": "国产轻量分布式文件存储，按文件 ID 直接访问，适合图片与视频",
+              "license": "GPL-3.0",
+              "github": "happyfish100/fastdfs",
+              "tags": [
+                "国产",
+                "开源免费",
+                "分布式",
+                "轻量"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "nextcloud",
+              "name": "Nextcloud",
+              "desc": "自托管网盘与协作平台，提供文件同步、分享和在线文档编辑",
+              "license": "AGPL-3.0",
+              "github": "nextcloud/server",
+              "website": "https://nextcloud.com/",
+              "docs": "https://docs.nextcloud.com/",
+              "docker": "docker run -d --name nextcloud -p 8080:80 -v nextcloud-data:/var/www/html nextcloud:latest",
+              "tags": [
+                "Docker部署",
+                "自托管",
+                "企业级"
+              ],
+              "featured": true,
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "fs",
+          "name": "本地文件系统",
+          "items": [
+            {
+              "id": "zfs",
+              "name": "ZFS",
+              "desc": "企业级文件系统，内置快照、数据校验与卷管理，完整性保护极强",
+              "license": "CDDL-1.0",
+              "github": "openzfs/zfs",
+              "website": "https://openzfs.org/",
+              "docs": "https://openzfs.github.io/openzfs-docs/",
+              "tags": [
+                "开源免费",
+                "企业级",
+                "进阶"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "glusterfs",
+              "name": "GlusterFS",
+              "desc": "分布式文件系统，聚合多台服务器磁盘形成统一命名空间",
+              "license": "GPL-2.0",
+              "github": "gluster/glusterfs",
+              "website": "https://www.gluster.org/",
+              "docs": "https://docs.gluster.org/en/latest/",
+              "tags": [
+                "开源免费",
+                "分布式",
+                "进阶"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "btrfs",
+              "name": "Btrfs",
+              "desc": "Linux 现代文件系统，支持快照、子卷与在线扩容，采用写时复制",
+              "license": "GPL-2.0",
+              "github": "btrfs/linux-btrfs",
+              "docs": "https://btrfs.readthedocs.io/en/latest/",
+              "tags": [
+                "开源免费",
+                "进阶"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cache",
+      "name": "缓存组件",
+      "icon": "⚡",
+      "accent": "indigo",
+      "description": "用内存换速度，降低数据库压力、提升接口响应速度的关键组件",
+      "groups": [
+        {
+          "id": "cache",
+          "name": "缓存组件",
+          "items": [
+            {
+              "id": "redis",
+              "name": "Redis",
+              "desc": "内存数据结构存储，支持字符串、哈希与列表，缓存和队列场景通吃",
+              "license": "BSD-3-Clause",
+              "github": "redis/redis",
+              "website": "https://redis.io/",
+              "docs": "https://redis.io/docs/",
+              "docker": "docker run -d --name redis -p 6379:6379 -v redis-data:/data redis:7-alpine",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "高性能"
+              ],
+              "featured": true,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "memcached",
+              "name": "Memcached",
+              "desc": "老牌纯内存键值缓存，协议简单且支持多线程，适合简单高速缓存",
+              "license": "BSD-3-Clause",
+              "github": "memcached/memcached",
+              "website": "https://memcached.org/",
+              "docs": "https://github.com/memcached/memcached/wiki",
+              "docker": "docker run -d --name memcached -p 11211:11211 memcached:latest",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "轻量"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "keydb",
+              "name": "KeyDB",
+              "desc": "Redis 的多线程兼容分支，吞吐更高并支持多主复制，迁移成本低",
+              "license": "BSD-3-Clause",
+              "github": "SnapChat/KeyDB",
+              "docs": "https://docs.keydb.dev/",
+              "docker": "docker run -d --name keydb -p 6379:6379 -v keydb-data:/data eqalpha/keydb:latest",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "高性能"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "dragonfly",
+              "name": "Dragonfly",
+              "desc": "兼容 Redis API 的现代内存存储，多线程架构，内存利用效率更高",
+              "license": "BSL-1.1",
+              "github": "dragonflydb/dragonfly",
+              "website": "https://www.dragonflydb.io/",
+              "docs": "https://www.dragonflydb.io/docs/",
+              "docker": "docker run -d --name dragonfly -p 6379:6379 --ulimit memlock=-1 -v dragonfly-data:/data docker.dragonflydb.io/dragonflydb/dragonfly:latest",
+              "tags": [
+                "Docker部署",
+                "高性能"
+              ],
+              "featured": true,
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "framework",
+      "name": "开发框架与运行时",
+      "icon": "🧩",
+      "accent": "amber",
+      "description": "从后端服务到前端界面，覆盖主流开发框架与语言运行时的选型参考。",
+      "groups": [
+        {
+          "id": "backend",
+          "name": "后端框架",
+          "items": [
+            {
+              "id": "spring-boot",
+              "name": "Spring Boot",
+              "desc": "通过约定大于配置简化 Java 企业应用搭建，内置依赖管理与嵌入式服务器，开箱即用。",
+              "license": "Apache-2.0",
+              "github": "spring-projects/spring-boot",
+              "website": "https://spring.io/projects/spring-boot",
+              "docs": "https://docs.spring.io/spring-boot/",
+              "tags": [
+                "企业级",
+                "后端"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "django",
+              "name": "Django",
+              "desc": "自带 ORM 与后台管理的 Python 全栈框架，让数据库驱动的网站从建模到上线一气呵成。",
+              "license": "BSD-3-Clause",
+              "github": "django/django",
+              "website": "https://www.djangoproject.com/",
+              "docs": "https://docs.djangoproject.com/",
+              "tags": [
+                "后端",
+                "开源免费"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "fastapi",
+              "name": "FastAPI",
+              "desc": "基于类型注解自动生成接口文档与参数校验，异步性能出色，是构建 AI 服务的热门选择。",
+              "license": "MIT",
+              "github": "fastapi/fastapi",
+              "website": "https://fastapi.tiangolo.com/",
+              "docs": "https://fastapi.tiangolo.com/",
+              "tags": [
+                "后端",
+                "轻量",
+                "AI相关"
+              ],
+              "featured": true,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "goframe",
+              "name": "GoFrame",
+              "desc": "国产 Go 通用开发框架，提供 ORM、配置与微服务组件，帮团队快速落地企业级后端。",
+              "license": "MIT",
+              "github": "gogf/gf",
+              "website": "https://goframe.org/",
+              "tags": [
+                "国产",
+                "后端",
+                "开源免费"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "nestjs",
+              "name": "NestJS",
+              "desc": "借鉴 Angular 的分层架构与依赖注入，用 TypeScript 构建可维护、可扩展的服务端应用。",
+              "license": "MIT",
+              "github": "nestjs/nest",
+              "website": "https://nestjs.com/",
+              "docs": "https://docs.nestjs.com/",
+              "tags": [
+                "后端",
+                "企业级"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "gin",
+              "name": "Gin",
+              "desc": "高性能 Go Web 框架，路由与中间件简洁高效，适合快速开发 API 和轻量服务。",
+              "license": "MIT",
+              "github": "gin-gonic/gin",
+              "website": "https://gin-gonic.com/",
+              "docs": "https://gin-gonic.com/docs/",
+              "tags": [
+                "后端",
+                "轻量"
+              ],
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "frontend",
+          "name": "前端框架",
+          "items": [
+            {
+              "id": "vue",
+              "name": "Vue",
+              "desc": "渐进式前端框架，响应式数据绑定与单文件组件上手快，适合从局部增强到大型单页应用。",
+              "license": "MIT",
+              "github": "vuejs/core",
+              "website": "https://vuejs.org/",
+              "docs": "https://vuejs.org/guide/introduction.html",
+              "tags": [
+                "前端",
+                "开源免费",
+                "国产"
+              ],
+              "featured": true,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "react",
+              "name": "React",
+              "desc": "以组件和单向数据流构建界面，生态庞大灵活，适合复杂交互与跨端应用开发。",
+              "license": "MIT",
+              "github": "facebook/react",
+              "website": "https://react.dev/",
+              "tags": [
+                "前端",
+                "企业级"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "nextjs",
+              "name": "Next.js",
+              "desc": "基于 React 的全栈框架，内置路由、服务端渲染与构建优化，开箱即得生产级站点。",
+              "license": "MIT",
+              "github": "vercel/next.js",
+              "website": "https://nextjs.org/",
+              "docs": "https://nextjs.org/docs",
+              "tags": [
+                "前端",
+                "后端",
+                "云原生"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "nuxt",
+              "name": "Nuxt",
+              "desc": "基于 Vue 的全栈框架，约定式目录与自动导入减少配置，轻松实现服务端渲染和静态生成。",
+              "license": "MIT",
+              "github": "nuxt/nuxt",
+              "website": "https://nuxt.com/",
+              "docs": "https://nuxt.com/docs",
+              "tags": [
+                "前端",
+                "后端"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "svelte",
+              "name": "Svelte",
+              "desc": "在编译阶段把组件转为原生 JS，无需虚拟 DOM，打包体积小、运行时开销低。",
+              "license": "MIT",
+              "github": "sveltejs/svelte",
+              "website": "https://svelte.dev/",
+              "docs": "https://svelte.dev/docs",
+              "tags": [
+                "前端",
+                "轻量"
+              ],
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "mobile",
+          "name": "移动端",
+          "items": [
+            {
+              "id": "flutter",
+              "name": "Flutter",
+              "desc": "用一套 Dart 代码编译出 iOS 与 Android 应用，自绘引擎保证多端界面高度一致。",
+              "license": "BSD-3-Clause",
+              "github": "flutter/flutter",
+              "website": "https://flutter.dev/",
+              "docs": "https://docs.flutter.dev/",
+              "tags": [
+                "前端",
+                "开源免费"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "react-native",
+              "name": "React Native",
+              "desc": "用 React 写法开发原生移动应用，复用组件化思路，共享业务逻辑并调用原生能力。",
+              "license": "MIT",
+              "github": "facebook/react-native",
+              "website": "https://reactnative.dev/",
+              "docs": "https://reactnative.dev/docs/getting-started",
+              "tags": [
+                "前端",
+                "开源免费"
+              ],
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "runtime",
+          "name": "语言与运行时",
+          "items": [
+            {
+              "id": "python",
+              "name": "Python",
+              "desc": "语法简洁、生态丰富的通用语言，在数据科学、自动化与 AI 领域是首选运行时。",
+              "license": "Python-2.0",
+              "github": "python/cpython",
+              "website": "https://www.python.org/",
+              "docs": "https://docs.python.org/",
+              "tags": [
+                "开源免费"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "nodejs",
+              "name": "Node.js",
+              "desc": "基于 V8 的 JavaScript 运行时，事件驱动非阻塞 I/O，让前端开发者也能编写服务端。",
+              "license": "MIT",
+              "github": "nodejs/node",
+              "website": "https://nodejs.org/",
+              "tags": [
+                "开源免费"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "go",
+              "name": "Go",
+              "desc": "编译型静态语言，语法简单、原生并发支持好，适合构建高性能服务与命令行工具。",
+              "license": "BSD-3-Clause",
+              "github": "golang/go",
+              "website": "https://go.dev/",
+              "tags": [
+                "开源免费"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "rust",
+              "name": "Rust",
+              "desc": "无垃圾回收的系统级语言，靠所有权机制保证内存安全，兼顾性能与并发可靠。",
+              "license": "MIT OR Apache-2.0",
+              "github": "rust-lang/rust",
+              "website": "https://www.rust-lang.org/",
+              "docs": "https://doc.rust-lang.org/",
+              "tags": [
+                "开源免费"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "deno",
+              "name": "Deno",
+              "desc": "注重安全的 JavaScript 与 TypeScript 运行时，默认权限管控并内置工具链，免去复杂配置。",
+              "license": "MIT",
+              "github": "denoland/deno",
+              "website": "https://deno.com/",
+              "docs": "https://docs.deno.com/",
+              "tags": [
+                "开源免费",
+                "轻量"
+              ],
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "middleware",
+      "name": "中间件",
+      "icon": "🔗",
+      "accent": "emerald",
+      "description": "连接服务与数据的纽带，涵盖消息、网关、注册发现与日志采集",
+      "groups": [
+        {
+          "id": "mq",
+          "name": "消息队列",
+          "items": [
+            {
+              "id": "kafka",
+              "name": "Apache Kafka",
+              "desc": "分布式事件流平台，高吞吐处理日志与消息，是大数据管道的核心",
+              "license": "Apache-2.0",
+              "github": "apache/kafka",
+              "website": "https://kafka.apache.org/",
+              "docs": "https://kafka.apache.org/documentation/",
+              "docker": "docker run -d --name kafka -p 9092:9092 apache/kafka:latest",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "分布式",
+                "高性能"
+              ],
+              "featured": true,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "rabbitmq",
+              "name": "RabbitMQ",
+              "desc": "成熟消息代理，支持 AMQP 与多种交换路由，业务异步解耦常用",
+              "license": "MPL-2.0",
+              "github": "rabbitmq/rabbitmq-server",
+              "website": "https://www.rabbitmq.com/",
+              "docs": "https://www.rabbitmq.com/docs",
+              "docker": "docker run -d --name rabbitmq -p 5672:5672 -p 15672:15672 -v rabbitmq-data:/var/lib/rabbitmq rabbitmq:3-management",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "企业级"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "rocketmq",
+              "name": "Apache RocketMQ",
+              "desc": "国产分布式消息中间件，低延迟高可靠，电商与金融场景使用广泛",
+              "license": "Apache-2.0",
+              "github": "apache/rocketmq",
+              "website": "https://rocketmq.apache.org/",
+              "docs": "https://rocketmq.apache.org/docs/",
+              "docker": "docker run -d --name rocketmq -p 9876:9876 -v rocketmq-data:/home/rocketmq/store apache/rocketmq:latest",
+              "tags": [
+                "Docker部署",
+                "国产",
+                "分布式",
+                "高性能"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "nats",
+              "name": "NATS",
+              "desc": "轻量高性能消息系统，低延迟发布订阅，适合微服务之间通信",
+              "license": "Apache-2.0",
+              "github": "nats-io/nats-server",
+              "website": "https://nats.io/",
+              "docs": "https://docs.nats.io/",
+              "docker": "docker run -d --name nats -p 4222:4222 -p 8222:8222 nats:latest -m 8222",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "轻量",
+                "高性能"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "gateway",
+          "name": "API 网关",
+          "items": [
+            {
+              "id": "kong",
+              "name": "Kong",
+              "desc": "基于 Nginx 的 API 网关，插件生态丰富，擅长企业级流量治理",
+              "license": "Apache-2.0",
+              "github": "Kong/kong",
+              "website": "https://konghq.com/",
+              "docs": "https://docs.konghq.com/",
+              "docker": "docker run -d --name kong -e KONG_DATABASE=off -p 8000:8000 -p 8001:8001 -p 8443:8443 kong:latest",
+              "tags": [
+                "Docker部署",
+                "企业级",
+                "高性能"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "apisix",
+              "name": "Apache APISIX",
+              "desc": "云原生高性能 API 网关，支持动态路由与插件热加载，扩展性强",
+              "license": "Apache-2.0",
+              "github": "apache/apisix",
+              "website": "https://apisix.apache.org/",
+              "docs": "https://apisix.apache.org/docs/apisix/getting-started/",
+              "docker": "docker run -d --name apisix -p 9080:9080 -p 9180:9180 apache/apisix:latest",
+              "tags": [
+                "Docker部署",
+                "国产",
+                "高性能"
+              ],
+              "featured": true,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "higress",
+              "name": "Higress",
+              "desc": "云原生 API 网关，兼容 Ingress 与 MCP 协议，内置流量治理能力",
+              "license": "Apache-2.0",
+              "github": "alibaba/higress",
+              "website": "https://higress.io/",
+              "tags": [
+                "国产",
+                "企业级"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "registry",
+          "name": "服务注册与配置",
+          "items": [
+            {
+              "id": "nacos",
+              "name": "Nacos",
+              "desc": "国产服务发现与配置中心，支持配置动态推送和实例健康检查",
+              "license": "Apache-2.0",
+              "github": "alibaba/nacos",
+              "website": "https://nacos.io/",
+              "docs": "https://nacos.io/docs/latest/",
+              "docker": "docker run -d --name nacos -e MODE=standalone -p 8848:8848 -p 9848:9848 nacos/nacos-server:latest",
+              "tags": [
+                "Docker部署",
+                "国产",
+                "企业级"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "consul",
+              "name": "HashiCorp Consul",
+              "desc": "服务发现与配置工具，内置健康检查、KV 存储和多数据中心支持",
+              "github": "hashicorp/consul",
+              "website": "https://www.consul.io/",
+              "docs": "https://developer.hashicorp.com/consul/docs",
+              "docker": "docker run -d --name consul -p 8500:8500 -p 8600:8600/udp hashicorp/consul:latest agent -dev -client=0.0.0.0",
+              "tags": [
+                "Docker部署",
+                "分布式",
+                "企业级"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "etcd",
+              "name": "etcd",
+              "desc": "高可靠分布式键值存储， Kubernetes 的元数据与配置底座",
+              "license": "Apache-2.0",
+              "github": "etcd-io/etcd",
+              "website": "https://etcd.io/",
+              "docs": "https://etcd.io/docs/latest/",
+              "docker": "docker run -d --name etcd -p 2379:2379 -p 2380:2380 -v etcd-data:/etcd-data quay.io/coreos/etcd:latest",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "分布式"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "logging",
+          "name": "日志系统",
+          "items": [
+            {
+              "id": "elasticsearch",
+              "name": "Elasticsearch (ELK Stack)",
+              "desc": "ELK 的核心搜索引擎，分布式全文检索与日志分析的事实标准",
+              "license": "Elastic-2.0",
+              "github": "elastic/elasticsearch",
+              "website": "https://www.elastic.co/elasticsearch/",
+              "docs": "https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html",
+              "docker": "docker run -d --name elasticsearch -e discovery.type=single-node -p 9200:9200 -v es-data:/usr/share/elasticsearch/data docker.elastic.co/elasticsearch/elasticsearch:8.12.0",
+              "tags": [
+                "Docker部署",
+                "企业级",
+                "分布式"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "fluent-bit",
+              "name": "Fluent Bit",
+              "desc": "轻量日志采集与转发器，资源占用低，统一收集后送往日志后端",
+              "license": "Apache-2.0",
+              "github": "fluent/fluent-bit",
+              "website": "https://fluentbit.io/",
+              "docs": "https://docs.fluentbit.io/manual",
+              "docker": "docker run -d --name fluent-bit -p 2020:2020 -v fluent-bit-config:/fluent-bit/etc fluent/fluent-bit:latest",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "轻量",
+                "高性能"
+              ],
+              "featured": false,
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "devops",
+      "name": "运维与 DevOps",
+      "icon": "🛠️",
+      "accent": "rose",
+      "description": "围绕容器、编排、持续交付与网络流量，整理自托管和日常运维的核心工具。",
+      "groups": [
+        {
+          "id": "container",
+          "name": "容器",
+          "items": [
+            {
+              "id": "docker",
+              "name": "Docker",
+              "desc": "把应用与依赖打包成镜像，实现环境一致与快速交付，是容器化部署的事实标准。",
+              "license": "Apache-2.0",
+              "github": "moby/moby",
+              "website": "https://www.docker.com/",
+              "docs": "https://docs.docker.com/",
+              "docker": "docker run -d --privileged --name dockerd docker:dind",
+              "tags": [
+                "开源免费",
+                "云原生"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "docker-compose",
+              "name": "Docker Compose",
+              "desc": "用一份 YAML 定义多容器应用，一条命令编排启动、网络与数据卷，适合本地与小规模部署。",
+              "license": "Apache-2.0",
+              "github": "docker/compose",
+              "website": "https://docs.docker.com/compose/",
+              "docs": "https://docs.docker.com/compose/",
+              "tags": [
+                "Docker部署",
+                "开源免费"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "portainer",
+              "name": "Portainer",
+              "desc": "轻量容器管理面板，通过浏览器可视化管理 Docker、Swarm 与 K8s，降低运维门槛。",
+              "license": "Zlib",
+              "github": "portainer/portainer",
+              "website": "https://www.portainer.io/",
+              "docs": "https://docs.portainer.io/",
+              "docker": "docker run -d --name portainer -p 8000:8000 -p 9443:9443 --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce:latest",
+              "tags": [
+                "Docker部署",
+                "自托管",
+                "企业级"
+              ],
+              "featured": true,
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "orchestration",
+          "name": "编排",
+          "items": [
+            {
+              "id": "kubernetes",
+              "name": "Kubernetes",
+              "desc": "生产级容器编排平台，负责服务发现、扩缩容与故障自愈，支撑大规模微服务稳定运行。",
+              "license": "Apache-2.0",
+              "github": "kubernetes/kubernetes",
+              "website": "https://kubernetes.io/",
+              "docs": "https://kubernetes.io/docs/",
+              "tags": [
+                "云原生",
+                "企业级"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "k3s",
+              "name": "K3s",
+              "desc": "轻量版 Kubernetes，单二进制、资源占用低，适合边缘设备与家庭自托管集群。",
+              "license": "Apache-2.0",
+              "github": "k3s-io/k3s",
+              "website": "https://k3s.io/",
+              "docs": "https://docs.k3s.io/",
+              "tags": [
+                "云原生",
+                "轻量",
+                "自托管"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "nomad",
+              "name": "Nomad",
+              "desc": "简单统一的编排调度器，可同时管理容器与二进制任务，部署运维比 K8s 更省心。",
+              "github": "hashicorp/nomad",
+              "website": "https://www.nomadproject.io/",
+              "docs": "https://developer.hashicorp.com/nomad/docs",
+              "tags": [
+                "云原生",
+                "企业级"
+              ],
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "cicd",
+          "name": "CI/CD",
+          "items": [
+            {
+              "id": "jenkins",
+              "name": "Jenkins",
+              "desc": "可扩展的自动化服务器，用大量插件拼装构建、测试与发布流水线，是老牌 CI/CD 选择。",
+              "license": "MIT",
+              "github": "jenkinsci/jenkins",
+              "website": "https://www.jenkins.io/",
+              "docs": "https://www.jenkins.io/doc/",
+              "docker": "docker run -d --name jenkins -p 8080:8080 -p 50000:50000 -v jenkins_home:/var/jenkins_home jenkins/jenkins:lts",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "企业级"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "gitea",
+              "name": "Gitea",
+              "desc": "轻量自托管 Git 服务，自带代码审查、Issue 与 Actions，几分钟搭起私有代码仓库。",
+              "license": "MIT",
+              "github": "go-gitea/gitea",
+              "website": "https://gitea.com/",
+              "docs": "https://docs.gitea.com/",
+              "docker": "docker run -d --name gitea -p 3000:3000 -p 222:22 -v gitea:/data gitea/gitea:latest",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "轻量"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "gitlab-ci",
+              "name": "GitLab CI",
+              "desc": "与 GitLab 仓库深度集成的持续集成能力，用一份配置文件定义流水线，覆盖完整交付流程。",
+              "license": "MIT",
+              "github": "gitlab-org/gitlab",
+              "website": "https://about.gitlab.com/",
+              "docs": "https://docs.gitlab.com/ee/ci/",
+              "docker": "docker run -d --name gitlab -p 80:80 -p 443:443 -p 22:22 -v gitlab_config:/etc/gitlab -v gitlab_logs:/var/log/gitlab -v gitlab_data:/var/opt/gitlab gitlab/gitlab-ce:latest",
+              "tags": [
+                "企业级",
+                "自托管",
+                "开源免费"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "drone",
+              "name": "Drone",
+              "desc": "基于容器的轻量持续集成引擎，每个流水线步骤都在容器中运行，配置简单且易自托管。",
+              "github": "drone/drone",
+              "website": "https://www.drone.io/",
+              "docs": "https://docs.drone.io/",
+              "tags": [
+                "自托管",
+                "云原生",
+                "开源免费"
+              ],
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "name": "网络与反向代理",
+          "items": [
+            {
+              "id": "traefik",
+              "name": "Traefik",
+              "desc": "云原生反向代理，自动发现容器并生成路由，内置证书申请与服务负载均衡。",
+              "license": "MIT",
+              "github": "traefik/traefik",
+              "website": "https://traefik.io/",
+              "docs": "https://doc.traefik.io/traefik/",
+              "docker": "docker run -d --name traefik -p 80:80 -p 8080:8080 -v /var/run/docker.sock:/var/run/docker.sock traefik:v3.0",
+              "tags": [
+                "Docker部署",
+                "云原生",
+                "自托管"
+              ],
+              "featured": true,
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "caddy",
+              "name": "Caddy",
+              "desc": "配置极简的 Web 服务器，自动申请和续期 HTTPS 证书，反向代理开箱即用。",
+              "license": "Apache-2.0",
+              "github": "caddyserver/caddy",
+              "website": "https://caddyserver.com/",
+              "docs": "https://caddyserver.com/docs/",
+              "docker": "docker run -d --name caddy -p 80:80 -p 443:443 -v caddy_data:/data -v caddy_config:/config caddy:latest",
+              "tags": [
+                "自托管",
+                "轻量"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "haproxy",
+              "name": "HAProxy",
+              "desc": "成熟的高性能四层七层负载均衡器，支撑高并发流量分发与健康检查，常用于关键业务入口。",
+              "license": "GPL-2.0-or-later",
+              "github": "haproxy/haproxy",
+              "website": "https://www.haproxy.org/",
+              "docs": "https://docs.haproxy.org/",
+              "tags": [
+                "企业级",
+                "轻量"
+              ],
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "learning",
+      "name": "学习资料库",
+      "icon": "📚",
+      "accent": "violet",
+      "description": "从 NAS 入门到自托管实战，收录可长期查阅的教程、文档与阅读资源",
+      "groups": [
+        {
+          "id": "nas-guide",
+          "name": "NAS 入门与搭建",
+          "items": [
+            {
+              "id": "learn-synology",
+              "name": "群晖官方支持中心",
+              "desc": "群晖官方帮助文档与教程，DSM 设置、套件安装和备份方案都能查到权威说明。",
+              "website": "https://www.synology.com/zh-cn/support",
+              "tags": [
+                "学习资料",
+                "NAS必备"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "learn-qnap",
+              "name": "威联通官方支持中心",
+              "desc": "威联通官方知识与下载中心，包含 QTS 系统、存储管理和应用使用的中文教程。",
+              "website": "https://www.qnap.com/zh-cn/support",
+              "tags": [
+                "学习资料",
+                "NAS必备"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "learn-unraid",
+              "name": "Unraid 官方文档",
+              "desc": "从系统安装、磁盘阵列到 Docker 与虚拟机，官方手册覆盖 Unraid 全部核心玩法。",
+              "website": "https://docs.unraid.net/",
+              "tags": [
+                "学习资料",
+                "NAS必备"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "learn-fnos",
+              "name": "飞牛 NAS 官方网站",
+              "desc": "国产飞牛系统的官方站点，了解系统特性、应用中心与新手上手信息。",
+              "website": "https://www.fnos.cn/",
+              "tags": [
+                "学习资料",
+                "国产",
+                "NAS必备"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "learn-docker",
+              "name": "Docker 官方文档",
+              "desc": "容器入门到镜像构建的权威手册，是学会在 NAS 上部署各种应用的第一课。",
+              "website": "https://docs.docker.com/",
+              "tags": [
+                "学习资料",
+                "Docker部署"
+              ],
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "selfhosted",
+          "name": "自托管实战",
+          "items": [
+            {
+              "id": "learn-awesome-selfhosted",
+              "name": "Awesome Selfhosted",
+              "desc": "按功能分类的自托管软件清单，找工具时先来这里筛一遍，几乎覆盖所有场景。",
+              "website": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+              "tags": [
+                "学习资料",
+                "自托管"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "learn-docker-compose",
+              "name": "Docker Compose 官方文档",
+              "desc": "多容器应用的编排指南，学会写 compose 文件后部署一整套服务会轻松很多。",
+              "website": "https://docs.docker.com/compose/",
+              "tags": [
+                "学习资料",
+                "Docker部署",
+                "进阶"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "learn-linuxserver",
+              "name": "LinuxServer.io 文档",
+              "desc": "常用容器镜像的官方说明，环境变量、路径映射和权限设置都写得很清楚。",
+              "website": "https://docs.linuxserver.io/",
+              "tags": [
+                "学习资料",
+                "Docker部署"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "learn-traefik-example",
+              "name": "Traefik 官方入门示例",
+              "desc": "官方提供的 Docker Compose 快速上手例子，适合理解反向代理与自动证书配置。",
+              "website": "https://doc.traefik.io/traefik/user-guides/docker-compose/basic-example/",
+              "tags": [
+                "学习资料",
+                "网络",
+                "进阶"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "learn-reddit-selfhosted",
+              "name": "r/selfhosted 社区",
+              "desc": "活跃的自托管讨论区，能看到真实部署经验、硬件选型和踩坑记录。",
+              "website": "https://www.reddit.com/r/selfhosted/",
+              "tags": [
+                "学习资料",
+                "自托管"
+              ],
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "docs",
+          "name": "技术文档合集",
+          "items": [
+            {
+              "id": "learn-mdn",
+              "name": "MDN Web Docs 中文",
+              "desc": "前端与 Web 技术的标准参考手册，查接口、看示例都极为可靠。",
+              "website": "https://developer.mozilla.org/zh-CN/",
+              "tags": [
+                "学习资料"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "learn-runoob",
+              "name": "菜鸟教程",
+              "desc": "中文编程入门站点，语言、数据库和运维工具都有简明示例，适合快速查语法。",
+              "website": "https://www.runoob.com/",
+              "tags": [
+                "学习资料",
+                "国产"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "learn-postgresql",
+              "name": "PostgreSQL 官方文档",
+              "desc": "数据库权威手册，索引、执行计划与参数调优章节尤其值得反复阅读。",
+              "website": "https://www.postgresql.org/docs/",
+              "tags": [
+                "学习资料",
+                "进阶"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "learn-redis",
+              "name": "Redis 官方文档",
+              "desc": "从数据类型到持久化和缓存策略，自建服务做缓存前应先读完这份文档。",
+              "website": "https://redis.io/docs/",
+              "tags": [
+                "学习资料",
+                "进阶"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "learn-mysql",
+              "name": "MySQL 参考手册",
+              "desc": "官方参考手册，建表、索引与性能调优问题基本都能在这里找到答案。",
+              "website": "https://dev.mysql.com/doc/",
+              "tags": [
+                "学习资料",
+                "进阶"
+              ],
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        },
+        {
+          "id": "reading",
+          "name": "电子书与博客",
+          "items": [
+            {
+              "id": "learn-ruanyifeng",
+              "name": "阮一峰的网络日志",
+              "desc": "经营多年的中文技术博客，科技评论与开发教程都写得通俗耐读。",
+              "website": "https://www.ruanyifeng.com/blog/",
+              "tags": [
+                "学习资料",
+                "国产"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "learn-liaoxuefeng",
+              "name": "廖雪峰的官方网站",
+              "desc": "编程入门教程站点，Git、Python 等系列教程适合系统性地从头学起。",
+              "website": "https://www.liaoxuefeng.com/",
+              "tags": [
+                "学习资料",
+                "国产"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "learn-coolshell",
+              "name": "酷壳 CoolShell",
+              "desc": "已故开发者陈皓留下的技术博客，对编程习惯和工程思维的讨论至今仍有启发。",
+              "website": "https://coolshell.cn/",
+              "tags": [
+                "学习资料",
+                "国产"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "learn-sspai",
+              "name": "少数派",
+              "desc": "数码效率社区，NAS 选购、家庭影院和自动化实践文章数量多且可操作性强。",
+              "website": "https://sspai.com/",
+              "tags": [
+                "学习资料",
+                "国产"
+              ],
+              "stars": null,
+              "pushedAt": null
+            },
+            {
+              "id": "learn-free-books",
+              "name": "免费编程书籍中文项目",
+              "desc": "持续维护的免费编程书单，按语言与方向分类，能找到不少可在线阅读的中文书。",
+              "website": "https://github.com/justjavac/free-programming-books-zh_CN",
+              "tags": [
+                "学习资料",
+                "国产"
+              ],
+              "stars": null,
+              "pushedAt": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,616 @@
+[
+  {
+    "id": "database",
+    "name": "数据库",
+    "icon": "🗃️",
+    "accent": "blue",
+    "description": "从关系型到向量检索，覆盖 NAS 上常见的数据持久化与查询场景",
+    "groups": [
+      {
+        "id": "relational",
+        "name": "关系型数据库",
+        "items": [
+          {
+            "id": "mysql",
+            "name": "MySQL",
+            "desc": "使用最广的开源关系数据库，Web 应用与中小型系统的默认选择",
+            "license": "GPL-2.0",
+            "github": "mysql/mysql-server",
+            "website": "https://www.mysql.com/",
+            "docs": "https://dev.mysql.com/doc/",
+            "docker": "docker run -d --name mysql -e MYSQL_ROOT_PASSWORD=xxx -p 3306:3306 -v mysql-data:/var/lib/mysql mysql:8.0",
+            "tags": ["Docker部署", "开源免费", "企业级"],
+            "featured": false
+          },
+          {
+            "id": "postgresql",
+            "name": "PostgreSQL",
+            "desc": "功能最完备的开源关系数据库，支持 JSON、地理信息与复杂查询",
+            "license": "PostgreSQL",
+            "github": "postgres/postgres",
+            "website": "https://www.postgresql.org/",
+            "docs": "https://www.postgresql.org/docs/",
+            "docker": "docker run -d --name pg -e POSTGRES_PASSWORD=xxx -p 5432:5432 -v pgdata:/var/lib/postgresql/data postgres:16",
+            "tags": ["Docker部署", "开源免费", "企业级"],
+            "featured": true
+          },
+          {
+            "id": "mariadb",
+            "name": "MariaDB",
+            "desc": "MySQL 的开源分支，兼容原协议并加入多种存储引擎与性能优化",
+            "license": "GPL-2.0",
+            "github": "mariadb/server",
+            "website": "https://mariadb.org/",
+            "docs": "https://mariadb.com/kb/en/documentation/",
+            "docker": "docker run -d --name mariadb -e MARIADB_ROOT_PASSWORD=xxx -p 3306:3306 -v mariadb-data:/var/lib/mysql mariadb:11",
+            "tags": ["Docker部署", "开源免费"],
+            "featured": false
+          },
+          {
+            "id": "sqlite",
+            "name": "SQLite",
+            "desc": "嵌入式零配置数据库，单文件存储，适合本地应用与移动端离线数据",
+            "license": "Public-Domain",
+            "github": "sqlite/sqlite",
+            "website": "https://www.sqlite.org/",
+            "docs": "https://www.sqlite.org/docs.html",
+            "tags": ["开源免费", "轻量"],
+            "featured": false
+          },
+          {
+            "id": "oracle-db",
+            "name": "Oracle Database",
+            "desc": "商业闭源关系数据库，面向金融与关键业务的大型系统，需购买授权",
+            "license": "Proprietary",
+            "website": "https://www.oracle.com/database/",
+            "docs": "https://docs.oracle.com/en/database/",
+            "tags": ["企业级"],
+            "featured": false
+          }
+        ]
+      },
+      {
+        "id": "nosql",
+        "name": "NoSQL 数据库",
+        "items": [
+          {
+            "id": "mongodb",
+            "name": "MongoDB",
+            "desc": "文档型 NoSQL 数据库，用 BSON 保存嵌套结构，字段结构可灵活变更",
+            "license": "SSPL-1.0",
+            "github": "mongodb/mongo",
+            "website": "https://www.mongodb.com/",
+            "docs": "https://www.mongodb.com/docs/",
+            "docker": "docker run -d --name mongo -p 27017:27017 -v mongodata:/data/db mongo:7",
+            "tags": ["Docker部署", "企业级"],
+            "featured": false
+          },
+          {
+            "id": "redis-db",
+            "name": "Redis",
+            "desc": "内存键值数据库，兼具丰富数据结构与持久化，常作缓存和轻量消息中介",
+            "license": "BSD-3-Clause",
+            "github": "redis/redis",
+            "website": "https://redis.io/",
+            "docs": "https://redis.io/docs/",
+            "docker": "docker run -d --name redis-db -p 6379:6379 -v redisdata:/data redis:7-alpine",
+            "tags": ["Docker部署", "开源免费", "高性能"],
+            "featured": false
+          },
+          {
+            "id": "cassandra",
+            "name": "Apache Cassandra",
+            "desc": "分布式宽列数据库，无单点故障，可跨机房扩展，适合海量持续写入",
+            "license": "Apache-2.0",
+            "github": "apache/cassandra",
+            "website": "https://cassandra.apache.org/",
+            "docs": "https://cassandra.apache.org/doc/latest/",
+            "docker": "docker run -d --name cassandra -p 9042:9042 -v cassandra-data:/var/lib/cassandra cassandra:5",
+            "tags": ["Docker部署", "开源免费", "分布式", "高性能"],
+            "featured": false
+          },
+          {
+            "id": "neo4j",
+            "name": "Neo4j",
+            "desc": "原生图数据库，用 Cypher 查询节点与关系，适合知识图谱和关联分析",
+            "license": "GPL-3.0",
+            "github": "neo4j/neo4j",
+            "website": "https://neo4j.com/",
+            "docs": "https://neo4j.com/docs/",
+            "docker": "docker run -d --name neo4j -e NEO4J_AUTH=neo4j/xxx -p 7474:7474 -p 7687:7687 -v neo4j-data:/data neo4j:5",
+            "tags": ["Docker部署", "企业级"],
+            "featured": false
+          }
+        ]
+      },
+      {
+        "id": "timeseries",
+        "name": "时序数据库",
+        "items": [
+          {
+            "id": "influxdb",
+            "name": "InfluxDB",
+            "desc": "专为时间序列数据设计的数据库，高吞吐写入，运维监控场景常用",
+            "license": "MIT",
+            "github": "influxdata/influxdb",
+            "website": "https://www.influxdata.com/",
+            "docs": "https://docs.influxdata.com/influxdb/v2/",
+            "docker": "docker run -d --name influxdb -p 8086:8086 -v influxdb-data:/var/lib/influxdb2 influxdb:2",
+            "tags": ["Docker部署", "开源免费", "高性能"],
+            "featured": false
+          },
+          {
+            "id": "timescaledb",
+            "name": "TimescaleDB",
+            "desc": "基于 PostgreSQL 的时序扩展，兼容 SQL 并提供自动分区与压缩",
+            "license": "Apache-2.0",
+            "github": "timescale/timescaledb",
+            "website": "https://www.timescale.com/",
+            "docs": "https://docs.timescale.com/",
+            "docker": "docker run -d --name timescaledb -e POSTGRES_PASSWORD=xxx -p 5432:5432 -v tsdata:/var/lib/postgresql/data timescale/timescaledb:latest-pg16",
+            "tags": ["Docker部署", "企业级"],
+            "featured": false
+          },
+          {
+            "id": "victoriametrics",
+            "name": "VictoriaMetrics",
+            "desc": "高性能时序数据库，兼容 Prometheus 远程写入协议，资源占用较低",
+            "license": "Apache-2.0",
+            "github": "VictoriaMetrics/VictoriaMetrics",
+            "website": "https://victoriametrics.com/",
+            "docs": "https://docs.victoriametrics.com/",
+            "docker": "docker run -d --name victoriametrics -p 8428:8428 -v vmdata:/victoria-metrics-data victoriametrics/victoria-metrics:latest",
+            "tags": ["Docker部署", "开源免费", "高性能"],
+            "featured": false
+          }
+        ]
+      },
+      {
+        "id": "newsql",
+        "name": "NewSQL 分布式数据库",
+        "items": [
+          {
+            "id": "tidb",
+            "name": "TiDB",
+            "desc": "国产分布式数据库，兼容 MySQL 协议，支持弹性扩缩容与 HTAP 混合负载",
+            "license": "Apache-2.0",
+            "github": "pingcap/tidb",
+            "website": "https://www.pingcap.com/",
+            "docs": "https://docs.pingcap.com/tidb/stable",
+            "docker": "docker run -d --name tidb -p 4000:4000 pingcap/tidb:latest",
+            "tags": ["Docker部署", "国产", "分布式", "企业级"],
+            "featured": true
+          },
+          {
+            "id": "cockroachdb",
+            "name": "CockroachDB",
+            "desc": "分布式 SQL 数据库，强一致并可跨区域部署，兼容 PostgreSQL 语法",
+            "license": "Apache-2.0",
+            "github": "cockroachdb/cockroach",
+            "website": "https://www.cockroachlabs.com/",
+            "docs": "https://www.cockroachlabs.com/docs/stable/",
+            "docker": "docker run -d --name cockroach -p 26257:26257 -p 8080:8080 cockroachdb/cockroach:latest start-single-node --insecure",
+            "tags": ["Docker部署", "分布式", "企业级"],
+            "featured": false
+          }
+        ]
+      },
+      {
+        "id": "vector",
+        "name": "向量数据库",
+        "items": [
+          {
+            "id": "milvus",
+            "name": "Milvus",
+            "desc": "开源向量数据库，面向十亿级相似度检索，是 AI 应用的主流底座",
+            "license": "Apache-2.0",
+            "github": "milvus-io/milvus",
+            "website": "https://milvus.io/",
+            "docs": "https://milvus.io/docs",
+            "docker": "docker run -d --name milvus -p 19530:19530 -p 9091:9091 -v milvus-data:/var/lib/milvus milvusdb/milvus:latest",
+            "tags": ["Docker部署", "开源免费", "AI相关", "分布式"],
+            "featured": false
+          },
+          {
+            "id": "chroma",
+            "name": "Chroma",
+            "desc": "轻量嵌入式向量数据库，接口简洁，适合本地 RAG 应用快速原型开发",
+            "license": "Apache-2.0",
+            "github": "chroma-core/chroma",
+            "website": "https://www.trychroma.com/",
+            "docs": "https://docs.trychroma.com/",
+            "docker": "docker run -d --name chroma -p 8000:8000 -v chroma-data:/chroma/chroma chromadb/chroma:latest",
+            "tags": ["Docker部署", "AI相关", "轻量"],
+            "featured": false
+          },
+          {
+            "id": "qdrant",
+            "name": "Qdrant",
+            "desc": "向量数据库，支持带条件过滤的相似度检索，Rust 实现且部署简单",
+            "license": "Apache-2.0",
+            "github": "qdrant/qdrant",
+            "website": "https://qdrant.tech/",
+            "docs": "https://qdrant.tech/documentation/",
+            "docker": "docker run -d --name qdrant -p 6333:6333 -p 6334:6334 -v qdrant-storage:/qdrant/storage qdrant/qdrant:latest",
+            "tags": ["Docker部署", "AI相关", "高性能"],
+            "featured": false
+          },
+          {
+            "id": "weaviate",
+            "name": "Weaviate",
+            "desc": "向量数据库，内置向量化模块，支持混合检索与 GraphQL 查询接口",
+            "license": "BSD-3-Clause",
+            "github": "weaviate/weaviate",
+            "website": "https://weaviate.io/",
+            "docs": "https://docs.weaviate.io/",
+            "docker": "docker run -d --name weaviate -p 8080:8080 -e AUTHENTICATION_ANONYMOUS_ACCESS_ENABLED=true -e PERSISTENCE_DATA_PATH=/var/lib/weaviate -v weaviate-data:/var/lib/weaviate semitechnologies/weaviate:latest",
+            "tags": ["Docker部署", "AI相关", "企业级"],
+            "featured": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "storage",
+    "name": "存储系统",
+    "icon": "💾",
+    "accent": "cyan",
+    "description": "从单盘文件系统到分布式对象存储，搭建 NAS 数据底座的核心组件",
+    "groups": [
+      {
+        "id": "distributed",
+        "name": "分布式存储",
+        "items": [
+          {
+            "id": "minio",
+            "name": "MinIO",
+            "desc": "兼容 S3 协议的高性能对象存储，适合自建私有云与异地备份",
+            "license": "AGPL-3.0",
+            "github": "minio/minio",
+            "website": "https://min.io/",
+            "docs": "https://min.io/docs/minio/linux/index.html",
+            "docker": "docker run -d --name minio -e MINIO_ROOT_USER=admin -e MINIO_ROOT_PASSWORD=xxx -p 9000:9000 -p 9001:9001 -v minio-data:/data minio/minio:latest server /data --console-address :9001",
+            "tags": ["Docker部署", "自托管", "高性能", "企业级"],
+            "featured": true
+          },
+          {
+            "id": "ceph",
+            "name": "Ceph",
+            "desc": "成熟的统一分布式存储，同时提供对象、块与文件三种访问接口",
+            "license": "LGPL-2.1",
+            "github": "ceph/ceph",
+            "website": "https://ceph.io/",
+            "docs": "https://docs.ceph.com/",
+            "docker": "docker run -d --name ceph -p 6789:6789 ceph/ceph:latest",
+            "tags": ["Docker部署", "开源免费", "分布式", "企业级"],
+            "featured": false
+          },
+          {
+            "id": "seaweedfs",
+            "name": "SeaweedFS",
+            "desc": "轻量分布式对象存储，擅长海量小文件存取，部署和运维相对简单",
+            "license": "Apache-2.0",
+            "github": "seaweedfs/seaweedfs",
+            "docs": "https://github.com/seaweedfs/seaweedfs/wiki",
+            "docker": "docker run -d --name seaweedfs -p 9333:9333 -p 8080:8080 -v seaweed-data:/data chrislusf/seaweedfs:latest server -dir=/data",
+            "tags": ["Docker部署", "开源免费", "分布式", "轻量"],
+            "featured": false
+          }
+        ]
+      },
+      {
+        "id": "object",
+        "name": "对象与文件存储",
+        "items": [
+          {
+            "id": "juicefs",
+            "name": "JuiceFS",
+            "desc": "云原生分布式文件系统，把对象存储挂载为可共享的 POSIX 目录",
+            "license": "Apache-2.0",
+            "github": "juicedata/juicefs",
+            "website": "https://juicefs.com/",
+            "docs": "https://juicefs.com/docs/community/introduction/",
+            "tags": ["开源免费", "分布式", "进阶"],
+            "featured": false
+          },
+          {
+            "id": "fastdfs",
+            "name": "FastDFS",
+            "desc": "国产轻量分布式文件存储，按文件 ID 直接访问，适合图片与视频",
+            "license": "GPL-3.0",
+            "github": "happyfish100/fastdfs",
+            "tags": ["国产", "开源免费", "分布式", "轻量"],
+            "featured": false
+          },
+          {
+            "id": "nextcloud",
+            "name": "Nextcloud",
+            "desc": "自托管网盘与协作平台，提供文件同步、分享和在线文档编辑",
+            "license": "AGPL-3.0",
+            "github": "nextcloud/server",
+            "website": "https://nextcloud.com/",
+            "docs": "https://docs.nextcloud.com/",
+            "docker": "docker run -d --name nextcloud -p 8080:80 -v nextcloud-data:/var/www/html nextcloud:latest",
+            "tags": ["Docker部署", "自托管", "企业级"],
+            "featured": true
+          }
+        ]
+      },
+      {
+        "id": "fs",
+        "name": "本地文件系统",
+        "items": [
+          {
+            "id": "zfs",
+            "name": "ZFS",
+            "desc": "企业级文件系统，内置快照、数据校验与卷管理，完整性保护极强",
+            "license": "CDDL-1.0",
+            "github": "openzfs/zfs",
+            "website": "https://openzfs.org/",
+            "docs": "https://openzfs.github.io/openzfs-docs/",
+            "tags": ["开源免费", "企业级", "进阶"],
+            "featured": false
+          },
+          {
+            "id": "glusterfs",
+            "name": "GlusterFS",
+            "desc": "分布式文件系统，聚合多台服务器磁盘形成统一命名空间",
+            "license": "GPL-2.0",
+            "github": "gluster/glusterfs",
+            "website": "https://www.gluster.org/",
+            "docs": "https://docs.gluster.org/en/latest/",
+            "tags": ["开源免费", "分布式", "进阶"],
+            "featured": false
+          },
+          {
+            "id": "btrfs",
+            "name": "Btrfs",
+            "desc": "Linux 现代文件系统，支持快照、子卷与在线扩容，采用写时复制",
+            "license": "GPL-2.0",
+            "github": "btrfs/linux-btrfs",
+            "docs": "https://btrfs.readthedocs.io/en/latest/",
+            "tags": ["开源免费", "进阶"],
+            "featured": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cache",
+    "name": "缓存组件",
+    "icon": "⚡",
+    "accent": "indigo",
+    "description": "用内存换速度，降低数据库压力、提升接口响应速度的关键组件",
+    "groups": [
+      {
+        "id": "cache",
+        "name": "缓存组件",
+        "items": [
+          {
+            "id": "redis",
+            "name": "Redis",
+            "desc": "内存数据结构存储，支持字符串、哈希与列表，缓存和队列场景通吃",
+            "license": "BSD-3-Clause",
+            "github": "redis/redis",
+            "website": "https://redis.io/",
+            "docs": "https://redis.io/docs/",
+            "docker": "docker run -d --name redis -p 6379:6379 -v redis-data:/data redis:7-alpine",
+            "tags": ["Docker部署", "开源免费", "高性能"],
+            "featured": true
+          },
+          {
+            "id": "memcached",
+            "name": "Memcached",
+            "desc": "老牌纯内存键值缓存，协议简单且支持多线程，适合简单高速缓存",
+            "license": "BSD-3-Clause",
+            "github": "memcached/memcached",
+            "website": "https://memcached.org/",
+            "docs": "https://github.com/memcached/memcached/wiki",
+            "docker": "docker run -d --name memcached -p 11211:11211 memcached:latest",
+            "tags": ["Docker部署", "开源免费", "轻量"],
+            "featured": false
+          },
+          {
+            "id": "keydb",
+            "name": "KeyDB",
+            "desc": "Redis 的多线程兼容分支，吞吐更高并支持多主复制，迁移成本低",
+            "license": "BSD-3-Clause",
+            "github": "SnapChat/KeyDB",
+            "docs": "https://docs.keydb.dev/",
+            "docker": "docker run -d --name keydb -p 6379:6379 -v keydb-data:/data eqalpha/keydb:latest",
+            "tags": ["Docker部署", "开源免费", "高性能"],
+            "featured": false
+          },
+          {
+            "id": "dragonfly",
+            "name": "Dragonfly",
+            "desc": "兼容 Redis API 的现代内存存储，多线程架构，内存利用效率更高",
+            "license": "BSL-1.1",
+            "github": "dragonflydb/dragonfly",
+            "website": "https://www.dragonflydb.io/",
+            "docs": "https://www.dragonflydb.io/docs/",
+            "docker": "docker run -d --name dragonfly -p 6379:6379 --ulimit memlock=-1 -v dragonfly-data:/data docker.dragonflydb.io/dragonflydb/dragonfly:latest",
+            "tags": ["Docker部署", "高性能"],
+            "featured": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "middleware",
+    "name": "中间件",
+    "icon": "🔗",
+    "accent": "emerald",
+    "description": "连接服务与数据的纽带，涵盖消息、网关、注册发现与日志采集",
+    "groups": [
+      {
+        "id": "mq",
+        "name": "消息队列",
+        "items": [
+          {
+            "id": "kafka",
+            "name": "Apache Kafka",
+            "desc": "分布式事件流平台，高吞吐处理日志与消息，是大数据管道的核心",
+            "license": "Apache-2.0",
+            "github": "apache/kafka",
+            "website": "https://kafka.apache.org/",
+            "docs": "https://kafka.apache.org/documentation/",
+            "docker": "docker run -d --name kafka -p 9092:9092 apache/kafka:latest",
+            "tags": ["Docker部署", "开源免费", "分布式", "高性能"],
+            "featured": true
+          },
+          {
+            "id": "rabbitmq",
+            "name": "RabbitMQ",
+            "desc": "成熟消息代理，支持 AMQP 与多种交换路由，业务异步解耦常用",
+            "license": "MPL-2.0",
+            "github": "rabbitmq/rabbitmq-server",
+            "website": "https://www.rabbitmq.com/",
+            "docs": "https://www.rabbitmq.com/docs",
+            "docker": "docker run -d --name rabbitmq -p 5672:5672 -p 15672:15672 -v rabbitmq-data:/var/lib/rabbitmq rabbitmq:3-management",
+            "tags": ["Docker部署", "开源免费", "企业级"],
+            "featured": false
+          },
+          {
+            "id": "rocketmq",
+            "name": "Apache RocketMQ",
+            "desc": "国产分布式消息中间件，低延迟高可靠，电商与金融场景使用广泛",
+            "license": "Apache-2.0",
+            "github": "apache/rocketmq",
+            "website": "https://rocketmq.apache.org/",
+            "docs": "https://rocketmq.apache.org/docs/",
+            "docker": "docker run -d --name rocketmq -p 9876:9876 -v rocketmq-data:/home/rocketmq/store apache/rocketmq:latest",
+            "tags": ["Docker部署", "国产", "分布式", "高性能"],
+            "featured": false
+          },
+          {
+            "id": "nats",
+            "name": "NATS",
+            "desc": "轻量高性能消息系统，低延迟发布订阅，适合微服务之间通信",
+            "license": "Apache-2.0",
+            "github": "nats-io/nats-server",
+            "website": "https://nats.io/",
+            "docs": "https://docs.nats.io/",
+            "docker": "docker run -d --name nats -p 4222:4222 -p 8222:8222 nats:latest -m 8222",
+            "tags": ["Docker部署", "开源免费", "轻量", "高性能"],
+            "featured": false
+          }
+        ]
+      },
+      {
+        "id": "gateway",
+        "name": "API 网关",
+        "items": [
+          {
+            "id": "kong",
+            "name": "Kong",
+            "desc": "基于 Nginx 的 API 网关，插件生态丰富，擅长企业级流量治理",
+            "license": "Apache-2.0",
+            "github": "Kong/kong",
+            "website": "https://konghq.com/",
+            "docs": "https://docs.konghq.com/",
+            "docker": "docker run -d --name kong -e KONG_DATABASE=off -p 8000:8000 -p 8001:8001 -p 8443:8443 kong:latest",
+            "tags": ["Docker部署", "企业级", "高性能"],
+            "featured": false
+          },
+          {
+            "id": "apisix",
+            "name": "Apache APISIX",
+            "desc": "云原生高性能 API 网关，支持动态路由与插件热加载，扩展性强",
+            "license": "Apache-2.0",
+            "github": "apache/apisix",
+            "website": "https://apisix.apache.org/",
+            "docs": "https://apisix.apache.org/docs/apisix/getting-started/",
+            "docker": "docker run -d --name apisix -p 9080:9080 -p 9180:9180 apache/apisix:latest",
+            "tags": ["Docker部署", "国产", "高性能"],
+            "featured": true
+          },
+          {
+            "id": "higress",
+            "name": "Higress",
+            "desc": "云原生 API 网关，兼容 Ingress 与 MCP 协议，内置流量治理能力",
+            "license": "Apache-2.0",
+            "github": "alibaba/higress",
+            "website": "https://higress.io/",
+            "tags": ["国产", "企业级"],
+            "featured": false
+          }
+        ]
+      },
+      {
+        "id": "registry",
+        "name": "服务注册与配置",
+        "items": [
+          {
+            "id": "nacos",
+            "name": "Nacos",
+            "desc": "国产服务发现与配置中心，支持配置动态推送和实例健康检查",
+            "license": "Apache-2.0",
+            "github": "alibaba/nacos",
+            "website": "https://nacos.io/",
+            "docs": "https://nacos.io/docs/latest/",
+            "docker": "docker run -d --name nacos -e MODE=standalone -p 8848:8848 -p 9848:9848 nacos/nacos-server:latest",
+            "tags": ["Docker部署", "国产", "企业级"],
+            "featured": false
+          },
+          {
+            "id": "consul",
+            "name": "HashiCorp Consul",
+            "desc": "服务发现与配置工具，内置健康检查、KV 存储和多数据中心支持",
+            "github": "hashicorp/consul",
+            "website": "https://www.consul.io/",
+            "docs": "https://developer.hashicorp.com/consul/docs",
+            "docker": "docker run -d --name consul -p 8500:8500 -p 8600:8600/udp hashicorp/consul:latest agent -dev -client=0.0.0.0",
+            "tags": ["Docker部署", "分布式", "企业级"],
+            "featured": false
+          },
+          {
+            "id": "etcd",
+            "name": "etcd",
+            "desc": "高可靠分布式键值存储， Kubernetes 的元数据与配置底座",
+            "license": "Apache-2.0",
+            "github": "etcd-io/etcd",
+            "website": "https://etcd.io/",
+            "docs": "https://etcd.io/docs/latest/",
+            "docker": "docker run -d --name etcd -p 2379:2379 -p 2380:2380 -v etcd-data:/etcd-data quay.io/coreos/etcd:latest",
+            "tags": ["Docker部署", "开源免费", "分布式"],
+            "featured": false
+          }
+        ]
+      },
+      {
+        "id": "logging",
+        "name": "日志系统",
+        "items": [
+          {
+            "id": "elasticsearch",
+            "name": "Elasticsearch (ELK Stack)",
+            "desc": "ELK 的核心搜索引擎，分布式全文检索与日志分析的事实标准",
+            "license": "Elastic-2.0",
+            "github": "elastic/elasticsearch",
+            "website": "https://www.elastic.co/elasticsearch/",
+            "docs": "https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html",
+            "docker": "docker run -d --name elasticsearch -e discovery.type=single-node -p 9200:9200 -v es-data:/usr/share/elasticsearch/data docker.elastic.co/elasticsearch/elasticsearch:8.12.0",
+            "tags": ["Docker部署", "企业级", "分布式"],
+            "featured": false
+          },
+          {
+            "id": "fluent-bit",
+            "name": "Fluent Bit",
+            "desc": "轻量日志采集与转发器，资源占用低，统一收集后送往日志后端",
+            "license": "Apache-2.0",
+            "github": "fluent/fluent-bit",
+            "website": "https://fluentbit.io/",
+            "docs": "https://docs.fluentbit.io/manual",
+            "docker": "docker run -d --name fluent-bit -p 2020:2020 -v fluent-bit-config:/fluent-bit/etc fluent/fluent-bit:latest",
+            "tags": ["Docker部署", "开源免费", "轻量", "高性能"],
+            "featured": false
+          }
+        ]
+      }
+    ]
+  }
+]
