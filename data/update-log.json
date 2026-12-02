@@ -1,0 +1,15 @@
+{
+  "lastRun": "2026-12-02T23:49:58+00:00",
+  "repositoriesChecked": 124,
+  "starValuesChanged": 123,
+  "failures": [
+    {
+      "repo": "gitlab-org/gitlab",
+      "error": "HTTP 404"
+    },
+    {
+      "repo": "btrfs/linux-btrfs",
+      "error": "HTTP 404"
+    }
+  ]
+}
