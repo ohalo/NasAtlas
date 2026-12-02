@@ -430,6 +430,23 @@
               "企业级"
             ],
             "featured": true
+          },
+          {
+            "id": "copyparty",
+            "name": "copyparty",
+            "desc": "便携式文件服务器，单文件提供 WebDAV、SFTP、断点续传上传与去重，适合 NAS 分享文件。",
+            "license": "MIT",
+            "github": "9001/copyparty",
+            "website": "https://github.com/9001/copyparty",
+            "tags": [
+              "自托管",
+              "NAS必备",
+              "开源免费",
+              "网络"
+            ],
+            "addedAt": "2026-12-02",
+            "stars": 47521,
+            "pushedAt": "2026-11-29T20:04:43Z"
           }
         ]
       },
@@ -781,6 +798,22 @@
               "高性能"
             ],
             "featured": false
+          },
+          {
+            "id": "signoz",
+            "name": "SigNoz",
+            "desc": "开源可观测平台，把日志、指标、链路追踪与告警放在同一套自托管系统中。",
+            "github": "SigNoz/signoz",
+            "website": "https://signoz.io/",
+            "tags": [
+              "自托管",
+              "监控",
+              "高性能",
+              "企业级"
+            ],
+            "addedAt": "2026-12-02",
+            "stars": 32775,
+            "pushedAt": "2026-12-02T03:47:54Z"
           }
         ]
       }

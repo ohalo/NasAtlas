@@ -334,6 +334,24 @@
             "addedAt": "2026-12-01",
             "stars": 67386,
             "pushedAt": "2026-11-30T00:00:00Z"
+          },
+          {
+            "id": "dozzle",
+            "name": "Dozzle",
+            "desc": "实时 Docker 日志查看器，在一个网页里跨容器搜索、过滤日志并查看资源指标。",
+            "license": "MIT",
+            "github": "amir20/dozzle",
+            "website": "https://dozzle.dev/",
+            "docs": "https://dozzle.dev/guide/getting-started",
+            "docker": "docker run -d -v /var/run/docker.sock:/var/run/docker.sock -v dozzle_data:/data -p 8080:8080 amir20/dozzle:latest",
+            "tags": [
+              "Docker部署",
+              "自托管",
+              "开源免费"
+            ],
+            "addedAt": "2026-12-02",
+            "stars": 15069,
+            "pushedAt": "2026-12-02T00:53:02Z"
           }
         ]
       },
@@ -379,6 +397,22 @@
               "云原生",
               "企业级"
             ]
+          },
+          {
+            "id": "dokploy",
+            "name": "Dokploy",
+            "desc": "开源自托管部署平台，支持应用与数据库一键部署、Docker Compose 编排和多服务器管理。",
+            "github": "Dokploy/dokploy",
+            "website": "https://dokploy.com/",
+            "tags": [
+              "自托管",
+              "云原生",
+              "Docker部署",
+              "进阶"
+            ],
+            "addedAt": "2026-12-02",
+            "stars": 38826,
+            "pushedAt": "2026-12-01T22:13:19Z"
           }
         ]
       },
@@ -443,6 +477,22 @@
               "云原生",
               "开源免费"
             ]
+          },
+          {
+            "id": "diun",
+            "name": "Diun",
+            "desc": "Docker 镜像更新提醒工具，定时检查镜像标签变化并通过多种通知渠道推送更新消息。",
+            "license": "MIT",
+            "github": "crazy-max/diun",
+            "website": "https://crazymax.dev/diun/",
+            "tags": [
+              "Docker部署",
+              "自托管",
+              "轻量"
+            ],
+            "addedAt": "2026-12-02",
+            "stars": 5148,
+            "pushedAt": "2026-11-28T00:12:08Z"
           }
         ]
       },

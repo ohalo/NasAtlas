@@ -80,6 +80,23 @@
               "开源免费",
               "影音"
             ]
+          },
+          {
+            "id": "holyarrs",
+            "name": "HolyArrs",
+            "desc": "自托管影音库管理工具，把影视、音乐、字幕与下载请求整合到单一 Go 服务中。",
+            "license": "AGPL-3.0",
+            "github": "HolyArrs/HolyArrs",
+            "website": "https://holyarrs.com",
+            "tags": [
+              "自托管",
+              "影音",
+              "Docker部署",
+              "轻量"
+            ],
+            "addedAt": "2026-12-02",
+            "stars": 3154,
+            "pushedAt": "2026-12-02T03:26:19Z"
           }
         ]
       },
@@ -259,6 +276,21 @@
             "addedAt": "2026-12-01",
             "stars": 212651,
             "pushedAt": "2026-11-30T00:00:00Z"
+          },
+          {
+            "id": "umbrelos",
+            "name": "umbrelOS",
+            "desc": "家用服务器操作系统，提供文件与照片备份、应用商店和一键安装自托管服务。",
+            "github": "getumbrel/umbrel",
+            "website": "https://umbrel.com/",
+            "tags": [
+              "自托管",
+              "NAS必备",
+              "开源免费"
+            ],
+            "addedAt": "2026-12-02",
+            "stars": 12657,
+            "pushedAt": "2026-11-25T16:08:35Z"
           }
         ]
       },
@@ -345,6 +377,24 @@
             "addedAt": "2026-12-01",
             "stars": 64817,
             "pushedAt": "2026-11-30T00:00:00Z"
+          },
+          {
+            "id": "edgeever",
+            "name": "EdgeEver",
+            "desc": "开源 AI 原生笔记与知识库，支持多端同步、思维导图和网页剪藏，可用 Docker 部署在 NAS 上。",
+            "license": "AGPL-3.0",
+            "github": "tianma-if/edgeever",
+            "website": "https://edgeever.org",
+            "docs": "https://edgeever.org/guides/best-practices",
+            "tags": [
+              "自托管",
+              "笔记",
+              "AI相关",
+              "Docker部署"
+            ],
+            "addedAt": "2026-12-02",
+            "stars": 3866,
+            "pushedAt": "2026-12-02T02:56:57Z"
           }
         ]
       },
@@ -522,6 +572,39 @@
             "addedAt": "2026-12-01",
             "stars": 38437,
             "pushedAt": "2026-11-30T00:00:00Z"
+          },
+          {
+            "id": "beszel",
+            "name": "Beszel",
+            "desc": "轻量服务器监控工具，通过 Hub 与 Agent 汇总多台 NAS 和主机的资源、容器指标并告警。",
+            "license": "MIT",
+            "github": "henrygd/beszel",
+            "website": "https://beszel.dev",
+            "tags": [
+              "自托管",
+              "监控",
+              "轻量",
+              "开源免费"
+            ],
+            "addedAt": "2026-12-02",
+            "stars": 27788,
+            "pushedAt": "2026-12-01T20:44:32Z"
+          },
+          {
+            "id": "gatus",
+            "name": "Gatus",
+            "desc": "开源服务可用性监控与状态页工具，支持 HTTP、TCP 等探测并在故障时发送告警通知。",
+            "license": "Apache-2.0",
+            "github": "TwiN/gatus",
+            "website": "https://gatus.io",
+            "tags": [
+              "自托管",
+              "监控",
+              "开源免费"
+            ],
+            "addedAt": "2026-12-02",
+            "stars": 13011,
+            "pushedAt": "2026-12-02T02:44:11Z"
           }
         ]
       },
@@ -601,6 +684,23 @@
               "开源免费",
               "网络"
             ]
+          },
+          {
+            "id": "termix",
+            "name": "Termix",
+            "desc": "自托管服务器管理平台，把 SSH、远程桌面、文件与 Docker 管理集中到一个 Web 界面。",
+            "license": "Apache-2.0",
+            "github": "Termix-SSH/Termix",
+            "website": "https://termix.site/",
+            "docs": "https://termix.site/guide/hosts",
+            "tags": [
+              "自托管",
+              "网络",
+              "进阶"
+            ],
+            "addedAt": "2026-12-02",
+            "stars": 16166,
+            "pushedAt": "2026-12-02T03:34:25Z"
           }
         ]
       },
