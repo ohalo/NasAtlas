@@ -90,6 +90,22 @@
               "企业级"
             ],
             "featured": false
+          },
+          {
+            "id": "clickhouse",
+            "name": "ClickHouse",
+            "desc": "高性能列式分析数据库，支持实时 SQL 查询与分布式部署，适合日志与指标分析。",
+            "license": "Apache-2.0",
+            "github": "ClickHouse/ClickHouse",
+            "website": "https://github.com/ClickHouse/ClickHouse",
+            "tags": [
+              "分布式",
+              "高性能",
+              "开源免费"
+            ],
+            "stars": 51318,
+            "pushedAt": "2026-12-03T02:23:02Z",
+            "addedAt": "2026-12-03"
           }
         ]
       },
@@ -778,6 +794,23 @@
             "featured": false,
             "stars": 9909,
             "pushedAt": "2026-12-02T05:33:12Z"
+          },
+          {
+            "id": "new-api",
+            "name": "New API",
+            "desc": "自托管 LLM 网关，兼容 OpenAI/Claude/Gemini 接口，提供模型路由、鉴权与用量计费。",
+            "license": "AGPL-3.0",
+            "github": "QuantumNous/new-api",
+            "website": "https://github.com/QuantumNous/new-api",
+            "tags": [
+              "AI相关",
+              "Docker部署",
+              "自托管",
+              "网络"
+            ],
+            "stars": 52925,
+            "pushedAt": "2026-12-02T11:06:24Z",
+            "addedAt": "2026-12-03"
           }
         ]
       },

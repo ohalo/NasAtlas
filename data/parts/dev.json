@@ -101,6 +101,23 @@
             ],
             "stars": 89665,
             "pushedAt": "2026-11-28T07:49:37Z"
+          },
+          {
+            "id": "appwrite",
+            "name": "Appwrite",
+            "desc": "开源后端即服务平台，提供认证、数据库、存储、函数与实时能力，可用 Docker 自托管。",
+            "license": "BSD-3-Clause",
+            "github": "appwrite/appwrite",
+            "website": "https://github.com/appwrite/appwrite",
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "后端",
+              "自托管"
+            ],
+            "stars": 58782,
+            "pushedAt": "2026-12-03T02:11:33Z",
+            "addedAt": "2026-12-03"
           }
         ]
       },
@@ -394,6 +411,38 @@
             "addedAt": "2026-12-02",
             "stars": 15075,
             "pushedAt": "2026-12-02T21:33:12Z"
+          },
+          {
+            "id": "dive",
+            "name": "dive",
+            "desc": "Docker 镜像层分析工具，用终端交互查看每层文件变化，帮助排查镜像体积与构建问题。",
+            "license": "MIT",
+            "github": "wagoodman/dive",
+            "website": "https://github.com/wagoodman/dive",
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "进阶"
+            ],
+            "stars": 54787,
+            "pushedAt": "2026-11-30T13:24:34Z",
+            "addedAt": "2026-12-03"
+          },
+          {
+            "id": "dockur-windows",
+            "name": "Windows inside Docker",
+            "desc": "在 Docker 容器中运行 Windows 虚拟机的开源项目，适合 NAS 上按需测试桌面环境。",
+            "license": "MIT",
+            "github": "dockur/windows",
+            "website": "https://github.com/dockur/windows",
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "进阶"
+            ],
+            "stars": 54457,
+            "pushedAt": "2026-11-13T20:16:49Z",
+            "addedAt": "2026-12-03"
           }
         ]
       },
@@ -547,6 +596,22 @@
             "addedAt": "2026-12-02",
             "stars": 5149,
             "pushedAt": "2026-11-28T00:12:08Z"
+          },
+          {
+            "id": "gogs",
+            "name": "Gogs",
+            "desc": "轻量自托管 Git 服务，用 Go 编写，提供仓库托管、代码浏览与基础协作功能。",
+            "license": "MIT",
+            "github": "gogs/gogs",
+            "website": "https://github.com/gogs/gogs",
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "自托管"
+            ],
+            "stars": 48025,
+            "pushedAt": "2026-12-01T23:33:50Z",
+            "addedAt": "2026-12-03"
           }
         ]
       },

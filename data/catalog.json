@@ -5,7 +5,7 @@
     "slogan": "探索你的 NAS、自托管与开源工具",
     "description": "面向 NAS 玩家、开发者与运维工程师的开源工具导航站。收录自托管应用、数据库、存储、缓存、开发框架、中间件与学习资料，一站式找到你需要的全部工具。",
     "repo": "https://github.com/ohalo/NasAtlas",
-    "total": 150,
+    "total": 164,
     "sectionCount": 8,
     "updatedAt": "2026-12-02"
   },
@@ -118,6 +118,23 @@
               "addedAt": "2026-12-02",
               "stars": 3181,
               "pushedAt": "2026-12-02T22:40:03Z"
+            },
+            {
+              "id": "nowen-video",
+              "name": "nowen-video",
+              "desc": "轻量级家庭媒体服务器，基于 Go/SQLite，支持影视自动刮削、HLS 播放与硬件转码，适合 NAS 部署。",
+              "license": "GPL-3.0",
+              "github": "cropflre/nowen-video",
+              "website": "https://github.com/cropflre/nowen-video",
+              "tags": [
+                "Docker部署",
+                "NAS必备",
+                "开源免费",
+                "影音"
+              ],
+              "stars": 253,
+              "pushedAt": "2026-11-25T06:36:52Z",
+              "addedAt": "2026-12-03"
             }
           ]
         },
@@ -332,6 +349,39 @@
               "addedAt": "2026-12-02",
               "stars": 12664,
               "pushedAt": "2026-11-25T16:08:35Z"
+            },
+            {
+              "id": "runtipi",
+              "name": "Runtipi",
+              "desc": "开源家庭服务器平台，一条命令安装，提供自托管应用商店与统一更新备份管理。",
+              "license": "GPL-3.0",
+              "github": "runtipi/runtipi",
+              "website": "https://github.com/runtipi/runtipi",
+              "tags": [
+                "Docker部署",
+                "NAS必备",
+                "开源免费",
+                "自托管"
+              ],
+              "stars": 9756,
+              "pushedAt": "2026-12-03T00:37:24Z",
+              "addedAt": "2026-12-03"
+            },
+            {
+              "id": "plane",
+              "name": "Plane",
+              "desc": "开源项目管理平台，支持任务看板、冲刺规划与文档管理，可替代 Jira 自托管使用。",
+              "license": "AGPL-3.0",
+              "github": "makeplane/plane",
+              "website": "https://github.com/makeplane/plane",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "自托管"
+              ],
+              "stars": 63647,
+              "pushedAt": "2026-12-02T11:52:16Z",
+              "addedAt": "2026-12-03"
             }
           ]
         },
@@ -676,6 +726,23 @@
               "addedAt": "2026-12-02",
               "stars": 13019,
               "pushedAt": "2026-12-02T02:44:11Z"
+            },
+            {
+              "id": "trendradar",
+              "name": "TrendRadar",
+              "desc": "自托管 AI 热点与舆情监控工具，聚合多平台资讯与 RSS，支持关键词筛选并推送告警。",
+              "license": "GPL-3.0",
+              "github": "sansan0/TrendRadar",
+              "website": "https://github.com/sansan0/TrendRadar",
+              "tags": [
+                "AI相关",
+                "Docker部署",
+                "监控",
+                "自托管"
+              ],
+              "stars": 64050,
+              "pushedAt": "2026-11-29T13:23:53Z",
+              "addedAt": "2026-12-03"
             }
           ]
         },
@@ -889,6 +956,70 @@
               ],
               "stars": 14073,
               "pushedAt": "2026-12-02T22:45:52Z"
+            },
+            {
+              "id": "stirling-pdf",
+              "name": "Stirling-PDF",
+              "desc": "自托管 PDF 工具箱，可在浏览器完成 PDF 拆分、合并、格式转换、OCR 与编辑。",
+              "github": "Stirling-Tools/Stirling-PDF",
+              "website": "https://github.com/Stirling-Tools/Stirling-PDF",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "自托管"
+              ],
+              "stars": 97947,
+              "pushedAt": "2026-12-02T22:19:09Z",
+              "addedAt": "2026-12-03"
+            },
+            {
+              "id": "mastodon",
+              "name": "Mastodon",
+              "desc": "自托管联邦微博服务，通过 ActivityPub 接入互通社群，搭建自己的社交媒体实例。",
+              "license": "AGPL-3.0",
+              "github": "mastodon/mastodon",
+              "website": "https://github.com/mastodon/mastodon",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "自托管",
+                "网络"
+              ],
+              "stars": 50655,
+              "pushedAt": "2026-12-03T00:57:40Z",
+              "addedAt": "2026-12-03"
+            },
+            {
+              "id": "librechat",
+              "name": "LibreChat",
+              "desc": "自托管 AI 对话平台，统一接入 OpenAI、Claude、本地模型等，支持 Agent、MCP 与多用户。",
+              "license": "MIT",
+              "github": "LibreChat-AI/LibreChat",
+              "website": "https://github.com/LibreChat-AI/LibreChat",
+              "tags": [
+                "AI相关",
+                "开源免费",
+                "自托管"
+              ],
+              "stars": 47771,
+              "pushedAt": "2026-12-03T02:22:20Z",
+              "addedAt": "2026-12-03"
+            },
+            {
+              "id": "serviette",
+              "name": "Serviette",
+              "desc": "无代码 RAG 服务，把文档与多种向量库保持同步，为自建知识库提供持续更新的问答。",
+              "license": "MIT",
+              "github": "pathwaycom/serviette",
+              "website": "https://github.com/pathwaycom/serviette",
+              "tags": [
+                "AI相关",
+                "开源免费",
+                "自托管"
+              ],
+              "stars": 58647,
+              "pushedAt": "2026-11-10T17:46:00Z",
+              "addedAt": "2026-12-03"
             }
           ]
         }
@@ -987,6 +1118,22 @@
               "featured": false,
               "stars": null,
               "pushedAt": null
+            },
+            {
+              "id": "clickhouse",
+              "name": "ClickHouse",
+              "desc": "高性能列式分析数据库，支持实时 SQL 查询与分布式部署，适合日志与指标分析。",
+              "license": "Apache-2.0",
+              "github": "ClickHouse/ClickHouse",
+              "website": "https://github.com/ClickHouse/ClickHouse",
+              "tags": [
+                "分布式",
+                "高性能",
+                "开源免费"
+              ],
+              "stars": 51318,
+              "pushedAt": "2026-12-03T02:23:02Z",
+              "addedAt": "2026-12-03"
             }
           ]
         },
@@ -1637,6 +1784,23 @@
               ],
               "stars": 89665,
               "pushedAt": "2026-11-28T07:49:37Z"
+            },
+            {
+              "id": "appwrite",
+              "name": "Appwrite",
+              "desc": "开源后端即服务平台，提供认证、数据库、存储、函数与实时能力，可用 Docker 自托管。",
+              "license": "BSD-3-Clause",
+              "github": "appwrite/appwrite",
+              "website": "https://github.com/appwrite/appwrite",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "后端",
+                "自托管"
+              ],
+              "stars": 58782,
+              "pushedAt": "2026-12-03T02:11:33Z",
+              "addedAt": "2026-12-03"
             }
           ]
         },
@@ -1978,6 +2142,23 @@
               "featured": false,
               "stars": 9909,
               "pushedAt": "2026-12-02T05:33:12Z"
+            },
+            {
+              "id": "new-api",
+              "name": "New API",
+              "desc": "自托管 LLM 网关，兼容 OpenAI/Claude/Gemini 接口，提供模型路由、鉴权与用量计费。",
+              "license": "AGPL-3.0",
+              "github": "QuantumNous/new-api",
+              "website": "https://github.com/QuantumNous/new-api",
+              "tags": [
+                "AI相关",
+                "Docker部署",
+                "自托管",
+                "网络"
+              ],
+              "stars": 52925,
+              "pushedAt": "2026-12-02T11:06:24Z",
+              "addedAt": "2026-12-03"
             }
           ]
         },
@@ -2195,6 +2376,38 @@
               "addedAt": "2026-12-02",
               "stars": 15075,
               "pushedAt": "2026-12-02T21:33:12Z"
+            },
+            {
+              "id": "dive",
+              "name": "dive",
+              "desc": "Docker 镜像层分析工具，用终端交互查看每层文件变化，帮助排查镜像体积与构建问题。",
+              "license": "MIT",
+              "github": "wagoodman/dive",
+              "website": "https://github.com/wagoodman/dive",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "进阶"
+              ],
+              "stars": 54787,
+              "pushedAt": "2026-11-30T13:24:34Z",
+              "addedAt": "2026-12-03"
+            },
+            {
+              "id": "dockur-windows",
+              "name": "Windows inside Docker",
+              "desc": "在 Docker 容器中运行 Windows 虚拟机的开源项目，适合 NAS 上按需测试桌面环境。",
+              "license": "MIT",
+              "github": "dockur/windows",
+              "website": "https://github.com/dockur/windows",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "进阶"
+              ],
+              "stars": 54457,
+              "pushedAt": "2026-11-13T20:16:49Z",
+              "addedAt": "2026-12-03"
             }
           ]
         },
@@ -2350,6 +2563,22 @@
               "addedAt": "2026-12-02",
               "stars": 5149,
               "pushedAt": "2026-11-28T00:12:08Z"
+            },
+            {
+              "id": "gogs",
+              "name": "Gogs",
+              "desc": "轻量自托管 Git 服务，用 Go 编写，提供仓库托管、代码浏览与基础协作功能。",
+              "license": "MIT",
+              "github": "gogs/gogs",
+              "website": "https://github.com/gogs/gogs",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "自托管"
+              ],
+              "stars": 48025,
+              "pushedAt": "2026-12-01T23:33:50Z",
+              "addedAt": "2026-12-03"
             }
           ]
         },
