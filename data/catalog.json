@@ -5,7 +5,7 @@
     "slogan": "探索你的 NAS、自托管与开源工具",
     "description": "面向 NAS 玩家、开发者与运维工程师的开源工具导航站。收录自托管应用、数据库、存储、缓存、开发框架、中间件与学习资料，一站式找到你需要的全部工具。",
     "repo": "https://github.com/ohalo/NasAtlas",
-    "total": 164,
+    "total": 174,
     "sectionCount": 8,
     "updatedAt": "2026-12-04"
   },
@@ -135,6 +135,22 @@
               "stars": 254,
               "pushedAt": "2026-11-25T06:36:52Z",
               "addedAt": "2026-12-03"
+            },
+            {
+              "id": "movie-data-capture",
+              "name": "Movie Data Capture",
+              "desc": "本地影视元数据刮削工具，借助 AI 为 Jellyfin、Emby 与 Plex 补全影片信息和海报。",
+              "license": "GPL-3.0",
+              "github": "mvdctop/Movie_Data_Capture",
+              "website": "https://www.mvdc.top",
+              "tags": [
+                "开源免费",
+                "影音",
+                "AI相关"
+              ],
+              "addedAt": "2026-12-04",
+              "stars": 7449,
+              "pushedAt": "2026-12-03T22:34:04Z"
             }
           ]
         },
@@ -382,6 +398,21 @@
               "stars": 63713,
               "pushedAt": "2026-12-03T21:08:16Z",
               "addedAt": "2026-12-03"
+            },
+            {
+              "id": "openmediavault",
+              "name": "openmediavault",
+              "desc": "基于 Debian 的开源 NAS 操作系统，通过 Web 界面管理存储、共享与插件，面向家庭和小型办公室。",
+              "github": "openmediavault/openmediavault",
+              "website": "https://www.openmediavault.org",
+              "tags": [
+                "NAS必备",
+                "开源免费",
+                "自托管"
+              ],
+              "addedAt": "2026-12-04",
+              "stars": 7138,
+              "pushedAt": "2026-12-03T13:56:14Z"
             }
           ]
         },
@@ -743,6 +774,23 @@
               "stars": 64066,
               "pushedAt": "2026-11-29T13:23:53Z",
               "addedAt": "2026-12-03"
+            },
+            {
+              "id": "pulse",
+              "name": "Pulse",
+              "desc": "自托管实时监控面板，集中展示 Proxmox VE、Docker、Kubernetes 与 TrueNAS 状态并推送告警。",
+              "license": "MIT",
+              "github": "rcourtman/Pulse",
+              "website": "https://pulserelay.pro",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "自托管",
+                "监控"
+              ],
+              "addedAt": "2026-12-04",
+              "stars": 7281,
+              "pushedAt": "2026-12-04T13:53:30Z"
             }
           ]
         },
@@ -849,6 +897,38 @@
               "addedAt": "2026-12-02",
               "stars": 16178,
               "pushedAt": "2026-12-02T04:50:24Z"
+            },
+            {
+              "id": "netboot-xyz",
+              "name": "netboot.xyz",
+              "desc": "基于 iPXE 的网络启动服务，可通过 PXE 菜单远程安装多种 Linux 与系统镜像。",
+              "license": "Apache-2.0",
+              "github": "netbootxyz/netboot.xyz",
+              "website": "https://netboot.xyz",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "网络"
+              ],
+              "addedAt": "2026-12-04",
+              "stars": 12786,
+              "pushedAt": "2026-12-04T13:52:07Z"
+            },
+            {
+              "id": "istoreos",
+              "name": "iStoreOS",
+              "desc": "基于 OpenWrt 的路由与 NAS 系统，提供易用的 Web 管理界面与插件商店，适合软路由和家庭网络。",
+              "github": "istoreos/istoreos",
+              "website": "https://site.istoreos.com",
+              "tags": [
+                "国产",
+                "开源免费",
+                "NAS必备",
+                "网络"
+              ],
+              "addedAt": "2026-12-04",
+              "stars": 8345,
+              "pushedAt": "2026-12-03T11:50:58Z"
             }
           ]
         },
@@ -1020,6 +1100,37 @@
               "stars": 58643,
               "pushedAt": "2026-11-10T17:46:00Z",
               "addedAt": "2026-12-03"
+            },
+            {
+              "id": "puter",
+              "name": "Puter",
+              "desc": "可自托管的开源个人云操作系统，在浏览器里提供桌面、文件存储与应用运行环境。",
+              "license": "AGPL-3.0",
+              "github": "HeyPuter/puter",
+              "website": "https://puter.com",
+              "tags": [
+                "开源免费",
+                "自托管"
+              ],
+              "addedAt": "2026-12-04",
+              "stars": 44321,
+              "pushedAt": "2026-12-04T02:14:10Z"
+            },
+            {
+              "id": "dawarich",
+              "name": "Dawarich",
+              "desc": "可自托管的 Google 时间线替代品，接收 OwnTracks 与 GPS 数据并在地图上回放个人位置历史。",
+              "license": "AGPL-3.0",
+              "github": "Freika/dawarich",
+              "website": "https://dawarich.app",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "进阶"
+              ],
+              "addedAt": "2026-12-04",
+              "stars": 11072,
+              "pushedAt": "2026-12-02T04:48:34Z"
             }
           ]
         }
@@ -2408,6 +2519,40 @@
               "stars": 54465,
               "pushedAt": "2026-11-13T20:16:49Z",
               "addedAt": "2026-12-03"
+            },
+            {
+              "id": "arcane",
+              "name": "Arcane",
+              "desc": "开源 Docker 管理 Web 界面，集中管理容器、镜像、数据卷与 Compose 项目，并支持接入远程主机。",
+              "license": "BSD-3-Clause",
+              "github": "getarcaneapp/arcane",
+              "website": "https://getarcane.app",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "自托管",
+                "进阶"
+              ],
+              "addedAt": "2026-12-04",
+              "stars": 10828,
+              "pushedAt": "2026-12-03T03:16:52Z"
+            },
+            {
+              "id": "proxmox-community-scripts",
+              "name": "Proxmox VE Helper-Scripts",
+              "desc": "Proxmox VE 社区脚本集，用交互式脚本快速创建 LXC 容器并部署常见自托管服务。",
+              "license": "MIT",
+              "github": "community-scripts/ProxmoxVE",
+              "website": "https://community-scripts.org",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "Docker部署",
+                "进阶"
+              ],
+              "addedAt": "2026-12-04",
+              "stars": 30251,
+              "pushedAt": "2026-12-04T13:21:51Z"
             }
           ]
         },
@@ -2475,6 +2620,23 @@
               "addedAt": "2026-12-02",
               "stars": 38881,
               "pushedAt": "2026-12-04T00:16:50Z"
+            },
+            {
+              "id": "homelab-gitops",
+              "name": "khuedoan/homelab",
+              "desc": "用 GitOps 自动化搭建家庭实验室的开源方案，一条命令从空磁盘交付 K3s 与自托管服务。",
+              "license": "GPL-3.0",
+              "github": "khuedoan/homelab",
+              "website": "https://homelab.khuedoan.com",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "云原生",
+                "进阶"
+              ],
+              "addedAt": "2026-12-04",
+              "stars": 9761,
+              "pushedAt": "2026-12-03T11:49:53Z"
             }
           ]
         },
