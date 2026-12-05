@@ -5,7 +5,7 @@
     "slogan": "探索你的 NAS、自托管与开源工具",
     "description": "面向 NAS 玩家、开发者与运维工程师的开源工具导航站。收录自托管应用、数据库、存储、缓存、开发框架、中间件与学习资料，一站式找到你需要的全部工具。",
     "repo": "https://github.com/ohalo/NasAtlas",
-    "total": 174,
+    "total": 182,
     "sectionCount": 8,
     "updatedAt": "2026-12-04"
   },
@@ -151,6 +151,39 @@
               "addedAt": "2026-12-04",
               "stars": 7449,
               "pushedAt": "2026-12-03T22:34:04Z"
+            },
+            {
+              "id": "music-tag-web",
+              "name": "Music Tag Web",
+              "desc": "音乐标签编辑与刮削工具，为本地音乐文件编辑元数据并从网络匹配封面和标签。",
+              "license": "GPL-3.0",
+              "github": "xhongc/music-tag-web",
+              "website": "https://github.com/xhongc/music-tag-web",
+              "tags": [
+                "国产",
+                "开源免费",
+                "影音"
+              ],
+              "addedAt": "2026-12-05",
+              "stars": 6236,
+              "pushedAt": "2026-11-20T07:11:14Z"
+            },
+            {
+              "id": "moviepilot",
+              "name": "MoviePilot",
+              "desc": "NAS 媒体库自动化管理工具，聚合订阅、下载与刮削，自动整理影视资源到媒体库。",
+              "license": "GPL-3.0",
+              "github": "jxxghp/MoviePilot",
+              "website": "https://github.com/jxxghp/MoviePilot",
+              "tags": [
+                "国产",
+                "开源免费",
+                "影音",
+                "进阶"
+              ],
+              "addedAt": "2026-12-05",
+              "stars": 12229,
+              "pushedAt": "2026-12-05T02:18:06Z"
             }
           ]
         },
@@ -413,6 +446,22 @@
               "addedAt": "2026-12-04",
               "stars": 7138,
               "pushedAt": "2026-12-03T13:56:14Z"
+            },
+            {
+              "id": "olares",
+              "name": "Olares",
+              "desc": "开源个人云操作系统，在自托管设备上集成应用运行、数据私有与 AI 助手能力。",
+              "license": "AGPL-3.0",
+              "github": "beclab/Olares",
+              "website": "https://github.com/beclab/Olares",
+              "tags": [
+                "自托管",
+                "AI相关",
+                "云原生"
+              ],
+              "addedAt": "2026-12-05",
+              "stars": 5404,
+              "pushedAt": "2026-12-04T18:55:09Z"
             }
           ]
         },
@@ -527,6 +576,37 @@
               "addedAt": "2026-12-02",
               "stars": 3939,
               "pushedAt": "2026-12-04T02:27:58Z"
+            },
+            {
+              "id": "journiv",
+              "name": "Journiv",
+              "desc": "自托管的私人日记应用，支持多日记本、情绪追踪、全文检索与 OIDC 登录。",
+              "github": "journiv/journiv-app",
+              "website": "https://github.com/journiv/journiv-app",
+              "tags": [
+                "自托管",
+                "笔记",
+                "开源免费"
+              ],
+              "addedAt": "2026-12-05",
+              "stars": 1271,
+              "pushedAt": "2026-09-28T04:35:33Z"
+            },
+            {
+              "id": "karakeep",
+              "name": "Karakeep",
+              "desc": "自托管稍后读与书签工具，保存链接、笔记和图片，并用 AI 自动打标签与全文检索。",
+              "license": "AGPL-3.0",
+              "github": "karakeep-app/karakeep",
+              "website": "https://github.com/karakeep-app/karakeep",
+              "tags": [
+                "自托管",
+                "笔记",
+                "AI相关"
+              ],
+              "addedAt": "2026-12-05",
+              "stars": 31041,
+              "pushedAt": "2026-12-03T07:56:18Z"
             }
           ]
         },
@@ -791,6 +871,22 @@
               "addedAt": "2026-12-04",
               "stars": 7281,
               "pushedAt": "2026-12-04T13:53:30Z"
+            },
+            {
+              "id": "scanopy",
+              "name": "Scanopy",
+              "desc": "自托管网络拓扑发现工具，自动扫描并绘制网络拓扑图，持续更新设备与连接关系。",
+              "license": "AGPL-3.0",
+              "github": "scanopy/scanopy",
+              "website": "https://github.com/scanopy/scanopy",
+              "tags": [
+                "自托管",
+                "网络",
+                "监控"
+              ],
+              "addedAt": "2026-12-05",
+              "stars": 6045,
+              "pushedAt": "2026-12-05T02:01:48Z"
             }
           ]
         },
@@ -929,6 +1025,22 @@
               "addedAt": "2026-12-04",
               "stars": 8345,
               "pushedAt": "2026-12-03T11:50:58Z"
+            },
+            {
+              "id": "zoraxy",
+              "name": "Zoraxy",
+              "desc": "轻量级反向代理与转发工具，用 Web 界面管理多域名、端口转发和 TCP/UDP 隧道。",
+              "license": "AGPL-3.0",
+              "github": "tobychui/zoraxy",
+              "website": "https://github.com/tobychui/zoraxy",
+              "tags": [
+                "开源免费",
+                "网络",
+                "轻量"
+              ],
+              "addedAt": "2026-12-05",
+              "stars": 5603,
+              "pushedAt": "2026-12-03T13:53:54Z"
             }
           ]
         },
@@ -1131,6 +1243,21 @@
               "addedAt": "2026-12-04",
               "stars": 11072,
               "pushedAt": "2026-12-02T04:48:34Z"
+            },
+            {
+              "id": "ezbookkeeping",
+              "name": "ezBookkeeping",
+              "desc": "开源自托管记账应用，支持多账本、收支统计与预算管理，适合个人和家庭长期使用。",
+              "license": "MIT",
+              "github": "mayswind/ezbookkeeping",
+              "website": "https://github.com/mayswind/ezbookkeeping",
+              "tags": [
+                "开源免费",
+                "自托管"
+              ],
+              "addedAt": "2026-12-05",
+              "stars": 6212,
+              "pushedAt": "2026-12-01T12:02:21Z"
             }
           ]
         }
