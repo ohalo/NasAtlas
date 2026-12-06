@@ -169,6 +169,38 @@
             "addedAt": "2026-12-05",
             "stars": 12233,
             "pushedAt": "2026-12-05T05:42:37Z"
+          },
+          {
+            "id": "mediacms",
+            "name": "MediaCMS",
+            "desc": "开源视频与媒体内容管理系统，可自建视频站点的上传、转码与分享平台。",
+            "license": "AGPL-3.0",
+            "github": "mediacms-io/mediacms",
+            "website": "https://github.com/mediacms-io/mediacms",
+            "tags": [
+              "影音",
+              "自托管",
+              "开源免费"
+            ],
+            "addedAt": "2026-12-06",
+            "stars": 5206,
+            "pushedAt": "2026-12-05T19:09:07Z"
+          },
+          {
+            "id": "fireshare",
+            "name": "Fireshare",
+            "desc": "自托管影音分享工具，可为视频和图片生成独立链接，方便对外分享媒体文件。",
+            "license": "GPL-3.0",
+            "github": "fireshare-app/fireshare",
+            "website": "https://github.com/fireshare-app/fireshare",
+            "tags": [
+              "影音",
+              "自托管",
+              "开源免费"
+            ],
+            "addedAt": "2026-12-06",
+            "stars": 1538,
+            "pushedAt": "2026-12-04T21:43:03Z"
           }
         ]
       },
@@ -1024,6 +1056,23 @@
             "addedAt": "2026-12-05",
             "stars": 5603,
             "pushedAt": "2026-12-05T03:24:15Z"
+          },
+          {
+            "id": "octelium",
+            "name": "Octelium",
+            "desc": "自托管统一零信任访问平台，可提供远程 VPN、ZTNA 网关与内网服务发布。",
+            "license": "AGPL-3.0",
+            "github": "octelium/octelium",
+            "website": "https://github.com/octelium/octelium",
+            "tags": [
+              "自托管",
+              "网络",
+              "开源免费",
+              "进阶"
+            ],
+            "addedAt": "2026-12-06",
+            "stars": 4233,
+            "pushedAt": "2026-12-05T12:57:56Z"
           }
         ]
       },
@@ -1239,6 +1288,38 @@
             "addedAt": "2026-12-05",
             "stars": 6215,
             "pushedAt": "2026-12-01T12:02:21Z"
+          },
+          {
+            "id": "zerobyte",
+            "name": "ZeroByte",
+            "desc": "面向自托管用户的备份自动化工具，基于 restic 实现定时备份与恢复管理。",
+            "license": "AGPL-3.0",
+            "github": "nicotsx/zerobyte",
+            "website": "https://github.com/nicotsx/zerobyte",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "进阶"
+            ],
+            "addedAt": "2026-12-06",
+            "stars": 7469,
+            "pushedAt": "2026-12-06T01:00:09Z"
+          },
+          {
+            "id": "bichon",
+            "name": "Bichon",
+            "desc": "用 Rust 编写的轻量级邮件归档工具，带 WebUI，可自建邮件存档与检索。",
+            "license": "AGPL-3.0",
+            "github": "rustmailer/bichon",
+            "website": "https://github.com/rustmailer/bichon",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "轻量"
+            ],
+            "addedAt": "2026-12-06",
+            "stars": 2132,
+            "pushedAt": "2026-12-05T11:31:23Z"
           }
         ]
       }

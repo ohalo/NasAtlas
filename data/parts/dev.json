@@ -561,6 +561,22 @@
             "addedAt": "2026-12-04",
             "stars": 9764,
             "pushedAt": "2026-12-03T11:49:53Z"
+          },
+          {
+            "id": "ansible-nas",
+            "name": "ansible-nas",
+            "desc": "基于 Ubuntu 与 Ansible 的 playbook，可搭建带常用服务的家庭服务器或 NAS。",
+            "license": "MIT",
+            "github": "davestephens/ansible-nas",
+            "website": "https://github.com/davestephens/ansible-nas",
+            "tags": [
+              "NAS必备",
+              "开源免费",
+              "进阶"
+            ],
+            "addedAt": "2026-12-06",
+            "stars": 3799,
+            "pushedAt": "2026-02-17T17:10:12Z"
           }
         ]
       },
