@@ -201,6 +201,55 @@
             "addedAt": "2026-12-06",
             "stars": 1538,
             "pushedAt": "2026-12-04T21:43:03Z"
+          },
+          {
+            "id": "lanraragi",
+            "name": "LANraragi",
+            "desc": "轻量级自托管漫画与同人志归档阅读器，支持标签管理、OPDS 与 Docker 部署。",
+            "license": "MIT",
+            "github": "Difegue/LANraragi",
+            "website": "https://lrr.tvc-16.science",
+            "docs": "https://github.com/Difegue/LANraragi/wiki",
+            "tags": [
+              "自托管",
+              "轻量",
+              "Docker部署"
+            ],
+            "addedAt": "2026-12-07",
+            "stars": 3167,
+            "pushedAt": "2026-12-07T00:44:11Z"
+          },
+          {
+            "id": "maloja",
+            "name": "maloja",
+            "desc": "自托管音乐收听记录数据库，统计个人听歌习惯并生成图表与榜单。",
+            "license": "GPL-3.0",
+            "github": "krateng/maloja",
+            "website": "https://github.com/krateng/maloja",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "影音"
+            ],
+            "addedAt": "2026-12-07",
+            "stars": 1895,
+            "pushedAt": "2026-12-04T11:53:56Z"
+          },
+          {
+            "id": "youtarr",
+            "name": "Youtarr",
+            "desc": "自托管 YouTube 频道订阅下载工具，自动整理并推送到 Plex、Emby 或 Jellyfin。",
+            "license": "ISC",
+            "github": "DialmasterOrg/Youtarr",
+            "website": "https://github.com/DialmasterOrg/Youtarr",
+            "tags": [
+              "自托管",
+              "下载",
+              "影音"
+            ],
+            "addedAt": "2026-12-07",
+            "stars": 1876,
+            "pushedAt": "2026-12-07T00:42:01Z"
           }
         ]
       },
@@ -290,6 +339,24 @@
             ],
             "stars": 91349,
             "pushedAt": "2026-12-06T09:28:51Z"
+          },
+          {
+            "id": "ani-rss",
+            "name": "ani-rss",
+            "desc": "基于 RSS 自动追番的订阅下载工具，支持刮削、洗版并与 qBittorrent 联动。",
+            "license": "GPL-2.0",
+            "github": "wushuo894/ani-rss",
+            "website": "https://docs.wushuo.top",
+            "docs": "https://github.com/wushuo894/ani-rss#readme",
+            "tags": [
+              "国产",
+              "下载",
+              "影音",
+              "自托管"
+            ],
+            "addedAt": "2026-12-07",
+            "stars": 3611,
+            "pushedAt": "2026-12-06T10:44:17Z"
           }
         ]
       },
@@ -479,6 +546,55 @@
             "addedAt": "2026-12-05",
             "stars": 5406,
             "pushedAt": "2026-12-05T18:53:43Z"
+          },
+          {
+            "id": "arc-redpill",
+            "name": "Arc",
+            "desc": "面向 DSM 7.x 的定制化 Redpill 引导程序，支持更多硬件并引导安装群晖 NAS 系统。",
+            "license": "GPL-3.0",
+            "github": "AuxXxilium/arc",
+            "website": "https://github.com/AuxXxilium/arc",
+            "tags": [
+              "NAS必备",
+              "自托管",
+              "进阶"
+            ],
+            "addedAt": "2026-12-07",
+            "stars": 3616,
+            "pushedAt": "2026-12-07T00:20:03Z"
+          },
+          {
+            "id": "zimaos",
+            "name": "ZimaOS",
+            "desc": "极简开源 NAS 操作系统，提供开箱即用的存储管理与容器应用部署体验。",
+            "github": "IceWhaleTech/ZimaOS",
+            "website": "https://www.zimaspace.com/zimaos",
+            "docs": "https://github.com/IceWhaleTech/ZimaOS#readme",
+            "tags": [
+              "NAS必备",
+              "开源免费",
+              "自托管"
+            ],
+            "addedAt": "2026-12-07",
+            "stars": 3223,
+            "pushedAt": "2026-12-02T06:49:54Z"
+          },
+          {
+            "id": "homedroid",
+            "name": "homedroid",
+            "desc": "把闲置安卓手机变成免 Root 的家庭服务器，可运行 SSH、Jellyfin 与 Home Assistant。",
+            "license": "GPL-3.0",
+            "github": "sudiptacmd/homedroid",
+            "website": "https://sudiptacmd.github.io/homedroid/",
+            "docs": "https://github.com/sudiptacmd/homedroid#readme",
+            "tags": [
+              "自托管",
+              "影音",
+              "进阶"
+            ],
+            "addedAt": "2026-12-07",
+            "stars": 1454,
+            "pushedAt": "2026-12-06T20:23:28Z"
           }
         ]
       },
@@ -622,6 +738,22 @@
             "addedAt": "2026-12-05",
             "stars": 31062,
             "pushedAt": "2026-12-06T03:10:10Z"
+          },
+          {
+            "id": "excalidash",
+            "name": "ExcaliDash",
+            "desc": "自托管 Excalidraw 画板工作区，支持作品保存、集合管理与实时协作。",
+            "license": "LGPL-3.0",
+            "github": "ZimengXiong/ExcaliDash",
+            "website": "https://github.com/ZimengXiong/ExcaliDash",
+            "tags": [
+              "自托管",
+              "笔记",
+              "Docker部署"
+            ],
+            "addedAt": "2026-12-07",
+            "stars": 1887,
+            "pushedAt": "2026-12-06T09:53:31Z"
           }
         ]
       },
@@ -902,6 +1034,22 @@
             "addedAt": "2026-12-05",
             "stars": 6046,
             "pushedAt": "2026-12-05T21:29:46Z"
+          },
+          {
+            "id": "mikrodash",
+            "name": "MikroDash",
+            "desc": "实时监控 MikroTik RouterOS 路由器的开源面板，展示流量、无线客户端与防火墙状态。",
+            "license": "MIT",
+            "github": "SecOps-7/MikroDash",
+            "website": "https://github.com/SecOps-7/MikroDash",
+            "tags": [
+              "监控",
+              "网络",
+              "自托管"
+            ],
+            "addedAt": "2026-12-07",
+            "stars": 688,
+            "pushedAt": "2026-12-05T19:53:58Z"
           }
         ]
       },
@@ -1320,6 +1468,23 @@
             "addedAt": "2026-12-06",
             "stars": 2132,
             "pushedAt": "2026-12-05T11:31:23Z"
+          },
+          {
+            "id": "teampass",
+            "name": "TeamPass",
+            "desc": "自托管团队协作密码管理器，支持文件夹级权限、LDAP/SSO 与审计日志。",
+            "license": "GPL-3.0",
+            "github": "nilsteampassnet/TeamPass",
+            "website": "https://teampass.net",
+            "docs": "https://github.com/nilsteampassnet/TeamPass#readme",
+            "tags": [
+              "密码管理",
+              "自托管",
+              "企业级"
+            ],
+            "addedAt": "2026-12-07",
+            "stars": 1909,
+            "pushedAt": "2026-12-06T19:10:54Z"
           }
         ]
       }

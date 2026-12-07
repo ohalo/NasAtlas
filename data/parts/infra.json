@@ -538,6 +538,23 @@
             "addedAt": "2026-12-06",
             "stars": 1570,
             "pushedAt": "2026-12-05T18:05:30Z"
+          },
+          {
+            "id": "oxicloud",
+            "name": "OxiCloud",
+            "desc": "Rust 编写的自托管云存储，集中管理文件、照片、日历与联系人，主打轻量与快速部署。",
+            "license": "MIT",
+            "github": "AtalayaLabs/OxiCloud",
+            "website": "https://atalayalabs.github.io/OxiCloud/",
+            "docs": "https://github.com/AtalayaLabs/OxiCloud#readme",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "轻量"
+            ],
+            "addedAt": "2026-12-07",
+            "stars": 3779,
+            "pushedAt": "2026-12-03T12:35:42Z"
           }
         ]
       },
