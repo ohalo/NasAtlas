@@ -477,6 +477,22 @@
             "addedAt": "2026-12-04",
             "stars": 30270,
             "pushedAt": "2026-12-07T10:23:03Z"
+          },
+          {
+            "id": "compose-farm",
+            "name": "Compose Farm",
+            "desc": "跨多台主机批量运行 docker compose 命令的轻量 CLI，用 SSH 统一管理分散在各台服务器上的容器编排。",
+            "license": "MIT",
+            "github": "basnijholt/compose-farm",
+            "website": "https://compose-farm.nijho.lt",
+            "tags": [
+              "Docker部署",
+              "自托管",
+              "进阶"
+            ],
+            "addedAt": "2026-12-08",
+            "stars": 317,
+            "pushedAt": "2026-11-23T23:50:27Z"
           }
         ]
       },
