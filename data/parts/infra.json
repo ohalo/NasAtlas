@@ -555,6 +555,23 @@
             "addedAt": "2026-12-07",
             "stars": 3785,
             "pushedAt": "2026-12-08T07:33:43Z"
+          },
+          {
+            "id": "rustfs",
+            "name": "RustFS",
+            "desc": "用 Rust 编写的高性能 S3 兼容对象存储，单二进制可跑，支持与 MinIO、Ceph 迁移共存。",
+            "license": "Apache-2.0",
+            "github": "rustfs/rustfs",
+            "website": "https://github.com/rustfs/rustfs",
+            "tags": [
+              "分布式",
+              "高性能",
+              "开源免费",
+              "云原生"
+            ],
+            "addedAt": "2026-12-09",
+            "stars": 37063,
+            "pushedAt": "2026-12-09T02:46:09Z"
           }
         ]
       },

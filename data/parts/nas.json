@@ -266,6 +266,23 @@
             "addedAt": "2026-12-08",
             "stars": 270,
             "pushedAt": "2026-12-07T11:33:21Z"
+          },
+          {
+            "id": "nowen-reader",
+            "name": "NowenReader（弄文阅读）",
+            "desc": "自托管的漫画与小说书库，支持飞牛 fnOS 与 Docker 部署，自动扫描本地书籍并跨设备续读。",
+            "license": "GPL-3.0",
+            "github": "cropflre/nowen-reader",
+            "website": "https://github.com/cropflre/nowen-reader",
+            "tags": [
+              "国产",
+              "自托管",
+              "Docker部署",
+              "学习资料"
+            ],
+            "addedAt": "2026-12-09",
+            "stars": 218,
+            "pushedAt": "2026-12-09T02:47:04Z"
           }
         ]
       },
@@ -388,6 +405,22 @@
             "addedAt": "2026-12-08",
             "stars": 1171,
             "pushedAt": "2026-12-08T10:46:01Z"
+          },
+          {
+            "id": "mediary-scout",
+            "name": "巡影（Mediary Scout）",
+            "desc": "开源 AI 影视追更工具，聚合夸克、115 等网盘资源并自动整理媒体库供 Jellyfin 使用。",
+            "github": "fancydirty/mediary-scout",
+            "website": "https://github.com/fancydirty/mediary-scout",
+            "tags": [
+              "AI相关",
+              "国产",
+              "下载",
+              "自托管"
+            ],
+            "addedAt": "2026-12-09",
+            "stars": 2038,
+            "pushedAt": "2026-12-08T15:21:38Z"
           }
         ]
       },
@@ -642,6 +675,40 @@
             "addedAt": "2026-12-08",
             "stars": 253,
             "pushedAt": "2026-12-06T17:59:12Z"
+          },
+          {
+            "id": "arozos",
+            "name": "ArozOS",
+            "desc": "面向低功耗平台的 Web 桌面操作系统，把文件、云盘与家庭服务整合进浏览器界面。",
+            "license": "GPL-3.0",
+            "github": "tobychui/arozos",
+            "website": "https://github.com/tobychui/arozos",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "轻量",
+              "网络"
+            ],
+            "addedAt": "2026-12-09",
+            "stars": 3031,
+            "pushedAt": "2026-12-08T10:09:32Z"
+          },
+          {
+            "id": "fugleramme",
+            "name": "Fugleramme",
+            "desc": "用本地 AI 识别鸟鸣的树莓派电子相框，把庭院观鸟结果实时绘制成复古插画。",
+            "license": "MIT",
+            "github": "arnegiacomo/fugleramme",
+            "website": "https://github.com/arnegiacomo/fugleramme",
+            "tags": [
+              "AI相关",
+              "自托管",
+              "开源免费",
+              "轻量"
+            ],
+            "addedAt": "2026-12-09",
+            "stars": 4172,
+            "pushedAt": "2026-12-08T21:19:35Z"
           }
         ]
       },
@@ -1145,6 +1212,23 @@
             "addedAt": "2026-12-08",
             "stars": 103,
             "pushedAt": "2026-10-12T04:19:06Z"
+          },
+          {
+            "id": "esp32-nut",
+            "name": "esp32-nut",
+            "desc": "把 USB UPS 接入 ESP32-S3 并变成 NUT 网络服务，向 NAS 与 Home Assistant 上报电量。",
+            "license": "GPL-3.0",
+            "github": "maverick1982/esp32-nut",
+            "website": "https://github.com/maverick1982/esp32-nut",
+            "tags": [
+              "监控",
+              "自托管",
+              "开源免费",
+              "网络"
+            ],
+            "addedAt": "2026-12-09",
+            "stars": 194,
+            "pushedAt": "2026-12-08T16:02:42Z"
           }
         ]
       },
