@@ -25,8 +25,8 @@
               "企业级"
             ],
             "featured": false,
-            "stars": 12541,
-            "pushedAt": "2026-12-01T23:12:00Z"
+            "stars": 12543,
+            "pushedAt": "2026-12-08T22:53:54Z"
           },
           {
             "id": "postgresql",
@@ -43,8 +43,8 @@
               "企业级"
             ],
             "featured": true,
-            "stars": 23124,
-            "pushedAt": "2026-12-08T12:28:54Z"
+            "stars": 23141,
+            "pushedAt": "2026-12-09T13:32:52Z"
           },
           {
             "id": "mariadb",
@@ -60,8 +60,8 @@
               "开源免费"
             ],
             "featured": false,
-            "stars": 8735,
-            "pushedAt": "2026-12-08T12:46:09Z"
+            "stars": 8738,
+            "pushedAt": "2026-12-09T13:46:14Z"
           },
           {
             "id": "sqlite",
@@ -76,8 +76,8 @@
               "轻量"
             ],
             "featured": false,
-            "stars": 11322,
-            "pushedAt": "2026-12-08T12:42:17Z"
+            "stars": 11343,
+            "pushedAt": "2026-12-09T12:42:20Z"
           },
           {
             "id": "oracle-db",
@@ -103,8 +103,8 @@
               "高性能",
               "开源免费"
             ],
-            "stars": 51458,
-            "pushedAt": "2026-12-08T12:46:47Z",
+            "stars": 51487,
+            "pushedAt": "2026-12-09T14:12:10Z",
             "addedAt": "2026-12-03"
           },
           {
@@ -119,8 +119,8 @@
               "进阶"
             ],
             "addedAt": "2026-12-06",
-            "stars": 9397,
-            "pushedAt": "2026-12-06T22:45:14Z"
+            "stars": 9403,
+            "pushedAt": "2026-12-09T10:40:30Z"
           }
         ]
       },
@@ -142,8 +142,8 @@
               "企业级"
             ],
             "featured": false,
-            "stars": 28812,
-            "pushedAt": "2026-12-08T12:18:55Z"
+            "stars": 28819,
+            "pushedAt": "2026-12-09T14:09:21Z"
           },
           {
             "id": "redis-db",
@@ -160,8 +160,8 @@
               "高性能"
             ],
             "featured": false,
-            "stars": 78053,
-            "pushedAt": "2026-12-08T07:23:40Z"
+            "stars": 78068,
+            "pushedAt": "2026-12-09T11:18:31Z"
           },
           {
             "id": "cassandra",
@@ -179,8 +179,8 @@
               "高性能"
             ],
             "featured": false,
-            "stars": 10189,
-            "pushedAt": "2026-12-07T16:46:12Z"
+            "stars": 10188,
+            "pushedAt": "2026-12-08T22:26:13Z"
           },
           {
             "id": "neo4j",
@@ -196,8 +196,8 @@
               "企业级"
             ],
             "featured": false,
-            "stars": 17541,
-            "pushedAt": "2026-11-23T18:10:12Z"
+            "stars": 17546,
+            "pushedAt": "2026-12-08T12:54:09Z"
           }
         ]
       },
@@ -220,8 +220,8 @@
               "高性能"
             ],
             "featured": false,
-            "stars": 31855,
-            "pushedAt": "2026-12-08T00:12:09Z"
+            "stars": 31858,
+            "pushedAt": "2026-12-08T21:51:59Z"
           },
           {
             "id": "timescaledb",
@@ -237,8 +237,8 @@
               "企业级"
             ],
             "featured": false,
-            "stars": 23937,
-            "pushedAt": "2026-12-08T12:24:21Z"
+            "stars": 23940,
+            "pushedAt": "2026-12-09T13:27:23Z"
           },
           {
             "id": "victoriametrics",
@@ -255,8 +255,8 @@
               "高性能"
             ],
             "featured": false,
-            "stars": 18387,
-            "pushedAt": "2026-12-08T12:11:11Z"
+            "stars": 18398,
+            "pushedAt": "2026-12-09T13:35:08Z"
           }
         ]
       },
@@ -280,8 +280,8 @@
               "企业级"
             ],
             "featured": true,
-            "stars": 40817,
-            "pushedAt": "2026-12-08T12:08:32Z"
+            "stars": 40826,
+            "pushedAt": "2026-12-09T14:03:54Z"
           },
           {
             "id": "cockroachdb",
@@ -298,7 +298,7 @@
               "企业级"
             ],
             "featured": false,
-            "stars": 32670,
+            "stars": 32672,
             "pushedAt": "2026-12-07T18:15:43Z"
           }
         ]
@@ -323,8 +323,8 @@
               "分布式"
             ],
             "featured": false,
-            "stars": 46831,
-            "pushedAt": "2026-12-08T12:40:13Z"
+            "stars": 46840,
+            "pushedAt": "2026-12-09T13:46:15Z"
           },
           {
             "id": "chroma",
@@ -341,7 +341,7 @@
               "轻量"
             ],
             "featured": false,
-            "stars": 29850,
+            "stars": 29856,
             "pushedAt": "2026-12-04T21:09:34Z"
           },
           {
@@ -359,8 +359,8 @@
               "高性能"
             ],
             "featured": false,
-            "stars": 35928,
-            "pushedAt": "2026-12-08T12:43:55Z"
+            "stars": 35948,
+            "pushedAt": "2026-12-09T14:04:30Z"
           },
           {
             "id": "weaviate",
@@ -377,8 +377,8 @@
               "企业级"
             ],
             "featured": false,
-            "stars": 16988,
-            "pushedAt": "2026-12-08T12:43:25Z"
+            "stars": 16991,
+            "pushedAt": "2026-12-09T13:49:57Z"
           }
         ]
       }
@@ -411,7 +411,7 @@
               "企业级"
             ],
             "featured": true,
-            "stars": 61309,
+            "stars": 61310,
             "pushedAt": "2026-04-24T17:54:39Z"
           },
           {
@@ -430,8 +430,8 @@
               "企业级"
             ],
             "featured": false,
-            "stars": 17303,
-            "pushedAt": "2026-12-08T10:40:03Z"
+            "stars": 17306,
+            "pushedAt": "2026-12-09T13:14:08Z"
           },
           {
             "id": "seaweedfs",
@@ -448,8 +448,8 @@
               "轻量"
             ],
             "featured": false,
-            "stars": 36464,
-            "pushedAt": "2026-12-08T12:28:19Z"
+            "stars": 36490,
+            "pushedAt": "2026-12-09T12:57:13Z"
           }
         ]
       },
@@ -471,8 +471,8 @@
               "进阶"
             ],
             "featured": false,
-            "stars": 14810,
-            "pushedAt": "2026-12-08T10:10:16Z"
+            "stars": 14814,
+            "pushedAt": "2026-12-09T10:06:53Z"
           },
           {
             "id": "fastdfs",
@@ -505,8 +505,8 @@
               "企业级"
             ],
             "featured": true,
-            "stars": 37758,
-            "pushedAt": "2026-12-08T12:45:37Z"
+            "stars": 37772,
+            "pushedAt": "2026-12-09T14:12:20Z"
           },
           {
             "id": "copyparty",
@@ -536,8 +536,8 @@
               "开源免费"
             ],
             "addedAt": "2026-12-06",
-            "stars": 1572,
-            "pushedAt": "2026-12-08T10:59:28Z"
+            "stars": 1574,
+            "pushedAt": "2026-12-08T18:33:03Z"
           },
           {
             "id": "oxicloud",
@@ -553,7 +553,7 @@
               "轻量"
             ],
             "addedAt": "2026-12-07",
-            "stars": 3785,
+            "stars": 3787,
             "pushedAt": "2026-12-08T07:33:43Z"
           },
           {
@@ -570,8 +570,8 @@
               "云原生"
             ],
             "addedAt": "2026-12-09",
-            "stars": 37063,
-            "pushedAt": "2026-12-09T02:46:09Z"
+            "stars": 37082,
+            "pushedAt": "2026-12-09T13:47:17Z"
           }
         ]
       },
@@ -593,8 +593,8 @@
               "进阶"
             ],
             "featured": false,
-            "stars": 12617,
-            "pushedAt": "2026-12-08T01:03:06Z"
+            "stars": 12619,
+            "pushedAt": "2026-12-09T01:23:49Z"
           },
           {
             "id": "glusterfs",
@@ -656,8 +656,8 @@
               "高性能"
             ],
             "featured": true,
-            "stars": 78053,
-            "pushedAt": "2026-12-08T07:23:40Z"
+            "stars": 78068,
+            "pushedAt": "2026-12-09T11:18:31Z"
           },
           {
             "id": "memcached",
@@ -674,7 +674,7 @@
               "轻量"
             ],
             "featured": false,
-            "stars": 14317,
+            "stars": 14321,
             "pushedAt": "2026-12-03T07:11:32Z"
           },
           {
@@ -691,7 +691,7 @@
               "高性能"
             ],
             "featured": false,
-            "stars": 12498,
+            "stars": 12496,
             "pushedAt": "2026-10-22T03:16:13Z"
           },
           {
@@ -708,8 +708,8 @@
               "高性能"
             ],
             "featured": true,
-            "stars": 32064,
-            "pushedAt": "2026-12-08T12:40:45Z"
+            "stars": 32080,
+            "pushedAt": "2026-12-09T13:30:34Z"
           }
         ]
       }
@@ -742,8 +742,8 @@
               "高性能"
             ],
             "featured": true,
-            "stars": 34463,
-            "pushedAt": "2026-12-08T09:28:57Z"
+            "stars": 34473,
+            "pushedAt": "2026-12-09T12:36:46Z"
           },
           {
             "id": "rabbitmq",
@@ -760,8 +760,8 @@
               "企业级"
             ],
             "featured": false,
-            "stars": 14002,
-            "pushedAt": "2026-12-08T08:32:52Z"
+            "stars": 14003,
+            "pushedAt": "2026-12-09T13:54:27Z"
           },
           {
             "id": "rocketmq",
@@ -779,7 +779,7 @@
               "高性能"
             ],
             "featured": false,
-            "stars": 22665,
+            "stars": 22666,
             "pushedAt": "2026-12-08T09:28:50Z"
           },
           {
@@ -798,8 +798,8 @@
               "高性能"
             ],
             "featured": false,
-            "stars": 21389,
-            "pushedAt": "2026-12-08T12:08:49Z"
+            "stars": 21402,
+            "pushedAt": "2026-12-09T12:32:47Z"
           }
         ]
       },
@@ -822,7 +822,7 @@
               "高性能"
             ],
             "featured": false,
-            "stars": 44467,
+            "stars": 44471,
             "pushedAt": "2026-11-23T09:13:42Z"
           },
           {
@@ -840,8 +840,8 @@
               "高性能"
             ],
             "featured": true,
-            "stars": 17410,
-            "pushedAt": "2026-12-08T10:01:35Z"
+            "stars": 17415,
+            "pushedAt": "2026-12-09T08:41:53Z"
           },
           {
             "id": "higress",
@@ -855,7 +855,7 @@
               "企业级"
             ],
             "featured": false,
-            "stars": 9936,
+            "stars": 9939,
             "pushedAt": "2026-12-03T08:53:06Z"
           },
           {
@@ -871,7 +871,7 @@
               "自托管",
               "网络"
             ],
-            "stars": 53174,
+            "stars": 53254,
             "pushedAt": "2026-12-06T08:18:37Z",
             "addedAt": "2026-12-03"
           }
@@ -897,7 +897,7 @@
             ],
             "featured": false,
             "stars": 33566,
-            "pushedAt": "2026-12-07T11:10:12Z"
+            "pushedAt": "2026-12-09T09:30:28Z"
           },
           {
             "id": "consul",
@@ -913,8 +913,8 @@
               "企业级"
             ],
             "featured": false,
-            "stars": 30146,
-            "pushedAt": "2026-12-08T04:04:41Z"
+            "stars": 30149,
+            "pushedAt": "2026-12-08T15:27:25Z"
           },
           {
             "id": "etcd",
@@ -931,8 +931,8 @@
               "分布式"
             ],
             "featured": false,
-            "stars": 52712,
-            "pushedAt": "2026-12-07T20:57:06Z"
+            "stars": 52715,
+            "pushedAt": "2026-12-09T13:10:21Z"
           }
         ]
       },
@@ -955,8 +955,8 @@
               "分布式"
             ],
             "featured": false,
-            "stars": 79010,
-            "pushedAt": "2026-12-08T12:36:42Z"
+            "stars": 79214,
+            "pushedAt": "2026-12-09T14:11:02Z"
           },
           {
             "id": "fluent-bit",
@@ -974,8 +974,8 @@
               "高性能"
             ],
             "featured": false,
-            "stars": 8229,
-            "pushedAt": "2026-12-08T08:36:10Z"
+            "stars": 8228,
+            "pushedAt": "2026-12-09T14:02:30Z"
           },
           {
             "id": "signoz",
@@ -990,8 +990,8 @@
               "企业级"
             ],
             "addedAt": "2026-12-02",
-            "stars": 32803,
-            "pushedAt": "2026-12-08T11:37:44Z"
+            "stars": 32821,
+            "pushedAt": "2026-12-09T05:20:13Z"
           }
         ]
       }
