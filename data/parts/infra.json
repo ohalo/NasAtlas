@@ -121,6 +121,22 @@
             "addedAt": "2026-12-06",
             "stars": 9403,
             "pushedAt": "2026-12-09T10:40:30Z"
+          },
+          {
+            "id": "teable",
+            "name": "Teable",
+            "desc": "基于 PostgreSQL 的开源表格数据库，提供网格、表单与看板视图，可部署在自己的服务器。",
+            "github": "teableio/teable",
+            "website": "https://github.com/teableio/teable",
+            "tags": [
+              "开源免费",
+              "自托管",
+              "后端",
+              "进阶"
+            ],
+            "stars": 22080,
+            "pushedAt": "2026-12-10T02:51:08Z",
+            "addedAt": "2026-12-10"
           }
         ]
       },

@@ -5,9 +5,9 @@
     "slogan": "探索你的 NAS、自托管与开源工具",
     "description": "面向 NAS 玩家、开发者与运维工程师的开源工具导航站。收录自托管应用、数据库、存储、缓存、开发框架、中间件与学习资料，一站式找到你需要的全部工具。",
     "repo": "https://github.com/ohalo/NasAtlas",
-    "total": 217,
+    "total": 223,
     "sectionCount": 8,
-    "updatedAt": "2026-12-09"
+    "updatedAt": "2026-12-10"
   },
   "sections": [
     {
@@ -298,6 +298,23 @@
               "addedAt": "2026-12-09",
               "stars": 218,
               "pushedAt": "2026-12-09T02:47:04Z"
+            },
+            {
+              "id": "openmontage",
+              "name": "OpenMontage",
+              "desc": "开源 AI 视频制作系统，用智能体流水线与上百种工具把 AI 编程助手变成视频工作室。",
+              "license": "AGPL-3.0",
+              "github": "calesthio/OpenMontage",
+              "website": "https://github.com/calesthio/OpenMontage",
+              "docs": "https://www.openmontage.video/",
+              "tags": [
+                "开源免费",
+                "AI相关",
+                "影音"
+              ],
+              "stars": 86677,
+              "pushedAt": "2026-12-09T19:13:57Z",
+              "addedAt": "2026-12-10"
             }
           ]
         },
@@ -1450,6 +1467,39 @@
               "addedAt": "2026-12-08",
               "stars": 762,
               "pushedAt": "2026-12-07T08:21:54Z"
+            },
+            {
+              "id": "spatiumddi",
+              "name": "SpatiumDDI",
+              "desc": "开源自托管 DDI 平台，在一个控制台统一管理 IP 地址、DNS 区域与 DHCP 作用域。",
+              "license": "Apache-2.0",
+              "github": "spatiumnorth/spatiumddi",
+              "website": "https://github.com/spatiumnorth/spatiumddi",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "网络",
+                "进阶"
+              ],
+              "stars": 85,
+              "pushedAt": "2026-12-10T03:05:18Z",
+              "addedAt": "2026-12-10"
+            },
+            {
+              "id": "technitium-dns",
+              "name": "Technitium DNS Server",
+              "desc": "跨平台自托管 DNS 服务器，集成权威解析、递归、广告过滤、加密 DNS 与 DHCP 服务。",
+              "license": "GPL-3.0",
+              "github": "TechnitiumSoftware/DnsServer",
+              "website": "https://github.com/TechnitiumSoftware/DnsServer",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "网络"
+              ],
+              "stars": 10563,
+              "pushedAt": "2026-12-05T06:42:32Z",
+              "addedAt": "2026-12-10"
             }
           ]
         },
@@ -1732,6 +1782,38 @@
               "addedAt": "2026-12-08",
               "stars": 174,
               "pushedAt": "2026-12-09T06:14:51Z"
+            },
+            {
+              "id": "brightbean-studio",
+              "name": "BrightBean Studio",
+              "desc": "开源自托管的社交媒体管理平台，可在一个后台排期并发布内容到十余个社交平台。",
+              "license": "AGPL-3.0",
+              "github": "brightbeanxyz/brightbean-studio",
+              "website": "https://github.com/brightbeanxyz/brightbean-studio",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "进阶"
+              ],
+              "stars": 2713,
+              "pushedAt": "2026-11-17T13:23:25Z",
+              "addedAt": "2026-12-10"
+            },
+            {
+              "id": "cal-diy",
+              "name": "Cal.diy",
+              "desc": "Cal.com 的 MIT 社区分支，自托管预约调度平台，可生成预约页并双向同步主流日历。",
+              "license": "MIT",
+              "github": "calcom/cal.diy",
+              "website": "https://github.com/calcom/cal.diy",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "进阶"
+              ],
+              "stars": 50713,
+              "pushedAt": "2026-11-13T19:35:07Z",
+              "addedAt": "2026-12-10"
             }
           ]
         }
@@ -1861,6 +1943,22 @@
               "addedAt": "2026-12-06",
               "stars": 9403,
               "pushedAt": "2026-12-09T10:40:30Z"
+            },
+            {
+              "id": "teable",
+              "name": "Teable",
+              "desc": "基于 PostgreSQL 的开源表格数据库，提供网格、表单与看板视图，可部署在自己的服务器。",
+              "github": "teableio/teable",
+              "website": "https://github.com/teableio/teable",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "后端",
+                "进阶"
+              ],
+              "stars": 22080,
+              "pushedAt": "2026-12-10T02:51:08Z",
+              "addedAt": "2026-12-10"
             }
           ]
         },
