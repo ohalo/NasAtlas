@@ -493,6 +493,22 @@
             "addedAt": "2026-12-08",
             "stars": 317,
             "pushedAt": "2026-12-09T05:40:42Z"
+          },
+          {
+            "id": "dockge",
+            "name": "Dockge",
+            "desc": "自托管的 Docker Compose 栈管理面板，用可视化界面编辑、部署与管理 compose 文件，轻量且响应迅速。",
+            "license": "MIT",
+            "github": "louislam/dockge",
+            "website": "https://github.com/louislam/dockge",
+            "tags": [
+              "Docker部署",
+              "自托管",
+              "开源免费"
+            ],
+            "stars": 24998,
+            "pushedAt": "2026-10-23T06:35:35Z",
+            "addedAt": "2026-12-11"
           }
         ]
       },

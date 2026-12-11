@@ -438,6 +438,38 @@
             "addedAt": "2026-12-09",
             "stars": 2053,
             "pushedAt": "2026-12-10T10:22:27Z"
+          },
+          {
+            "id": "xiaomi-album-syncer",
+            "name": "XiaomiAlbumSyncer",
+            "desc": "开源自托管同步工具，定时把小米云与 iCloud 的相册、录音增量下载到本地或 NAS，并可回填 Exif 拍摄时间。",
+            "license": "GPL-3.0",
+            "github": "Coooolfan/XiaomiAlbumSyncer",
+            "website": "https://github.com/Coooolfan/XiaomiAlbumSyncer",
+            "tags": [
+              "自托管",
+              "下载",
+              "相册"
+            ],
+            "stars": 490,
+            "pushedAt": "2026-12-07T14:41:15Z",
+            "addedAt": "2026-12-11"
+          },
+          {
+            "id": "fluxdown",
+            "name": "FluxDown",
+            "desc": "Rust 编写的多协议下载器，支持 HTTP、BT 与 HLS/DASH 流媒体，提供带 Web 界面的 NAS 版及群晖、飞牛原生安装包。",
+            "license": "AGPL-3.0",
+            "github": "zerx-lab/FluxDown",
+            "website": "https://github.com/zerx-lab/FluxDown",
+            "tags": [
+              "开源免费",
+              "下载",
+              "自托管"
+            ],
+            "stars": 6506,
+            "pushedAt": "2026-12-11T01:41:15Z",
+            "addedAt": "2026-12-11"
           }
         ]
       },

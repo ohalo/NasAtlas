@@ -5,9 +5,9 @@
     "slogan": "探索你的 NAS、自托管与开源工具",
     "description": "面向 NAS 玩家、开发者与运维工程师的开源工具导航站。收录自托管应用、数据库、存储、缓存、开发框架、中间件与学习资料，一站式找到你需要的全部工具。",
     "repo": "https://github.com/ohalo/NasAtlas",
-    "total": 223,
+    "total": 226,
     "sectionCount": 8,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-11"
   },
   "sections": [
     {
@@ -453,6 +453,38 @@
               "addedAt": "2026-12-09",
               "stars": 2053,
               "pushedAt": "2026-12-10T10:22:27Z"
+            },
+            {
+              "id": "xiaomi-album-syncer",
+              "name": "XiaomiAlbumSyncer",
+              "desc": "开源自托管同步工具，定时把小米云与 iCloud 的相册、录音增量下载到本地或 NAS，并可回填 Exif 拍摄时间。",
+              "license": "GPL-3.0",
+              "github": "Coooolfan/XiaomiAlbumSyncer",
+              "website": "https://github.com/Coooolfan/XiaomiAlbumSyncer",
+              "tags": [
+                "自托管",
+                "下载",
+                "相册"
+              ],
+              "stars": 490,
+              "pushedAt": "2026-12-07T14:41:15Z",
+              "addedAt": "2026-12-11"
+            },
+            {
+              "id": "fluxdown",
+              "name": "FluxDown",
+              "desc": "Rust 编写的多协议下载器，支持 HTTP、BT 与 HLS/DASH 流媒体，提供带 Web 界面的 NAS 版及群晖、飞牛原生安装包。",
+              "license": "AGPL-3.0",
+              "github": "zerx-lab/FluxDown",
+              "website": "https://github.com/zerx-lab/FluxDown",
+              "tags": [
+                "开源免费",
+                "下载",
+                "自托管"
+              ],
+              "stars": 6506,
+              "pushedAt": "2026-12-11T01:41:15Z",
+              "addedAt": "2026-12-11"
             }
           ]
         },
@@ -3331,6 +3363,22 @@
               "addedAt": "2026-12-08",
               "stars": 317,
               "pushedAt": "2026-12-09T05:40:42Z"
+            },
+            {
+              "id": "dockge",
+              "name": "Dockge",
+              "desc": "自托管的 Docker Compose 栈管理面板，用可视化界面编辑、部署与管理 compose 文件，轻量且响应迅速。",
+              "license": "MIT",
+              "github": "louislam/dockge",
+              "website": "https://github.com/louislam/dockge",
+              "tags": [
+                "Docker部署",
+                "自托管",
+                "开源免费"
+              ],
+              "stars": 24998,
+              "pushedAt": "2026-10-23T06:35:35Z",
+              "addedAt": "2026-12-11"
             }
           ]
         },
