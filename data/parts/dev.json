@@ -509,6 +509,23 @@
             "stars": 25000,
             "pushedAt": "2026-10-23T06:35:35Z",
             "addedAt": "2026-12-11"
+          },
+          {
+            "id": "incus-compose",
+            "name": "Incus Compose",
+            "desc": "兼容 Docker Compose 语法的命令行工具，可把 compose.yaml 直接运行在 Incus 容器上。",
+            "license": "Apache-2.0",
+            "github": "lxc/incus-compose",
+            "website": "https://github.com/lxc/incus-compose",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "云原生",
+              "进阶"
+            ],
+            "stars": 124,
+            "pushedAt": "2026-12-12T02:20:11Z",
+            "addedAt": "2026-12-12"
           }
         ]
       },

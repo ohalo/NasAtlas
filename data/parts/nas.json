@@ -300,6 +300,22 @@
             "stars": 87020,
             "pushedAt": "2026-12-11T17:31:25Z",
             "addedAt": "2026-12-10"
+          },
+          {
+            "id": "romarr",
+            "name": "Romarr",
+            "desc": "自托管的游戏 ROM 库管理工具，支持 DAT 校验、ROM Hub 插件与 RomM 集成，整理本地游戏收藏。",
+            "license": "MIT",
+            "github": "BlizzHacker/romarr",
+            "website": "https://github.com/BlizzHacker/romarr",
+            "tags": [
+              "自托管",
+              "影音",
+              "开源免费"
+            ],
+            "stars": 576,
+            "pushedAt": "2026-12-12T02:20:29Z",
+            "addedAt": "2026-12-12"
           }
         ]
       },
@@ -758,6 +774,38 @@
             "addedAt": "2026-12-09",
             "stars": 4186,
             "pushedAt": "2026-12-09T22:03:05Z"
+          },
+          {
+            "id": "kept",
+            "name": "Kept",
+            "desc": "自托管的家庭物品清单工具，记录家里每样东西的位置与信息，内置 AI 助手和 MCP 服务。",
+            "license": "AGPL-3.0",
+            "github": "keptinventory/kept",
+            "website": "https://github.com/keptinventory/kept",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "进阶"
+            ],
+            "stars": 707,
+            "pushedAt": "2026-12-12T02:09:54Z",
+            "addedAt": "2026-12-12"
+          },
+          {
+            "id": "bombvault",
+            "name": "BombVault",
+            "desc": "基于 restic 的自托管备份与灾难恢复工具，为 Docker 容器、虚拟机和文件夹提供加密异地备份。",
+            "license": "AGPL-3.0",
+            "github": "junkerderprovinz/bombvault",
+            "website": "https://github.com/junkerderprovinz/bombvault",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "进阶"
+            ],
+            "stars": 90,
+            "pushedAt": "2026-12-12T01:31:17Z",
+            "addedAt": "2026-12-12"
           }
         ]
       },
@@ -917,6 +965,22 @@
             "addedAt": "2026-12-07",
             "stars": 1909,
             "pushedAt": "2026-12-11T11:25:40Z"
+          },
+          {
+            "id": "opentodo",
+            "name": "OpenTodo",
+            "desc": "自托管的本地优先任务管理工具，支持看板与离线使用，可替代订阅制待办应用。",
+            "license": "AGPL-3.0",
+            "github": "OpenTodoApp/OpenTodo",
+            "website": "https://github.com/OpenTodoApp/OpenTodo",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "笔记"
+            ],
+            "stars": 1439,
+            "pushedAt": "2026-12-12T01:49:40Z",
+            "addedAt": "2026-12-12"
           }
         ]
       },
@@ -1278,6 +1342,40 @@
             "addedAt": "2026-12-09",
             "stars": 196,
             "pushedAt": "2026-12-11T12:23:21Z"
+          },
+          {
+            "id": "smart-sniffer",
+            "name": "Smart Sniffer",
+            "desc": "Home Assistant 集成与 Go 探针，自动发现并监控 ATA、SATA 与 NVMe 磁盘的 SMART 健康状态。",
+            "license": "MIT",
+            "github": "DAB-LABS/smart-sniffer",
+            "website": "https://github.com/DAB-LABS/smart-sniffer",
+            "tags": [
+              "自托管",
+              "监控",
+              "开源免费",
+              "轻量"
+            ],
+            "stars": 95,
+            "pushedAt": "2026-12-12T01:13:22Z",
+            "addedAt": "2026-12-12"
+          },
+          {
+            "id": "keystone",
+            "name": "Keystone",
+            "desc": "为 UniFi Protect 提供本地 AI 能力的开源项目，支持自然语言检索事件描述与第三方摄像头识别。",
+            "license": "Apache-2.0",
+            "github": "seeARMS/keystone",
+            "website": "https://github.com/seeARMS/keystone",
+            "tags": [
+              "自托管",
+              "监控",
+              "开源免费",
+              "AI相关"
+            ],
+            "stars": 1471,
+            "pushedAt": "2026-12-12T01:32:47Z",
+            "addedAt": "2026-12-12"
           }
         ]
       },
@@ -1515,6 +1613,74 @@
             "stars": 10577,
             "pushedAt": "2026-12-05T06:42:32Z",
             "addedAt": "2026-12-10"
+          },
+          {
+            "id": "voidauth",
+            "name": "VoidAuth",
+            "desc": "开源自托管单点登录服务，为自建应用提供 OIDC 认证与反向代理鉴权，统一管理登录入口。",
+            "license": "AGPL-3.0",
+            "github": "voidauth/voidauth",
+            "website": "https://github.com/voidauth/voidauth",
+            "tags": [
+              "自托管",
+              "网络",
+              "开源免费",
+              "进阶"
+            ],
+            "stars": 2954,
+            "pushedAt": "2026-12-11T22:53:14Z",
+            "addedAt": "2026-12-12"
+          },
+          {
+            "id": "shumoku",
+            "name": "Shumoku",
+            "desc": "自托管网络拓扑图工具，可从 NetBox、Zabbix、SNMP 或 YAML 生成拓扑并叠加实时流量与告警。",
+            "license": "AGPL-3.0",
+            "github": "konoe-akitoshi/shumoku",
+            "website": "https://github.com/konoe-akitoshi/shumoku",
+            "tags": [
+              "自托管",
+              "网络",
+              "监控",
+              "开源免费"
+            ],
+            "stars": 238,
+            "pushedAt": "2026-12-12T01:57:44Z",
+            "addedAt": "2026-12-12"
+          },
+          {
+            "id": "netgrip",
+            "name": "Netgrip",
+            "desc": "OpenWrt 路由器的轻量级伴随面板，提供服务开关、Wi-Fi、VPN、VLAN 与实时流量诊断。",
+            "license": "AGPL-3.0",
+            "github": "gnacho/netgrip",
+            "website": "https://github.com/gnacho/netgrip",
+            "tags": [
+              "自托管",
+              "网络",
+              "轻量",
+              "开源免费"
+            ],
+            "stars": 112,
+            "pushedAt": "2026-12-11T21:54:03Z",
+            "addedAt": "2026-12-12"
+          },
+          {
+            "id": "espkvm",
+            "name": "espkvm",
+            "desc": "基于 ESP32-P4 的开源 IP-KVM，通过 HDMI 采集和 USB 键鼠在浏览器里远程控制主机。",
+            "license": "Apache-2.0",
+            "github": "espkvm/espkvm",
+            "website": "https://github.com/espkvm/espkvm",
+            "tags": [
+              "自托管",
+              "网络",
+              "开源免费",
+              "进阶"
+            ],
+            "stars": 765,
+            "pushedAt": "2026-12-11T21:35:23Z",
+            "addedAt": "2026-12-12"
           }
         ]
       },
@@ -1827,6 +1993,22 @@
             "stars": 50748,
             "pushedAt": "2026-11-13T19:35:07Z",
             "addedAt": "2026-12-10"
+          },
+          {
+            "id": "haven",
+            "name": "Haven",
+            "desc": "自托管的端到端加密私密聊天服务，可部署在自己的机器上，作为 Discord 的开源替代。",
+            "license": "AGPL-3.0",
+            "github": "ancsemi/Haven",
+            "website": "https://github.com/ancsemi/Haven",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "进阶"
+            ],
+            "stars": 1294,
+            "pushedAt": "2026-12-12T02:07:09Z",
+            "addedAt": "2026-12-12"
           }
         ]
       }
