@@ -626,6 +626,22 @@
             "addedAt": "2026-12-06",
             "stars": 3809,
             "pushedAt": "2026-02-17T17:10:12Z"
+          },
+          {
+            "id": "pelican-panel",
+            "name": "Pelican Panel",
+            "desc": "开源游戏服务器管理面板，基于 Laravel 与 Docker 构建，可在一个 Web 界面集中部署并管理游戏服务器。",
+            "license": "AGPL-3.0",
+            "github": "pelican/panel",
+            "website": "https://github.com/pelican/panel",
+            "tags": [
+              "Docker部署",
+              "自托管",
+              "开源免费"
+            ],
+            "addedAt": "2026-12-13",
+            "stars": 2486,
+            "pushedAt": "2026-12-12T16:00:25Z"
           }
         ]
       },
@@ -728,6 +744,22 @@
             "stars": 48045,
             "pushedAt": "2026-12-01T23:33:50Z",
             "addedAt": "2026-12-03"
+          },
+          {
+            "id": "gitea-mirror",
+            "name": "Gitea Mirror",
+            "desc": "把 GitHub、GitLab、Gitea、Forgejo、Codeberg 的仓库镜像到自建 Gitea/Forgejo，支持定时同步 issue、PR 与 Wiki。",
+            "license": "AGPL-3.0",
+            "github": "RayLabsHQ/gitea-mirror",
+            "website": "https://github.com/RayLabsHQ/gitea-mirror",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "进阶"
+            ],
+            "addedAt": "2026-12-13",
+            "stars": 1597,
+            "pushedAt": "2026-12-13T00:00:00Z"
           }
         ]
       },

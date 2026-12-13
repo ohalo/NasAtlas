@@ -316,6 +316,38 @@
             "stars": 577,
             "pushedAt": "2026-12-12T16:26:45Z",
             "addedAt": "2026-12-12"
+          },
+          {
+            "id": "tracearr",
+            "name": "Tracearr",
+            "desc": "面向 Plex、Jellyfin、Emby 的实时流媒体监控面板，追踪播放会话、分析观看数据并检测账号共享。",
+            "license": "AGPL-3.0",
+            "github": "connorgallopo/Tracearr",
+            "website": "https://github.com/connorgallopo/Tracearr",
+            "tags": [
+              "影音",
+              "监控",
+              "自托管"
+            ],
+            "addedAt": "2026-12-13",
+            "stars": 2781,
+            "pushedAt": "2026-12-13T01:24:56Z"
+          },
+          {
+            "id": "bindery",
+            "name": "Bindery",
+            "desc": "自托管的电子书与有声书管理工具，可追踪作者、检索 Usenet 与种子索引，并导入 Calibre 和 Audiobookshelf。",
+            "license": "MIT",
+            "github": "vavallee/bindery",
+            "website": "https://github.com/vavallee/bindery",
+            "tags": [
+              "影音",
+              "自托管",
+              "下载"
+            ],
+            "addedAt": "2026-12-13",
+            "stars": 622,
+            "pushedAt": "2026-12-13T00:00:00Z"
           }
         ]
       },
@@ -486,6 +518,22 @@
             "stars": 6548,
             "pushedAt": "2026-12-12T08:32:53Z",
             "addedAt": "2026-12-11"
+          },
+          {
+            "id": "ftpgrab",
+            "name": "FTPGrab",
+            "desc": "定时从远程 FTP 或 SFTP 服务器抓取文件的工具，支持按规则筛选并把文件同步到本地或通知下游。",
+            "license": "MIT",
+            "github": "crazy-max/ftpgrab",
+            "website": "https://github.com/crazy-max/ftpgrab",
+            "tags": [
+              "下载",
+              "Docker部署",
+              "开源免费"
+            ],
+            "addedAt": "2026-12-13",
+            "stars": 568,
+            "pushedAt": "2026-12-09T00:00:00Z"
           }
         ]
       },
@@ -806,6 +854,38 @@
             "stars": 90,
             "pushedAt": "2026-12-12T15:18:14Z",
             "addedAt": "2026-12-12"
+          },
+          {
+            "id": "ugreen-leds-controller",
+            "name": "UGREEN LEDs Controller",
+            "desc": "面向绿联 DX/DXP 系列 NAS 的 LED 指示灯控制工具，可按需求自定义硬盘与系统灯效状态。",
+            "license": "MIT",
+            "github": "miskcoo/ugreen_leds_controller",
+            "website": "https://github.com/miskcoo/ugreen_leds_controller",
+            "tags": [
+              "国产",
+              "开源免费",
+              "进阶"
+            ],
+            "addedAt": "2026-12-13",
+            "stars": 678,
+            "pushedAt": "2026-12-10T00:00:00Z"
+          },
+          {
+            "id": "nasty",
+            "name": "Nasty",
+            "desc": "基于 bcachefs 文件系统构建的 NAS 方案，提供磁盘池管理、快照与数据共享等存储能力。",
+            "license": "GPL-3.0",
+            "github": "nasty-project/nasty",
+            "website": "https://github.com/nasty-project/nasty",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "进阶"
+            ],
+            "addedAt": "2026-12-13",
+            "stars": 462,
+            "pushedAt": "2026-12-12T00:00:00Z"
           }
         ]
       },
@@ -1681,6 +1761,37 @@
             "stars": 766,
             "pushedAt": "2026-12-11T21:35:23Z",
             "addedAt": "2026-12-12"
+          },
+          {
+            "id": "betterdesk",
+            "name": "BetterDesk",
+            "desc": "用 Go 编写的单文件自托管远程桌面服务器，兼容 RustDesk 协议并附带 Node.js Web 管理控制台。",
+            "github": "UNITRONIX/BetterDesk",
+            "website": "https://github.com/UNITRONIX/BetterDesk",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "网络"
+            ],
+            "addedAt": "2026-12-13",
+            "stars": 529,
+            "pushedAt": "2026-12-13T00:00:00Z"
+          },
+          {
+            "id": "usbanywhere",
+            "name": "USBAnywhere",
+            "desc": "开源的 VirtualHere 替代品，可把 USB 设备通过网络共享给远程主机，支持 Windows 与 Linux。",
+            "license": "GPL-3.0",
+            "github": "oscarlosu-lab/USBAnywhere",
+            "website": "https://github.com/oscarlosu-lab/USBAnywhere",
+            "tags": [
+              "网络",
+              "开源免费",
+              "自托管"
+            ],
+            "addedAt": "2026-12-13",
+            "stars": 202,
+            "pushedAt": "2026-12-13T00:00:00Z"
           }
         ]
       },
@@ -2009,6 +2120,54 @@
             "stars": 1295,
             "pushedAt": "2026-12-12T16:21:32Z",
             "addedAt": "2026-12-12"
+          },
+          {
+            "id": "databag",
+            "name": "Databag",
+            "desc": "轻量开源的自托管即时通讯工具，不依赖中心服务器即可搭建私密的端到端加密聊天服务。",
+            "license": "Apache-2.0",
+            "github": "balzack/databag",
+            "website": "https://github.com/balzack/databag",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "轻量"
+            ],
+            "addedAt": "2026-12-13",
+            "stars": 1517,
+            "pushedAt": "2026-12-12T00:00:00Z"
+          },
+          {
+            "id": "hatamoto",
+            "name": "Hatamoto",
+            "desc": "用 Go 编写的快速、安全的自托管 CMS，支持签名 WebAssembly 插件、自动更新与内置 AI 数据分析。",
+            "license": "Apache-2.0",
+            "github": "Zen-Labs-Corp/hatamoto",
+            "website": "https://github.com/Zen-Labs-Corp/hatamoto",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "高性能"
+            ],
+            "addedAt": "2026-12-13",
+            "stars": 1096,
+            "pushedAt": "2026-12-13T00:00:00Z"
+          },
+          {
+            "id": "telegram-archive",
+            "name": "Telegram Archive",
+            "desc": "把 Telegram 聊天历史自动增量备份到本地，并提供类原生体验的 Web 查看器，支持公开分享。",
+            "license": "GPL-3.0",
+            "github": "GeiserX/Telegram-Archive",
+            "website": "https://github.com/GeiserX/Telegram-Archive",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "Docker部署"
+            ],
+            "addedAt": "2026-12-13",
+            "stars": 266,
+            "pushedAt": "2026-12-13T00:00:00Z"
           }
         ]
       }
