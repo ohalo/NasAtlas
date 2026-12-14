@@ -5,9 +5,9 @@
     "slogan": "探索你的 NAS、自托管与开源工具",
     "description": "面向 NAS 玩家、开发者与运维工程师的开源工具导航站。收录自托管应用、数据库、存储、缓存、开发框架、中间件与学习资料，一站式找到你需要的全部工具。",
     "repo": "https://github.com/ohalo/NasAtlas",
-    "total": 250,
+    "total": 260,
     "sectionCount": 8,
-    "updatedAt": "2026-12-13"
+    "updatedAt": "2026-12-14"
   },
   "sections": [
     {
@@ -363,6 +363,51 @@
               "addedAt": "2026-12-13",
               "stars": 624,
               "pushedAt": "2026-12-13T01:56:40Z"
+            },
+            {
+              "id": "aurral",
+              "name": "Aurral",
+              "desc": "自托管音乐发现与收听服务，可从多个音源检索、下载并在自己的服务器上播放。",
+              "github": "lklynet/aurral",
+              "website": "https://github.com/lklynet/aurral",
+              "tags": [
+                "自托管",
+                "影音",
+                "开源免费"
+              ],
+              "stars": 2829,
+              "pushedAt": "2026-12-14T02:20:44Z",
+              "addedAt": "2026-12-14"
+            },
+            {
+              "id": "posterizarr",
+              "name": "Posterizarr",
+              "desc": "为 Plex、Jellyfin 等媒体库自动生成海报与动态叠加图层，并管理影视元数据。",
+              "github": "fscorrupt/posterizarr",
+              "website": "https://github.com/fscorrupt/posterizarr",
+              "tags": [
+                "自托管",
+                "影音",
+                "开源免费"
+              ],
+              "stars": 1007,
+              "pushedAt": "2026-12-13T15:12:26Z",
+              "addedAt": "2026-12-14"
+            },
+            {
+              "id": "mediachips",
+              "name": "MediaChips",
+              "desc": "自托管媒体库整理工具，用自定义标签与元数据管理本地视频、图片和音频。",
+              "github": "fupdec/MediaChips",
+              "website": "https://github.com/fupdec/MediaChips",
+              "tags": [
+                "自托管",
+                "影音",
+                "开源免费"
+              ],
+              "stars": 252,
+              "pushedAt": "2026-12-10T14:17:08Z",
+              "addedAt": "2026-12-14"
             }
           ]
         },
@@ -901,6 +946,21 @@
               "addedAt": "2026-12-13",
               "stars": 463,
               "pushedAt": "2026-12-13T11:28:39Z"
+            },
+            {
+              "id": "synology-nas-cli",
+              "name": "Synology NAS CLI",
+              "desc": "零依赖的群晖 DSM 命令行与 MCP 工具，用于 NAS 状态审计和安全加固。",
+              "github": "akari-sora/synology-nas-cli",
+              "website": "https://github.com/akari-sora/synology-nas-cli",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "进阶"
+              ],
+              "stars": 155,
+              "pushedAt": "2026-12-12T06:23:56Z",
+              "addedAt": "2026-12-14"
             }
           ]
         },
@@ -1473,6 +1533,52 @@
               "stars": 1485,
               "pushedAt": "2026-12-12T02:58:50Z",
               "addedAt": "2026-12-12"
+            },
+            {
+              "id": "unifi-network-optimizer",
+              "name": "NetworkOptimizer",
+              "desc": "面向 UniFi 网络的自托管优化与监控工具，提供 Wi-Fi 调优、网络测速和安全审计。",
+              "github": "Ozark-Connect/NetworkOptimizer",
+              "website": "https://github.com/Ozark-Connect/NetworkOptimizer",
+              "tags": [
+                "自托管",
+                "监控",
+                "网络"
+              ],
+              "stars": 1469,
+              "pushedAt": "2026-12-14T01:57:39Z",
+              "addedAt": "2026-12-14"
+            },
+            {
+              "id": "crowdsec-web-ui",
+              "name": "CrowdSec Web UI",
+              "desc": "CrowdSec 的自托管管理面板，可调查安全告警、管理封禁决策并查看运行指标。",
+              "github": "TheDuffman85/crowdsec-web-ui",
+              "website": "https://github.com/TheDuffman85/crowdsec-web-ui",
+              "tags": [
+                "自托管",
+                "监控",
+                "网络"
+              ],
+              "stars": 1235,
+              "pushedAt": "2026-12-13T23:10:58Z",
+              "addedAt": "2026-12-14"
+            },
+            {
+              "id": "mibee-nvr",
+              "name": "MiBeeNvr",
+              "desc": "轻量级自托管 NVR，单二进制运行，支持 RTSP/ONVIF 摄像头接入与内置 Web 界面。",
+              "github": "Mi-Bee-Studio/MiBeeNvr",
+              "website": "https://github.com/Mi-Bee-Studio/MiBeeNvr",
+              "tags": [
+                "自托管",
+                "监控",
+                "开源免费",
+                "轻量"
+              ],
+              "stars": 222,
+              "pushedAt": "2026-12-14T00:28:49Z",
+              "addedAt": "2026-12-14"
             }
           ]
         },
@@ -1809,6 +1915,21 @@
               "addedAt": "2026-12-13",
               "stars": 202,
               "pushedAt": "2026-12-13T01:16:53Z"
+            },
+            {
+              "id": "spr-super",
+              "name": "SUPER",
+              "desc": "自托管网络准入控制平台，支持每台设备独立 Wi-Fi 密码、广告拦截与策略路由。",
+              "github": "spr-networks/super",
+              "website": "https://github.com/spr-networks/super",
+              "tags": [
+                "自托管",
+                "网络",
+                "开源免费"
+              ],
+              "stars": 917,
+              "pushedAt": "2026-12-14T01:14:47Z",
+              "addedAt": "2026-12-14"
             }
           ]
         },
@@ -2187,6 +2308,21 @@
               "addedAt": "2026-12-13",
               "stars": 266,
               "pushedAt": "2026-12-13T15:13:25Z"
+            },
+            {
+              "id": "iosbackup",
+              "name": "iOSBackup",
+              "desc": "面向 NAS 与 Linux 的自托管 iPhone/iPad 备份工具，支持 USB/Wi-Fi、定时备份与加密。",
+              "github": "razeencheng/iosbackup",
+              "website": "https://github.com/razeencheng/iosbackup",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "进阶"
+              ],
+              "stars": 416,
+              "pushedAt": "2026-12-14T01:55:46Z",
+              "addedAt": "2026-12-14"
             }
           ]
         }
@@ -2783,6 +2919,20 @@
               "addedAt": "2026-12-09",
               "stars": 37205,
               "pushedAt": "2026-12-13T13:06:50Z"
+            },
+            {
+              "id": "openinary",
+              "name": "Openinary",
+              "desc": "可自托管的 Cloudinary 替代方案，为图片与媒体资源提供上传、处理与分发能力。",
+              "github": "openinary/openinary",
+              "website": "https://github.com/openinary/openinary",
+              "tags": [
+                "自托管",
+                "开源免费"
+              ],
+              "stars": 449,
+              "pushedAt": "2026-12-13T22:27:08Z",
+              "addedAt": "2026-12-14"
             }
           ]
         },

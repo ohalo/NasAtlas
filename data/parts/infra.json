@@ -588,6 +588,20 @@
             "addedAt": "2026-12-09",
             "stars": 37205,
             "pushedAt": "2026-12-13T13:06:50Z"
+          },
+          {
+            "id": "openinary",
+            "name": "Openinary",
+            "desc": "可自托管的 Cloudinary 替代方案，为图片与媒体资源提供上传、处理与分发能力。",
+            "github": "openinary/openinary",
+            "website": "https://github.com/openinary/openinary",
+            "tags": [
+              "自托管",
+              "开源免费"
+            ],
+            "stars": 449,
+            "pushedAt": "2026-12-13T22:27:08Z",
+            "addedAt": "2026-12-14"
           }
         ]
       },
