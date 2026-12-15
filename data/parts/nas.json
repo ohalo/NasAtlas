@@ -1208,6 +1208,23 @@
             ],
             "stars": 8213,
             "pushedAt": "2026-12-14T16:35:39Z"
+          },
+          {
+            "id": "slink",
+            "name": "Slink",
+            "desc": "开源自托管的图片托管与分享平台，支持私有链接、合集、S3/SMB 存储与 OIDC 单点登录，可对接 ShareX 截图上传。",
+            "license": "AGPL-3.0",
+            "github": "andrii-kryvoviaz/slink",
+            "website": "https://github.com/andrii-kryvoviaz/slink",
+            "docs": "https://docs.slinkapp.io",
+            "tags": [
+              "开源免费",
+              "自托管",
+              "相册"
+            ],
+            "stars": 1641,
+            "pushedAt": "2026-12-14T23:24:30Z",
+            "addedAt": "2026-12-15"
           }
         ]
       },
@@ -1562,6 +1579,22 @@
             "stars": 221,
             "pushedAt": "2026-12-14T04:18:48Z",
             "addedAt": "2026-12-14"
+          },
+          {
+            "id": "shuaishuai-nas",
+            "name": "帅帅 NAS 助手",
+            "desc": "飞牛 fnOS 一体化本地运维工具箱，集成系统体检、网络诊断、Docker 治理与硬盘占用分析，非 root、零依赖、数据不出本机。",
+            "github": "84387822-a11y/shuaishuai-nas",
+            "website": "https://github.com/84387822-a11y/shuaishuai-nas",
+            "tags": [
+              "国产",
+              "自托管",
+              "监控",
+              "NAS必备"
+            ],
+            "stars": 68,
+            "pushedAt": "2026-12-12T04:33:18Z",
+            "addedAt": "2026-12-15"
           }
         ]
       },
@@ -2304,6 +2337,20 @@
             "stars": 526,
             "pushedAt": "2026-12-14T12:47:40Z",
             "addedAt": "2026-12-14"
+          },
+          {
+            "id": "bulwark-webmail",
+            "name": "Bulwark Webmail",
+            "desc": "为 Stalwart 邮件服务器打造的开源自托管 JMAP 网页邮箱，把邮件、日历、联系人与文件整合到单一客户端。",
+            "github": "bulwarkmail/webmail",
+            "website": "https://bulwarkmail.org",
+            "tags": [
+              "开源免费",
+              "自托管"
+            ],
+            "stars": 1695,
+            "pushedAt": "2026-12-15T02:21:04Z",
+            "addedAt": "2026-12-15"
           }
         ]
       }

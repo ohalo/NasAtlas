@@ -904,6 +904,23 @@
             "stars": 53489,
             "pushedAt": "2026-12-14T08:49:09Z",
             "addedAt": "2026-12-03"
+          },
+          {
+            "id": "crw",
+            "name": "CRW",
+            "desc": "Rust 编写的轻量网页抓取与搜索 API，是 Firecrawl/Tavily 的开源自托管替代，单二进制约 6MB 内存并提供 MCP 服务。",
+            "license": "AGPL-3.0",
+            "github": "fastcrw/crw",
+            "website": "https://fastcrw.com",
+            "tags": [
+              "开源免费",
+              "自托管",
+              "AI相关",
+              "轻量"
+            ],
+            "stars": 1380,
+            "pushedAt": "2026-12-15T02:03:47Z",
+            "addedAt": "2026-12-15"
           }
         ]
       },
@@ -1022,6 +1039,23 @@
             "addedAt": "2026-12-02",
             "stars": 32843,
             "pushedAt": "2026-12-14T16:18:37Z"
+          },
+          {
+            "id": "rustrak",
+            "name": "Rustrak",
+            "desc": "Rust 编写的开源自托管 Sentry 替代，单容器集成错误追踪、性能监控、日志与 AI 智能体调用追踪，兼容 Sentry SDK。",
+            "license": "AGPL-3.0",
+            "github": "rustrak/rustrak",
+            "website": "https://rustrak.dev",
+            "tags": [
+              "开源免费",
+              "自托管",
+              "监控",
+              "轻量"
+            ],
+            "stars": 2191,
+            "pushedAt": "2026-12-14T21:14:07Z",
+            "addedAt": "2026-12-15"
           }
         ]
       }

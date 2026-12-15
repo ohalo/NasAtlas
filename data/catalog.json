@@ -5,9 +5,9 @@
     "slogan": "探索你的 NAS、自托管与开源工具",
     "description": "面向 NAS 玩家、开发者与运维工程师的开源工具导航站。收录自托管应用、数据库、存储、缓存、开发框架、中间件与学习资料，一站式找到你需要的全部工具。",
     "repo": "https://github.com/ohalo/NasAtlas",
-    "total": 260,
+    "total": 266,
     "sectionCount": 8,
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-15"
   },
   "sections": [
     {
@@ -1225,6 +1225,23 @@
               ],
               "stars": 8213,
               "pushedAt": "2026-12-14T16:35:39Z"
+            },
+            {
+              "id": "slink",
+              "name": "Slink",
+              "desc": "开源自托管的图片托管与分享平台，支持私有链接、合集、S3/SMB 存储与 OIDC 单点登录，可对接 ShareX 截图上传。",
+              "license": "AGPL-3.0",
+              "github": "andrii-kryvoviaz/slink",
+              "website": "https://github.com/andrii-kryvoviaz/slink",
+              "docs": "https://docs.slinkapp.io",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "相册"
+              ],
+              "stars": 1641,
+              "pushedAt": "2026-12-14T23:24:30Z",
+              "addedAt": "2026-12-15"
             }
           ]
         },
@@ -1579,6 +1596,22 @@
               "stars": 221,
               "pushedAt": "2026-12-14T04:18:48Z",
               "addedAt": "2026-12-14"
+            },
+            {
+              "id": "shuaishuai-nas",
+              "name": "帅帅 NAS 助手",
+              "desc": "飞牛 fnOS 一体化本地运维工具箱，集成系统体检、网络诊断、Docker 治理与硬盘占用分析，非 root、零依赖、数据不出本机。",
+              "github": "84387822-a11y/shuaishuai-nas",
+              "website": "https://github.com/84387822-a11y/shuaishuai-nas",
+              "tags": [
+                "国产",
+                "自托管",
+                "监控",
+                "NAS必备"
+              ],
+              "stars": 68,
+              "pushedAt": "2026-12-12T04:33:18Z",
+              "addedAt": "2026-12-15"
             }
           ]
         },
@@ -2323,6 +2356,20 @@
               "stars": 526,
               "pushedAt": "2026-12-14T12:47:40Z",
               "addedAt": "2026-12-14"
+            },
+            {
+              "id": "bulwark-webmail",
+              "name": "Bulwark Webmail",
+              "desc": "为 Stalwart 邮件服务器打造的开源自托管 JMAP 网页邮箱，把邮件、日历、联系人与文件整合到单一客户端。",
+              "github": "bulwarkmail/webmail",
+              "website": "https://bulwarkmail.org",
+              "tags": [
+                "开源免费",
+                "自托管"
+              ],
+              "stars": 1695,
+              "pushedAt": "2026-12-15T02:21:04Z",
+              "addedAt": "2026-12-15"
             }
           ]
         }
@@ -3555,6 +3602,23 @@
               "stars": 53489,
               "pushedAt": "2026-12-14T08:49:09Z",
               "addedAt": "2026-12-03"
+            },
+            {
+              "id": "crw",
+              "name": "CRW",
+              "desc": "Rust 编写的轻量网页抓取与搜索 API，是 Firecrawl/Tavily 的开源自托管替代，单二进制约 6MB 内存并提供 MCP 服务。",
+              "license": "AGPL-3.0",
+              "github": "fastcrw/crw",
+              "website": "https://fastcrw.com",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "AI相关",
+                "轻量"
+              ],
+              "stars": 1380,
+              "pushedAt": "2026-12-15T02:03:47Z",
+              "addedAt": "2026-12-15"
             }
           ]
         },
@@ -3673,6 +3737,23 @@
               "addedAt": "2026-12-02",
               "stars": 32843,
               "pushedAt": "2026-12-14T16:18:37Z"
+            },
+            {
+              "id": "rustrak",
+              "name": "Rustrak",
+              "desc": "Rust 编写的开源自托管 Sentry 替代，单容器集成错误追踪、性能监控、日志与 AI 智能体调用追踪，兼容 Sentry SDK。",
+              "license": "AGPL-3.0",
+              "github": "rustrak/rustrak",
+              "website": "https://rustrak.dev",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "监控",
+                "轻量"
+              ],
+              "stars": 2191,
+              "pushedAt": "2026-12-14T21:14:07Z",
+              "addedAt": "2026-12-15"
             }
           ]
         }
@@ -4123,6 +4204,23 @@
               "addedAt": "2026-12-13",
               "stars": 1600,
               "pushedAt": "2026-12-14T15:52:33Z"
+            },
+            {
+              "id": "zealot",
+              "name": "Zealot",
+              "desc": "开源自托管的应用内测分发平台，集中托管 Android、iOS、macOS、Linux 与 Windows 安装包，集成 fastlane、GitLab 等组件。",
+              "license": "MIT",
+              "github": "tryzealot/zealot",
+              "website": "https://zealot.ews.im",
+              "tags": [
+                "Docker部署",
+                "自托管",
+                "开源免费",
+                "进阶"
+              ],
+              "stars": 1379,
+              "pushedAt": "2026-12-15T01:24:06Z",
+              "addedAt": "2026-12-15"
             }
           ]
         },

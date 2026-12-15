@@ -760,6 +760,23 @@
             "addedAt": "2026-12-13",
             "stars": 1600,
             "pushedAt": "2026-12-14T15:52:33Z"
+          },
+          {
+            "id": "zealot",
+            "name": "Zealot",
+            "desc": "开源自托管的应用内测分发平台，集中托管 Android、iOS、macOS、Linux 与 Windows 安装包，集成 fastlane、GitLab 等组件。",
+            "license": "MIT",
+            "github": "tryzealot/zealot",
+            "website": "https://zealot.ews.im",
+            "tags": [
+              "Docker部署",
+              "自托管",
+              "开源免费",
+              "进阶"
+            ],
+            "stars": 1379,
+            "pushedAt": "2026-12-15T01:24:06Z",
+            "addedAt": "2026-12-15"
           }
         ]
       },
