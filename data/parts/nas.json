@@ -579,6 +579,39 @@
             "addedAt": "2026-12-13",
             "stars": 568,
             "pushedAt": "2026-12-09T23:42:12Z"
+          },
+          {
+            "id": "infinidysk",
+            "name": "infinidysk",
+            "desc": "Rust 编写的开源 Usenet 流媒体工具，是 NzbDAV 的继任者，通过 FUSE 挂载把新闻组内容当本地文件访问。",
+            "license": "MIT",
+            "github": "infinidysk/infinidysk",
+            "website": "https://github.com/infinidysk/infinidysk",
+            "tags": [
+              "下载",
+              "开源免费",
+              "自托管",
+              "高性能"
+            ],
+            "addedAt": "2026-12-16",
+            "stars": 433,
+            "pushedAt": "2026-12-16T02:31:05Z"
+          },
+          {
+            "id": "pttools",
+            "name": "PTTools",
+            "desc": "国产自托管的 PT 站点自动化管理工具，集成 RSS 下载、IYUU 辅种、刷流签到与媒体库整理，统一管理下载器。",
+            "license": "MIT",
+            "github": "sunerpy/pt-tools",
+            "website": "https://github.com/sunerpy/pt-tools",
+            "tags": [
+              "国产",
+              "自托管",
+              "下载"
+            ],
+            "addedAt": "2026-12-16",
+            "stars": 241,
+            "pushedAt": "2026-12-14T22:34:53Z"
           }
         ]
       },
@@ -1225,6 +1258,22 @@
             "stars": 1642,
             "pushedAt": "2026-12-14T23:24:30Z",
             "addedAt": "2026-12-15"
+          },
+          {
+            "id": "rclip",
+            "name": "rclip",
+            "desc": "终端里的本地离线图片搜索工具，用 CLIP 语义检索按文字描述找图，全程不联网、图片数据不出本机。",
+            "license": "MIT",
+            "github": "yurijmikhalevich/rclip",
+            "website": "https://github.com/yurijmikhalevich/rclip",
+            "tags": [
+              "开源免费",
+              "轻量",
+              "AI相关"
+            ],
+            "addedAt": "2026-12-16",
+            "stars": 1089,
+            "pushedAt": "2026-12-15T07:44:27Z"
           }
         ]
       },
@@ -1595,6 +1644,22 @@
             "stars": 68,
             "pushedAt": "2026-12-12T04:33:18Z",
             "addedAt": "2026-12-15"
+          },
+          {
+            "id": "rackula",
+            "name": "Rackula",
+            "desc": "开源自托管的机柜布局设计器，拖拽规划机房机柜设备摆放与容量，可对接 Netbox 等基础设施数据。",
+            "license": "MIT",
+            "github": "RackulaLives/Rackula",
+            "website": "https://github.com/RackulaLives/Rackula",
+            "tags": [
+              "开源免费",
+              "自托管",
+              "进阶"
+            ],
+            "addedAt": "2026-12-16",
+            "stars": 1842,
+            "pushedAt": "2026-12-15T19:04:46Z"
           }
         ]
       },
@@ -2351,6 +2416,38 @@
             "stars": 1708,
             "pushedAt": "2026-12-15T20:45:12Z",
             "addedAt": "2026-12-15"
+          },
+          {
+            "id": "larapaper",
+            "name": "Larapaper",
+            "desc": "开源自托管的 TRMNL 电子墨水屏服务器，用 Recipe 自定义推送日历、天气等信息到墨水屏，摆脱官方云。",
+            "license": "MIT",
+            "github": "usetrmnl/larapaper",
+            "website": "https://github.com/usetrmnl/larapaper",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "轻量"
+            ],
+            "addedAt": "2026-12-16",
+            "stars": 473,
+            "pushedAt": "2026-12-15T20:00:57Z"
+          },
+          {
+            "id": "geolens",
+            "name": "GeoLens",
+            "desc": "开源自托管的 ArcGIS Online 替代，提供空间数据目录、地图与仪表盘，通过 OGC API 和 STAC 对外发布。",
+            "license": "Apache-2.0",
+            "github": "geolens-io/geolens",
+            "website": "https://github.com/geolens-io/geolens",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "进阶"
+            ],
+            "addedAt": "2026-12-16",
+            "stars": 333,
+            "pushedAt": "2026-12-16T02:25:53Z"
           }
         ]
       }
