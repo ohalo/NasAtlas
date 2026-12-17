@@ -526,6 +526,22 @@
             "stars": 126,
             "pushedAt": "2026-12-15T09:19:21Z",
             "addedAt": "2026-12-12"
+          },
+          {
+            "id": "lazytainer",
+            "name": "Lazytainer",
+            "desc": "Docker 容器懒加载工具，按需自动启停容器以节省资源，通过标签即可为指定容器配置。",
+            "license": "MIT",
+            "github": "vmorganp/Lazytainer",
+            "website": "https://github.com/vmorganp/Lazytainer",
+            "tags": [
+              "Docker部署",
+              "自托管",
+              "开源免费"
+            ],
+            "stars": 779,
+            "pushedAt": "2026-12-16T22:53:50Z",
+            "addedAt": "2026-12-17"
           }
         ]
       },

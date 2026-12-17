@@ -393,6 +393,22 @@
             "stars": 252,
             "pushedAt": "2026-12-10T14:17:08Z",
             "addedAt": "2026-12-14"
+          },
+          {
+            "id": "atrium",
+            "name": "Atrium",
+            "desc": "自托管影音栈的移动管理应用，用一个 App 统一管理 ARR 套件、下载器与媒体服务器。",
+            "license": "GPL-3.0",
+            "github": "retransmit/Atrium",
+            "website": "https://retransmit.github.io/Atrium/",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "影音"
+            ],
+            "stars": 303,
+            "pushedAt": "2026-12-16T23:11:29Z",
+            "addedAt": "2026-12-17"
           }
         ]
       },
@@ -979,6 +995,22 @@
             "stars": 156,
             "pushedAt": "2026-12-16T06:38:05Z",
             "addedAt": "2026-12-14"
+          },
+          {
+            "id": "sherpa",
+            "name": "Sherpa",
+            "desc": "威联通 NAS 的迷你包管理器，通过命令行安装管理 Entware 与第三方 QPKG 软件包。",
+            "license": "GPL-3.0",
+            "github": "OneCDOnly/sherpa",
+            "website": "https://github.com/OneCDOnly/sherpa",
+            "tags": [
+              "NAS必备",
+              "自托管",
+              "开源免费"
+            ],
+            "stars": 139,
+            "pushedAt": "2026-12-16T22:43:11Z",
+            "addedAt": "2026-12-17"
           }
         ]
       },
@@ -1660,6 +1692,22 @@
             "addedAt": "2026-12-16",
             "stars": 1842,
             "pushedAt": "2026-12-15T19:04:46Z"
+          },
+          {
+            "id": "pvecenter",
+            "name": "PVE Center",
+            "desc": "国产自托管的 Proxmox VE 管理面板，集中管理虚拟机、LXC、模板、权限审计与监控大盘。",
+            "license": "Apache-2.0",
+            "github": "yjscloud/pvecenter",
+            "website": "https://pvecenter.yjscloud.com/",
+            "tags": [
+              "国产",
+              "自托管",
+              "监控"
+            ],
+            "stars": 136,
+            "pushedAt": "2026-12-17T00:43:33Z",
+            "addedAt": "2026-12-17"
           }
         ]
       },
@@ -2448,6 +2496,37 @@
             "addedAt": "2026-12-16",
             "stars": 333,
             "pushedAt": "2026-12-16T12:47:59Z"
+          },
+          {
+            "id": "opengist",
+            "name": "OpenGist",
+            "desc": "基于 Git 驱动的自托管代码片段分享工具，把片段当 Gist 管理并保留完整版本历史。",
+            "license": "AGPL-3.0",
+            "github": "thomiceli/opengist",
+            "website": "https://opengist.io/",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "后端"
+            ],
+            "stars": 3436,
+            "pushedAt": "2026-12-17T01:49:31Z",
+            "addedAt": "2026-12-17"
+          },
+          {
+            "id": "wishlist",
+            "name": "Wishlist",
+            "desc": "可分享的自托管愿望清单应用，把想送的礼物列成清单发给亲友并自动标记已认领项。",
+            "license": "MIT",
+            "github": "cmintey/wishlist",
+            "website": "https://github.com/cmintey/wishlist",
+            "tags": [
+              "自托管",
+              "开源免费"
+            ],
+            "stars": 725,
+            "pushedAt": "2026-12-16T22:47:45Z",
+            "addedAt": "2026-12-17"
           }
         ]
       }

@@ -137,6 +137,21 @@
             "stars": 22102,
             "pushedAt": "2026-12-16T12:30:22Z",
             "addedAt": "2026-12-10"
+          },
+          {
+            "id": "portabase",
+            "name": "Portabase",
+            "desc": "自托管数据库备份恢复工具，支持 PostgreSQL、MySQL、MongoDB、Redis 与 Docker 数据卷备份。",
+            "license": "Apache-2.0",
+            "github": "Portabase/portabase",
+            "website": "https://portabase.io/",
+            "tags": [
+              "自托管",
+              "开源免费"
+            ],
+            "stars": 1971,
+            "pushedAt": "2026-12-16T23:35:17Z",
+            "addedAt": "2026-12-17"
           }
         ]
       },
