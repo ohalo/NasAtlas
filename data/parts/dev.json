@@ -793,6 +793,21 @@
             "stars": 1380,
             "pushedAt": "2026-12-16T21:32:00Z",
             "addedAt": "2026-12-15"
+          },
+          {
+            "id": "soba",
+            "name": "Soba",
+            "desc": "自动把 GitHub、GitLab、Gitea 等平台的仓库加密备份到本地，支持定时执行与多平台统一管理。",
+            "license": "MIT",
+            "github": "jonhadfield/soba",
+            "website": "https://github.com/jonhadfield/soba",
+            "tags": [
+              "自托管",
+              "开源免费"
+            ],
+            "addedAt": "2026-12-18",
+            "stars": 181,
+            "pushedAt": "2026-12-17T16:02:30Z"
           }
         ]
       },

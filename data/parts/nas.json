@@ -409,6 +409,38 @@
             "stars": 303,
             "pushedAt": "2026-12-16T23:11:29Z",
             "addedAt": "2026-12-17"
+          },
+          {
+            "id": "watchstate",
+            "name": "WatchState",
+            "desc": "自托管的观看状态同步服务，在 Plex、Jellyfin 与 Emby 之间同步播放进度，不依赖第三方外部服务。",
+            "license": "MIT",
+            "github": "arabcoders/watchstate",
+            "website": "https://github.com/arabcoders/watchstate",
+            "tags": [
+              "自托管",
+              "影音",
+              "开源免费"
+            ],
+            "addedAt": "2026-12-18",
+            "stars": 1627,
+            "pushedAt": "2026-12-05T18:06:20Z"
+          },
+          {
+            "id": "recyclarr",
+            "name": "Recyclarr",
+            "desc": "自动把 TRaSH Guides 的推荐配置同步到 Sonarr 与 Radarr，帮 NAS 影音库持续维持最优的质量与索引规则。",
+            "license": "MIT",
+            "github": "recyclarr/recyclarr",
+            "website": "https://github.com/recyclarr/recyclarr",
+            "tags": [
+              "自托管",
+              "影音",
+              "进阶"
+            ],
+            "addedAt": "2026-12-18",
+            "stars": 2196,
+            "pushedAt": "2026-12-18T01:45:42Z"
           }
         ]
       },
@@ -1011,6 +1043,22 @@
             "stars": 139,
             "pushedAt": "2026-12-17T03:12:01Z",
             "addedAt": "2026-12-17"
+          },
+          {
+            "id": "pancakeslicer",
+            "name": "PancakeSlicer",
+            "desc": "基于 OrcaSlicer 的自托管 3D 打印切片器，提供 Web 界面与非平面切片，支持 Docker 部署在 NAS 上。",
+            "license": "AGPL-3.0",
+            "github": "ZimengXiong/PancakeSlicer",
+            "website": "https://github.com/ZimengXiong/PancakeSlicer",
+            "tags": [
+              "自托管",
+              "Docker部署",
+              "开源免费"
+            ],
+            "addedAt": "2026-12-18",
+            "stars": 1164,
+            "pushedAt": "2026-12-17T18:45:13Z"
           }
         ]
       },
@@ -2527,6 +2575,52 @@
             "stars": 725,
             "pushedAt": "2026-12-16T22:47:45Z",
             "addedAt": "2026-12-17"
+          },
+          {
+            "id": "borgwarehouse",
+            "name": "BorgWarehouse",
+            "desc": "为 BorgBackup 中央仓库提供现代化 Web 管理界面，集中查看、管理备份仓库及其归档状态。",
+            "license": "AGPL-3.0",
+            "github": "Ravinou/borgwarehouse",
+            "website": "https://github.com/Ravinou/borgwarehouse",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "进阶"
+            ],
+            "addedAt": "2026-12-18",
+            "stars": 692,
+            "pushedAt": "2026-11-13T20:44:36Z"
+          },
+          {
+            "id": "wuzf-2fa",
+            "name": "wuzf/2fa",
+            "desc": "开源自托管两步验证器，支持 TOTP/HOTP、浏览器自动填充与离线 PWA，可一键部署到 Cloudflare Workers。",
+            "license": "MIT",
+            "github": "wuzf/2fa",
+            "website": "https://github.com/wuzf/2fa",
+            "tags": [
+              "自托管",
+              "密码管理"
+            ],
+            "addedAt": "2026-12-18",
+            "stars": 479,
+            "pushedAt": "2026-12-17T07:20:45Z"
+          },
+          {
+            "id": "nutritrace",
+            "name": "NutriTrace",
+            "desc": "自托管的个人营养追踪器，单容器运行、无遥测无云同步，把饮食与热量数据都留在自己的服务器上。",
+            "license": "AGPL-3.0",
+            "github": "TraceApps/nutritrace",
+            "website": "https://github.com/TraceApps/nutritrace",
+            "tags": [
+              "自托管",
+              "开源免费"
+            ],
+            "addedAt": "2026-12-18",
+            "stars": 446,
+            "pushedAt": "2026-12-17T20:08:10Z"
           }
         ]
       }
