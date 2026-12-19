@@ -5,9 +5,9 @@
     "slogan": "探索你的 NAS、自托管与开源工具",
     "description": "面向 NAS 玩家、开发者与运维工程师的开源工具导航站。收录自托管应用、数据库、存储、缓存、开发框架、中间件与学习资料，一站式找到你需要的全部工具。",
     "repo": "https://github.com/ohalo/NasAtlas",
-    "total": 286,
+    "total": 296,
     "sectionCount": 8,
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   "sections": [
     {
@@ -456,6 +456,36 @@
               "addedAt": "2026-12-18",
               "stars": 2197,
               "pushedAt": "2026-12-18T05:47:39Z"
+            },
+            {
+              "id": "tunarr",
+              "name": "Tunarr",
+              "desc": "用 Plex、Jellyfin、Emby 的媒体库与自定义频道编排成经典电视直播体验的自托管 IPTV 工具。",
+              "github": "chrisbenincasa/tunarr",
+              "website": "https://tunarr.com/",
+              "tags": [
+                "Docker部署",
+                "自托管",
+                "影音"
+              ],
+              "stars": 2786,
+              "pushedAt": "2026-12-18T19:43:47Z",
+              "addedAt": "2026-12-19"
+            },
+            {
+              "id": "maintainerr",
+              "name": "Maintainerr",
+              "desc": "面向 Plex、Jellyfin、Emby 的媒体库维护工具，按规则自动清理已看过的影视释放空间。",
+              "github": "maintainerr/Maintainerr",
+              "website": "https://github.com/maintainerr/Maintainerr",
+              "tags": [
+                "Docker部署",
+                "影音",
+                "自托管"
+              ],
+              "stars": 2487,
+              "pushedAt": "2026-12-19T00:23:27Z",
+              "addedAt": "2026-12-19"
             }
           ]
         },
@@ -1074,6 +1104,36 @@
               "addedAt": "2026-12-18",
               "stars": 1168,
               "pushedAt": "2026-12-17T18:45:13Z"
+            },
+            {
+              "id": "rast",
+              "name": "RAST",
+              "desc": "单 Rust 二进制的 Linux 服务器 Web 桌面，集文件、Docker、邮件、终端与应用中心于一体。",
+              "github": "Enricko/RAST",
+              "website": "https://github.com/Enricko/RAST",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "进阶"
+              ],
+              "stars": 109,
+              "pushedAt": "2026-12-18T22:11:55Z",
+              "addedAt": "2026-12-19"
+            },
+            {
+              "id": "bambuddy",
+              "name": "Bambuddy",
+              "desc": "Bambu Lab 3D 打印机的自托管控制中心，从单台 A1 到整个打印农场都能脱离官方云管理。",
+              "github": "maziggy/bambuddy",
+              "website": "https://github.com/maziggy/bambuddy",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "网络"
+              ],
+              "stars": 3563,
+              "pushedAt": "2026-12-19T01:57:35Z",
+              "addedAt": "2026-12-19"
             }
           ]
         },
@@ -1773,6 +1833,36 @@
               "stars": 136,
               "pushedAt": "2026-12-18T02:29:29Z",
               "addedAt": "2026-12-17"
+            },
+            {
+              "id": "solectrus",
+              "name": "Solectrus",
+              "desc": "自托管光伏监控面板，实时统计发电、用电、电池与并网数据并核算发电收益。",
+              "github": "solectrus/solectrus",
+              "website": "https://github.com/solectrus/solectrus",
+              "tags": [
+                "自托管",
+                "监控",
+                "开源免费"
+              ],
+              "stars": 167,
+              "pushedAt": "2026-12-18T17:33:06Z",
+              "addedAt": "2026-12-19"
+            },
+            {
+              "id": "clearcam",
+              "name": "Clearcam",
+              "desc": "给任意安防摄像头加上目标检测、追踪、移动通知与检索能力的自托管 AI 视觉工具。",
+              "github": "roryclear/clearcam",
+              "website": "https://github.com/roryclear/clearcam",
+              "tags": [
+                "自托管",
+                "监控",
+                "AI相关"
+              ],
+              "stars": 3011,
+              "pushedAt": "2026-12-18T13:28:15Z",
+              "addedAt": "2026-12-19"
             }
           ]
         },
@@ -2124,6 +2214,36 @@
               "stars": 919,
               "pushedAt": "2026-12-17T21:47:00Z",
               "addedAt": "2026-12-14"
+            },
+            {
+              "id": "freesbc",
+              "name": "FreeSBC",
+              "desc": "单二进制加一份 YAML 的纯 Go 会话边界控制器，把 FreeSWITCH、Asterisk 藏在私网后面。",
+              "github": "rasonyang/freesbc",
+              "website": "https://github.com/rasonyang/freesbc",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "网络"
+              ],
+              "stars": 460,
+              "pushedAt": "2026-12-19T02:00:13Z",
+              "addedAt": "2026-12-19"
+            },
+            {
+              "id": "ultimate-ca-manager",
+              "name": "Ultimate CA Manager",
+              "desc": "带 Web 界面的自托管证书颁发机构，支持 ACME、SCEP、OCSP、SSH CA 等证书签发与管理。",
+              "github": "NeySlim/ultimate-ca-manager",
+              "website": "https://github.com/NeySlim/ultimate-ca-manager",
+              "tags": [
+                "自托管",
+                "进阶",
+                "网络"
+              ],
+              "stars": 214,
+              "pushedAt": "2026-12-18T23:42:38Z",
+              "addedAt": "2026-12-19"
             }
           ]
         },
@@ -2640,6 +2760,35 @@
               "addedAt": "2026-12-18",
               "stars": 446,
               "pushedAt": "2026-12-17T20:08:10Z"
+            },
+            {
+              "id": "attic",
+              "name": "Attic",
+              "desc": "自托管的家庭物品库存管理工具，记录并追踪家中所有物品，避免重复购买与遗失。",
+              "github": "lmmendes/attic",
+              "website": "https://github.com/lmmendes/attic",
+              "tags": [
+                "自托管",
+                "开源免费"
+              ],
+              "stars": 187,
+              "pushedAt": "2026-12-13T07:27:08Z",
+              "addedAt": "2026-12-19"
+            },
+            {
+              "id": "opensave",
+              "name": "OpenSave",
+              "desc": "开源点对点游戏存档同步工具，无需账号与遥测，把存档像 Steam Cloud 一样跨设备同步。",
+              "github": "Liquid-co/OpenSave",
+              "website": "https://github.com/Liquid-co/OpenSave",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "分布式"
+              ],
+              "stars": 289,
+              "pushedAt": "2026-12-16T20:37:41Z",
+              "addedAt": "2026-12-19"
             }
           ]
         }
