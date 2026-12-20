@@ -471,6 +471,39 @@
             "stars": 2488,
             "pushedAt": "2026-12-19T00:23:27Z",
             "addedAt": "2026-12-19"
+          },
+          {
+            "id": "tubehaus",
+            "name": "Tubehaus",
+            "desc": "可自托管的私有 YouTube 前端，一份 Docker Compose 即可部署网页版，另有全平台原生客户端，无账号无追踪。",
+            "license": "AGPL-3.0",
+            "github": "biolend83/tubehaus",
+            "website": "https://github.com/biolend83/tubehaus",
+            "tags": [
+              "Docker部署",
+              "自托管",
+              "影音",
+              "开源免费"
+            ],
+            "addedAt": "2026-12-20",
+            "stars": 3271,
+            "pushedAt": "2026-12-20T02:05:23Z"
+          },
+          {
+            "id": "calibre-web-nextgen",
+            "name": "Calibre-Web-NextGen",
+            "desc": "自托管的 Calibre 电子书库，支持浏览器与阅读器访问、自动导入、Kobo/KOReader 同步及 OPDS 分享。",
+            "license": "GPL-3.0",
+            "github": "new-usemame/Calibre-Web-NextGen",
+            "website": "https://github.com/new-usemame/Calibre-Web-NextGen",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "影音"
+            ],
+            "addedAt": "2026-12-20",
+            "stars": 413,
+            "pushedAt": "2026-12-20T01:58:39Z"
           }
         ]
       },
@@ -1846,6 +1879,23 @@
             "stars": 3011,
             "pushedAt": "2026-12-18T13:28:15Z",
             "addedAt": "2026-12-19"
+          },
+          {
+            "id": "voglander",
+            "name": "Voglander",
+            "desc": "开源企业级视频监控与 AI 视觉平台，支持 GB28181、ONVIF、RTSP 设备接入、WebRTC 预览与录像回放。",
+            "license": "Apache-2.0",
+            "github": "lunasaw/voglander",
+            "website": "https://github.com/lunasaw/voglander",
+            "tags": [
+              "监控",
+              "国产",
+              "企业级",
+              "开源免费"
+            ],
+            "addedAt": "2026-12-20",
+            "stars": 419,
+            "pushedAt": "2026-12-19T16:38:48Z"
           }
         ]
       },
@@ -2770,6 +2820,39 @@
             "stars": 290,
             "pushedAt": "2026-12-16T20:37:41Z",
             "addedAt": "2026-12-19"
+          },
+          {
+            "id": "keypaste",
+            "name": "KeyPaste",
+            "desc": "基于 KeePass 数据库的本地密钥管理工具，让应用免写 .env 文件，AI 助手须经审批或规则才能取用密钥。",
+            "license": "AGPL-3.0",
+            "github": "notinferred/keypaste",
+            "website": "https://github.com/notinferred/keypaste",
+            "tags": [
+              "密码管理",
+              "开源免费",
+              "AI相关",
+              "进阶"
+            ],
+            "addedAt": "2026-12-20",
+            "stars": 1988,
+            "pushedAt": "2026-12-20T01:54:09Z"
+          },
+          {
+            "id": "habo",
+            "name": "Habo",
+            "desc": "隐私优先的跨平台习惯追踪应用，采用端到端加密同步、可自托管，用 Flutter 构建，帮助用户长期记录打卡。",
+            "license": "GPL-3.0",
+            "github": "xpavle00/Habo",
+            "website": "https://github.com/xpavle00/Habo",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "轻量"
+            ],
+            "addedAt": "2026-12-20",
+            "stars": 1591,
+            "pushedAt": "2026-11-16T14:50:46Z"
           }
         ]
       }
