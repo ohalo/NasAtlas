@@ -723,6 +723,39 @@
             "addedAt": "2026-12-16",
             "stars": 242,
             "pushedAt": "2026-12-20T00:04:29Z"
+          },
+          {
+            "id": "reelay",
+            "name": "Reelay",
+            "desc": "国产自托管的 Telegram 转存机器人，用 AI 识别分享链接，审批后自动转存到 115 网盘并按 Jellyfin、Emby 规范整理入库。",
+            "github": "Derrors/reelay",
+            "website": "https://github.com/Derrors/reelay",
+            "tags": [
+              "国产",
+              "自托管",
+              "下载",
+              "AI相关"
+            ],
+            "stars": 105,
+            "pushedAt": "2026-12-20T09:57:43Z",
+            "license": "MIT",
+            "addedAt": "2026-12-21"
+          },
+          {
+            "id": "paperpull",
+            "name": "Paperpull",
+            "desc": "自托管的财务文档归档工具，从 90 多家银行、雇主与公用事业网站批量下载账单、工资单和税单 PDF 并转成表格。",
+            "github": "rheeloaded/paperpull",
+            "website": "https://github.com/rheeloaded/paperpull",
+            "tags": [
+              "开源免费",
+              "自托管",
+              "下载"
+            ],
+            "stars": 116,
+            "pushedAt": "2026-12-21T01:19:02Z",
+            "license": "AGPL-3.0",
+            "addedAt": "2026-12-21"
           }
         ]
       },
@@ -1896,6 +1929,38 @@
             "addedAt": "2026-12-20",
             "stars": 419,
             "pushedAt": "2026-12-20T06:16:12Z"
+          },
+          {
+            "id": "warracker",
+            "name": "Warracker",
+            "desc": "自托管的保修与资产追踪工具，集中登记设备保修期限、收据与附件，到期前提醒，数据完全掌握在自己手中。",
+            "github": "sassanix/Warracker",
+            "website": "https://github.com/sassanix/Warracker",
+            "tags": [
+              "开源免费",
+              "自托管",
+              "监控"
+            ],
+            "stars": 1592,
+            "pushedAt": "2026-12-21T02:51:18Z",
+            "license": "AGPL-3.0",
+            "addedAt": "2026-12-21"
+          },
+          {
+            "id": "bluewatch",
+            "name": "BlueWatch",
+            "desc": "用树莓派被动扫描周边蓝牙设备的自托管监控工具，提供实时雷达视图、设备分类与新设备告警，兼容 Meshtastic。",
+            "github": "PolarPatch/BlueWatch",
+            "website": "https://github.com/PolarPatch/BlueWatch",
+            "tags": [
+              "开源免费",
+              "监控",
+              "轻量"
+            ],
+            "stars": 223,
+            "pushedAt": "2026-12-20T18:24:51Z",
+            "license": "MIT",
+            "addedAt": "2026-12-21"
           }
         ]
       },
@@ -2277,6 +2342,22 @@
             "stars": 217,
             "pushedAt": "2026-12-19T09:38:52Z",
             "addedAt": "2026-12-19"
+          },
+          {
+            "id": "dashboard-eero",
+            "name": "Dashboard_EERO",
+            "desc": "自托管的 Amazon eero Mesh 网络管理面板，集中展示遥测数据并同步 AdGuard Home DNS，支持 Grafana 与多架构 Docker。",
+            "github": "EnricoFlammini/Dashboard_EERO",
+            "website": "https://github.com/EnricoFlammini/Dashboard_EERO",
+            "tags": [
+              "开源免费",
+              "网络",
+              "监控"
+            ],
+            "stars": 93,
+            "pushedAt": "2026-12-21T00:40:03Z",
+            "license": "MIT",
+            "addedAt": "2026-12-21"
           }
         ]
       },
@@ -2853,6 +2934,51 @@
             "addedAt": "2026-12-20",
             "stars": 1591,
             "pushedAt": "2026-11-16T14:50:46Z"
+          },
+          {
+            "id": "mirotalksfu",
+            "name": "MiroTalk SFU",
+            "desc": "自托管的开源 WebRTC 视频会议平台，基于 Mediasoup SFU 架构，可替代 Zoom 与 Jitsi，支持多人实时音视频协作与文件分享。",
+            "github": "miroslavpejic85/mirotalksfu",
+            "website": "https://github.com/miroslavpejic85/mirotalksfu",
+            "tags": [
+              "开源免费",
+              "自托管",
+              "网络"
+            ],
+            "stars": 3189,
+            "pushedAt": "2026-12-21T03:37:02Z",
+            "addedAt": "2026-12-21"
+          },
+          {
+            "id": "healthlog",
+            "name": "HealthLog",
+            "desc": "自托管的健康追踪 PWA，记录体重、血压、血糖、睡眠与用药数据，支持从 Apple Health、Garmin 等设备同步。",
+            "github": "MBombeck/HealthLog",
+            "website": "https://github.com/MBombeck/HealthLog",
+            "tags": [
+              "开源免费",
+              "自托管"
+            ],
+            "stars": 429,
+            "pushedAt": "2026-12-21T02:38:29Z",
+            "addedAt": "2026-12-21"
+          },
+          {
+            "id": "dashhub",
+            "name": "DashHub",
+            "desc": "把闲置手机、平板或 Chromecast 变成免费 Stream Deck 的触摸控制面板，可集中操作 Home Assistant、Spotify 等服务。",
+            "github": "alexistb2904/DashHub",
+            "website": "https://github.com/alexistb2904/DashHub",
+            "tags": [
+              "开源免费",
+              "自托管",
+              "轻量"
+            ],
+            "stars": 222,
+            "pushedAt": "2026-12-21T00:00:05Z",
+            "license": "MIT",
+            "addedAt": "2026-12-21"
           }
         ]
       }

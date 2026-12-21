@@ -808,6 +808,22 @@
             "addedAt": "2026-12-18",
             "stars": 182,
             "pushedAt": "2026-12-18T15:08:14Z"
+          },
+          {
+            "id": "joulenap",
+            "name": "Joulenap",
+            "desc": "面向 Proxmox VE 与 PBS 的网络唤醒备份调度器，让备份服务器平时休眠、到点自动唤醒执行备份任务以节省电力。",
+            "github": "Joulenap/joulenap",
+            "website": "https://github.com/Joulenap/joulenap",
+            "tags": [
+              "开源免费",
+              "自托管",
+              "进阶"
+            ],
+            "stars": 144,
+            "pushedAt": "2026-12-17T08:43:17Z",
+            "license": "AGPL-3.0",
+            "addedAt": "2026-12-21"
           }
         ]
       },

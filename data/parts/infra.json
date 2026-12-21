@@ -670,6 +670,38 @@
               "进阶"
             ],
             "featured": false
+          },
+          {
+            "id": "httm",
+            "name": "httm",
+            "desc": "面向 ZFS、btrfs 与 nilfs2 的交互式文件级快照恢复工具，像时间机器一样浏览并找回历史版本文件，也兼容 Restic 备份。",
+            "github": "kimono-koans/httm",
+            "website": "https://github.com/kimono-koans/httm",
+            "tags": [
+              "开源免费",
+              "进阶",
+              "轻量"
+            ],
+            "stars": 1672,
+            "pushedAt": "2026-12-20T21:31:23Z",
+            "license": "MPL-2.0",
+            "addedAt": "2026-12-21"
+          },
+          {
+            "id": "anas",
+            "name": "Anas",
+            "desc": "为 Proxmox VE 补齐存储能力的插件，在 Web 界面内管理 ZFS 与混合 RAID 池、SMB/NFS 共享、iSCSI 目标及快照计划。",
+            "github": "ccebelenski/anas",
+            "website": "https://github.com/ccebelenski/anas",
+            "tags": [
+              "开源免费",
+              "进阶",
+              "云原生"
+            ],
+            "stars": 240,
+            "pushedAt": "2026-12-19T17:01:40Z",
+            "license": "AGPL-3.0",
+            "addedAt": "2026-12-21"
           }
         ]
       }
