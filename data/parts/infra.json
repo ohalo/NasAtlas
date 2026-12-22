@@ -152,6 +152,23 @@
             "stars": 1986,
             "pushedAt": "2026-12-20T16:16:52Z",
             "addedAt": "2026-12-17"
+          },
+          {
+            "id": "dbx",
+            "name": "DBX",
+            "desc": "轻量跨平台数据库客户端，一个程序连接 MySQL、PostgreSQL、SQLite、Redis 等百余种数据库。",
+            "license": "Apache-2.0",
+            "github": "t8y2/dbx",
+            "website": "https://dbxio.com/",
+            "docs": "https://github.com/t8y2/dbx",
+            "tags": [
+              "开源免费",
+              "后端",
+              "企业级"
+            ],
+            "stars": 34209,
+            "pushedAt": "2026-12-22T01:19:57Z",
+            "addedAt": "2026-12-22"
           }
         ]
       },

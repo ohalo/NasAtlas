@@ -5,9 +5,9 @@
     "slogan": "探索你的 NAS、自托管与开源工具",
     "description": "面向 NAS 玩家、开发者与运维工程师的开源工具导航站。收录自托管应用、数据库、存储、缓存、开发框架、中间件与学习资料，一站式找到你需要的全部工具。",
     "repo": "https://github.com/ohalo/NasAtlas",
-    "total": 312,
+    "total": 324,
     "sectionCount": 8,
-    "updatedAt": "2026-12-21"
+    "updatedAt": "2026-12-22"
   },
   "sections": [
     {
@@ -519,6 +519,55 @@
               "addedAt": "2026-12-20",
               "stars": 415,
               "pushedAt": "2026-12-21T07:35:03Z"
+            },
+            {
+              "id": "cliparr",
+              "name": "Cliparr",
+              "desc": "从自建影音服务器的影片中截取片段生成短视频，方便制作预告与分享剪辑。",
+              "license": "MIT",
+              "github": "TechSquidTV/Cliparr",
+              "website": "https://cliparr.dev/",
+              "docs": "https://github.com/TechSquidTV/Cliparr",
+              "tags": [
+                "自托管",
+                "影音",
+                "开源免费"
+              ],
+              "stars": 243,
+              "pushedAt": "2026-12-20T21:12:24Z",
+              "addedAt": "2026-12-22"
+            },
+            {
+              "id": "guardian-plex",
+              "name": "Guardian",
+              "desc": "为 Plex 媒体服务器增加访问控制层，可按设备、用户时段与 IP 规则审批或拦截播放请求。",
+              "github": "HydroshieldMKII/Guardian",
+              "website": "https://github.com/HydroshieldMKII/Guardian",
+              "tags": [
+                "自托管",
+                "影音",
+                "进阶"
+              ],
+              "stars": 175,
+              "pushedAt": "2026-12-21T23:51:24Z",
+              "addedAt": "2026-12-22"
+            },
+            {
+              "id": "ferrofin",
+              "name": "Ferrofin",
+              "desc": "用 Rust 重写的 Jellyfin 兼容媒体服务器，沿用相同 API 与客户端，单文件沙箱运行。",
+              "license": "GPL-3.0",
+              "github": "mangoleaf/ferrofin",
+              "website": "https://ferrofin.org/",
+              "docs": "https://github.com/mangoleaf/ferrofin",
+              "tags": [
+                "自托管",
+                "影音",
+                "开源免费"
+              ],
+              "stars": 142,
+              "pushedAt": "2026-12-22T01:49:39Z",
+              "addedAt": "2026-12-22"
             }
           ]
         },
@@ -771,6 +820,38 @@
               "pushedAt": "2026-12-21T06:59:18Z",
               "license": "AGPL-3.0",
               "addedAt": "2026-12-21"
+            },
+            {
+              "id": "ganymede",
+              "name": "Ganymede",
+              "desc": "自托管的 Twitch 直播与视频归档平台，自动保存 VOD 并保留每条归档的实时聊天记录回放。",
+              "license": "GPL-3.0",
+              "github": "Zibbp/ganymede",
+              "website": "https://github.com/Zibbp/ganymede",
+              "tags": [
+                "自托管",
+                "下载",
+                "开源免费"
+              ],
+              "stars": 1035,
+              "pushedAt": "2026-12-21T21:42:41Z",
+              "addedAt": "2026-12-22"
+            },
+            {
+              "id": "m3u8-dl",
+              "name": "m3u8-dl",
+              "desc": "开源的 m3u8 视频批量下载工具，支持客户端、浏览器、命令行与 Docker 部署，自带 WebUI 管理。",
+              "license": "MIT",
+              "github": "lzwme/m3u8-dl",
+              "website": "https://github.com/lzwme/m3u8-dl",
+              "tags": [
+                "下载",
+                "开源免费",
+                "Docker部署"
+              ],
+              "stars": 153,
+              "pushedAt": "2026-12-17T14:36:42Z",
+              "addedAt": "2026-12-22"
             }
           ]
         },
@@ -1377,6 +1458,23 @@
               "stars": 1822,
               "pushedAt": "2026-12-21T08:15:55Z",
               "addedAt": "2026-12-12"
+            },
+            {
+              "id": "weknora",
+              "name": "WeKnora",
+              "desc": "腾讯开源的本地大模型知识库平台，把文档转为可检索 RAG，并支持智能体推理与自维护 Wiki。",
+              "github": "Tencent/WeKnora",
+              "website": "https://weknora.weixin.qq.com/",
+              "docs": "https://github.com/Tencent/WeKnora",
+              "tags": [
+                "自托管",
+                "AI相关",
+                "国产",
+                "笔记"
+              ],
+              "stars": 39800,
+              "pushedAt": "2026-12-21T19:38:43Z",
+              "addedAt": "2026-12-22"
             }
           ]
         },
@@ -1978,6 +2076,38 @@
               "pushedAt": "2026-12-20T18:24:51Z",
               "license": "MIT",
               "addedAt": "2026-12-21"
+            },
+            {
+              "id": "ha-unraid",
+              "name": "ha-unraid",
+              "desc": "把 Unraid 服务器接入 Home Assistant，实时查看 CPU、内存、磁盘温度并远程控制容器与虚拟机。",
+              "license": "Apache-2.0",
+              "github": "tinkerologie/ha-unraid",
+              "website": "https://github.com/tinkerologie/ha-unraid",
+              "tags": [
+                "自托管",
+                "监控",
+                "开源免费"
+              ],
+              "stars": 268,
+              "pushedAt": "2026-12-22T01:29:57Z",
+              "addedAt": "2026-12-22"
+            },
+            {
+              "id": "gumcp",
+              "name": "GumCP",
+              "desc": "为树莓派打造的轻量自托管网页控制面板，集中查看系统状态、GPIO 与服务并远程管理。",
+              "license": "MIT",
+              "github": "gumslone/GumCP",
+              "website": "https://github.com/gumslone/GumCP",
+              "tags": [
+                "自托管",
+                "监控",
+                "轻量"
+              ],
+              "stars": 173,
+              "pushedAt": "2026-12-21T23:23:15Z",
+              "addedAt": "2026-12-22"
             }
           ]
         },
@@ -2375,6 +2505,40 @@
               "pushedAt": "2026-12-21T00:40:03Z",
               "license": "MIT",
               "addedAt": "2026-12-21"
+            },
+            {
+              "id": "mistgate",
+              "name": "MistGate",
+              "desc": "面向家庭与小团队的自托管 VPN 面板，统一管理 Hysteria2、VLESS REALITY、AmneziaWG 等代理协议。",
+              "license": "AGPL-3.0",
+              "github": "Mistgate/mistgate",
+              "website": "https://mistgate.app/",
+              "docs": "https://github.com/Mistgate/mistgate",
+              "tags": [
+                "自托管",
+                "网络",
+                "开源免费"
+              ],
+              "stars": 356,
+              "pushedAt": "2026-12-22T02:24:17Z",
+              "addedAt": "2026-12-22"
+            },
+            {
+              "id": "blocky-ui",
+              "name": "Blocky UI",
+              "desc": "为 Blocky DNS 服务器提供现代化网页管理界面，可视化配置过滤规则、客户端与运行指标。",
+              "license": "MIT",
+              "github": "GabeDuarteM/blocky-ui",
+              "website": "https://blocky-ui.vercel.app/",
+              "docs": "https://github.com/GabeDuarteM/blocky-ui",
+              "tags": [
+                "自托管",
+                "网络",
+                "开源免费"
+              ],
+              "stars": 150,
+              "pushedAt": "2026-12-21T21:49:35Z",
+              "addedAt": "2026-12-22"
             }
           ]
         },
@@ -2998,6 +3162,22 @@
               "pushedAt": "2026-12-21T00:00:05Z",
               "license": "MIT",
               "addedAt": "2026-12-21"
+            },
+            {
+              "id": "retronas",
+              "name": "RetroNAS",
+              "desc": "把树莓派或旧电脑变成复古游戏机的网络存储服务器，集中存放老游戏主机与掌机的 ROM 和存档。",
+              "license": "MIT",
+              "github": "retronas/retronas",
+              "website": "https://github.com/retronas/retronas",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "轻量"
+              ],
+              "stars": 1448,
+              "pushedAt": "2026-12-21T03:26:12Z",
+              "addedAt": "2026-12-22"
             }
           ]
         }
@@ -3158,6 +3338,23 @@
               "stars": 1986,
               "pushedAt": "2026-12-20T16:16:52Z",
               "addedAt": "2026-12-17"
+            },
+            {
+              "id": "dbx",
+              "name": "DBX",
+              "desc": "轻量跨平台数据库客户端，一个程序连接 MySQL、PostgreSQL、SQLite、Redis 等百余种数据库。",
+              "license": "Apache-2.0",
+              "github": "t8y2/dbx",
+              "website": "https://dbxio.com/",
+              "docs": "https://github.com/t8y2/dbx",
+              "tags": [
+                "开源免费",
+                "后端",
+                "企业级"
+              ],
+              "stars": 34209,
+              "pushedAt": "2026-12-22T01:19:57Z",
+              "addedAt": "2026-12-22"
             }
           ]
         },
