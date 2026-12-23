@@ -634,6 +634,23 @@
             "stars": 458,
             "pushedAt": "2026-12-17T11:26:32Z",
             "addedAt": "2026-12-14"
+          },
+          {
+            "id": "flare",
+            "name": "Flare",
+            "desc": "面向自托管的文件与截图分享服务，原生支持 ShareX、Flameshot 与 Spectacle 一键上传。",
+            "github": "FlintSH/Flare",
+            "website": "https://github.com/FlintSH/Flare",
+            "tags": [
+              "Docker部署",
+              "自托管",
+              "开源免费",
+              "轻量"
+            ],
+            "stars": 141,
+            "pushedAt": "2026-12-23T01:11:44Z",
+            "license": "MIT",
+            "addedAt": "2026-12-23"
           }
         ]
       },

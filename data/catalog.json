@@ -5,9 +5,9 @@
     "slogan": "探索你的 NAS、自托管与开源工具",
     "description": "面向 NAS 玩家、开发者与运维工程师的开源工具导航站。收录自托管应用、数据库、存储、缓存、开发框架、中间件与学习资料，一站式找到你需要的全部工具。",
     "repo": "https://github.com/ohalo/NasAtlas",
-    "total": 324,
+    "total": 336,
     "sectionCount": 8,
-    "updatedAt": "2026-12-22"
+    "updatedAt": "2026-12-23"
   },
   "sections": [
     {
@@ -568,6 +568,40 @@
               "stars": 142,
               "pushedAt": "2026-12-22T04:37:39Z",
               "addedAt": "2026-12-22"
+            },
+            {
+              "id": "whisper-subs",
+              "name": "whisper-subs",
+              "desc": "Jellyfin 的本地 AI 字幕插件，用 Whisper 在自有服务器上为影片生成字幕，数据不出内网。",
+              "github": "GeiserX/whisper-subs",
+              "website": "https://github.com/GeiserX/whisper-subs",
+              "tags": [
+                "开源免费",
+                "影音",
+                "AI相关",
+                "进阶"
+              ],
+              "stars": 140,
+              "pushedAt": "2026-12-22T18:48:15Z",
+              "license": "GPL-3.0",
+              "addedAt": "2026-12-23"
+            },
+            {
+              "id": "media-preview-generator",
+              "name": "Media Preview Generator",
+              "desc": "为 Plex、Emby 与 Jellyfin 生成 GPU 预览图与跳过片头片尾，并支持音量均衡和字幕校准。",
+              "github": "stevezau/media_preview_generator",
+              "website": "https://github.com/stevezau/media_preview_generator",
+              "tags": [
+                "Docker部署",
+                "自托管",
+                "开源免费",
+                "影音"
+              ],
+              "stars": 336,
+              "pushedAt": "2026-12-23T02:32:54Z",
+              "license": "MIT",
+              "addedAt": "2026-12-23"
             }
           ]
         },
@@ -1475,6 +1509,38 @@
               "stars": 39823,
               "pushedAt": "2026-12-22T03:38:10Z",
               "addedAt": "2026-12-22"
+            },
+            {
+              "id": "aldine",
+              "name": "Aldine",
+              "desc": "自托管的开源协作 LaTeX 编辑器，可替代 Overleaf，支持实时编辑、Git 同步与 Zotero 引用。",
+              "github": "trahloff/Aldine",
+              "website": "https://github.com/trahloff/Aldine",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "笔记"
+              ],
+              "stars": 185,
+              "pushedAt": "2026-12-23T02:19:55Z",
+              "license": "AGPL-3.0",
+              "addedAt": "2026-12-23"
+            },
+            {
+              "id": "dropmind",
+              "name": "dropmind",
+              "desc": "自托管的万能收集入口，可从网页与移动端随手保存文字、链接和素材到自己的服务器。",
+              "github": "oldany/dropmind",
+              "website": "https://github.com/oldany/dropmind",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "笔记"
+              ],
+              "stars": 140,
+              "pushedAt": "2026-10-20T19:51:54Z",
+              "license": "AGPL-3.0",
+              "addedAt": "2026-12-23"
             }
           ]
         },
@@ -2108,6 +2174,39 @@
               "stars": 173,
               "pushedAt": "2026-12-21T23:23:15Z",
               "addedAt": "2026-12-22"
+            },
+            {
+              "id": "incidentrelay",
+              "name": "IncidentRelay",
+              "desc": "开源自托管的值班调度与告警路由平台，支持轮班排期、告警升级和事件响应管理。",
+              "github": "roxy-wi/IncidentRelay",
+              "website": "https://github.com/roxy-wi/IncidentRelay",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "监控",
+                "进阶"
+              ],
+              "stars": 246,
+              "pushedAt": "2026-12-22T05:02:07Z",
+              "addedAt": "2026-12-23"
+            },
+            {
+              "id": "statlite",
+              "name": "statlite",
+              "desc": "面向小型服务器的轻量应用监控工具，无需 Prometheus 与 Grafana，内置历史、面板与告警。",
+              "github": "PVRLabs/statlite",
+              "website": "https://github.com/PVRLabs/statlite",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "监控",
+                "轻量"
+              ],
+              "stars": 355,
+              "pushedAt": "2026-12-23T02:32:50Z",
+              "license": "MIT",
+              "addedAt": "2026-12-23"
             }
           ]
         },
@@ -2539,6 +2638,57 @@
               "stars": 150,
               "pushedAt": "2026-12-22T07:32:51Z",
               "addedAt": "2026-12-22"
+            },
+            {
+              "id": "sshpiper",
+              "name": "sshpiper",
+              "desc": "面向 SSH 与 SCP 的反向代理，可为内网 SSH 服务提供统一入口、堡垒机审计与二次验证。",
+              "github": "tg123/sshpiper",
+              "website": "https://github.com/tg123/sshpiper",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "网络",
+                "进阶"
+              ],
+              "stars": 1376,
+              "pushedAt": "2026-12-22T23:49:22Z",
+              "license": "MIT",
+              "addedAt": "2026-12-23"
+            },
+            {
+              "id": "openflare",
+              "name": "OpenFlare",
+              "desc": "Go 编写的轻量自建 CDN，集成边缘缓存、WAF 与隧道，用于在自有服务器上搭建分发网络。",
+              "github": "Rain-kl/OpenFlare",
+              "website": "https://github.com/Rain-kl/OpenFlare",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "网络",
+                "高性能"
+              ],
+              "stars": 316,
+              "pushedAt": "2026-12-23T01:52:02Z",
+              "license": "AGPL-3.0",
+              "addedAt": "2026-12-23"
+            },
+            {
+              "id": "domain-locker",
+              "name": "Domain Locker",
+              "desc": "自托管的域名资产管理工具，集中追踪域名组合、到期时间、DNS 记录与安全状态。",
+              "github": "lissy93/domain-locker",
+              "website": "https://github.com/lissy93/domain-locker",
+              "tags": [
+                "Docker部署",
+                "自托管",
+                "开源免费",
+                "网络"
+              ],
+              "stars": 1581,
+              "pushedAt": "2026-12-21T19:17:35Z",
+              "license": "MIT",
+              "addedAt": "2026-12-23"
             }
           ]
         },
@@ -3178,6 +3328,22 @@
               "stars": 1448,
               "pushedAt": "2026-12-21T03:26:12Z",
               "addedAt": "2026-12-22"
+            },
+            {
+              "id": "salvanza",
+              "name": "Salvanza",
+              "desc": "Proxmox Backup Server 的开源备份客户端，支持 Windows 与 Linux 整机及目录备份、加密去重与恢复。",
+              "github": "Salvanza/salvanza_client",
+              "website": "https://github.com/Salvanza/salvanza_client",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "进阶"
+              ],
+              "stars": 533,
+              "pushedAt": "2026-12-21T23:49:26Z",
+              "license": "GPL-3.0",
+              "addedAt": "2026-12-23"
             }
           ]
         }
@@ -3820,6 +3986,23 @@
               "stars": 458,
               "pushedAt": "2026-12-17T11:26:32Z",
               "addedAt": "2026-12-14"
+            },
+            {
+              "id": "flare",
+              "name": "Flare",
+              "desc": "面向自托管的文件与截图分享服务，原生支持 ShareX、Flameshot 与 Spectacle 一键上传。",
+              "github": "FlintSH/Flare",
+              "website": "https://github.com/FlintSH/Flare",
+              "tags": [
+                "Docker部署",
+                "自托管",
+                "开源免费",
+                "轻量"
+              ],
+              "stars": 141,
+              "pushedAt": "2026-12-23T01:11:44Z",
+              "license": "MIT",
+              "addedAt": "2026-12-23"
             }
           ]
         },
@@ -4972,6 +5155,22 @@
               "addedAt": "2026-12-13",
               "stars": 2514,
               "pushedAt": "2026-12-21T18:44:38Z"
+            },
+            {
+              "id": "kcli",
+              "name": "kcli",
+              "desc": "面向虚拟化与 Kubernetes 的命令行管理工具，可统一创建和管理 libvirt、KubeVirt 与 k3s。",
+              "github": "karmab/kcli",
+              "website": "https://github.com/karmab/kcli",
+              "tags": [
+                "开源免费",
+                "云原生",
+                "进阶"
+              ],
+              "stars": 662,
+              "pushedAt": "2026-12-22T21:29:06Z",
+              "license": "Apache-2.0",
+              "addedAt": "2026-12-23"
             }
           ]
         },
