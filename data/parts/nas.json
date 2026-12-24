@@ -587,6 +587,22 @@
             "pushedAt": "2026-12-23T07:20:51Z",
             "license": "MIT",
             "addedAt": "2026-12-23"
+          },
+          {
+            "id": "lekis-music",
+            "name": "lekis-music",
+            "desc": "开源跨平台无损音乐播放器，直连 NAS 的 SMB/WebDAV/NFS/SFTP 串流，也支持 Navidrome、Jellyfin 等媒体库。",
+            "license": "MPL-2.0",
+            "github": "aoxzh/lekis-music",
+            "website": "https://github.com/aoxzh/lekis-music",
+            "tags": [
+              "国产",
+              "开源免费",
+              "影音"
+            ],
+            "addedAt": "2026-12-24",
+            "stars": 122,
+            "pushedAt": "2026-12-19T15:12:32Z"
           }
         ]
       },
@@ -2190,6 +2206,22 @@
             "pushedAt": "2026-12-23T02:48:24Z",
             "license": "MIT",
             "addedAt": "2026-12-23"
+          },
+          {
+            "id": "netprobe-lite",
+            "name": "netprobe_lite",
+            "desc": "Python 编写的轻量网络性能测试工具，持续测量延迟、抖动与丢包，可对接 Prometheus 与 Grafana 监控宽带质量。",
+            "github": "plaintextpackets/netprobe_lite",
+            "website": "https://github.com/plaintextpackets/netprobe_lite",
+            "tags": [
+              "开源免费",
+              "轻量",
+              "监控",
+              "网络"
+            ],
+            "addedAt": "2026-12-24",
+            "stars": 748,
+            "pushedAt": "2026-12-24T00:41:44Z"
           }
         ]
       },
@@ -2672,6 +2704,73 @@
             "pushedAt": "2026-12-21T19:17:35Z",
             "license": "MIT",
             "addedAt": "2026-12-23"
+          },
+          {
+            "id": "ipmaze",
+            "name": "IPMaze",
+            "desc": "面向家庭实验室的自托管 IP 地址管理工具，统一记录网段、主机、交换机端口与 VPN 并绘制网络拓扑图。",
+            "license": "AGPL-3.0",
+            "github": "amaze-labs/IPMaze",
+            "website": "https://github.com/amaze-labs/IPMaze",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "网络"
+            ],
+            "addedAt": "2026-12-24",
+            "stars": 313,
+            "pushedAt": "2026-12-24T00:19:17Z"
+          },
+          {
+            "id": "mikopbx",
+            "name": "MikoPBX",
+            "desc": "基于 Asterisk 的开源 IP 电话交换机，支持分机、SIP 与呼叫管理，可通过 ISO、Docker 或 LXC 部署。",
+            "license": "GPL-3.0",
+            "github": "mikopbx/Core",
+            "website": "https://github.com/mikopbx/Core",
+            "tags": [
+              "开源免费",
+              "自托管",
+              "网络",
+              "企业级"
+            ],
+            "addedAt": "2026-12-24",
+            "stars": 606,
+            "pushedAt": "2026-12-24T02:24:19Z"
+          },
+          {
+            "id": "cubex",
+            "name": "CubeX",
+            "desc": "12MB 单文件的轻量双核网络网关，基于 sing-box/Mihomo 实现自动防断网切换，可与 OpenWrt、PVE 等主路由共生。",
+            "license": "MIT",
+            "github": "zyeyefyass/CubeX",
+            "website": "https://github.com/zyeyefyass/CubeX",
+            "tags": [
+              "国产",
+              "轻量",
+              "网络",
+              "自托管"
+            ],
+            "addedAt": "2026-12-24",
+            "stars": 103,
+            "pushedAt": "2026-12-23T20:24:35Z"
+          },
+          {
+            "id": "reins",
+            "name": "reins",
+            "desc": "自托管远程运维平台，代理主动外连无需开放入站端口，提供 Web 控制台、权限控制与批量主机运维能力。",
+            "license": "MIT",
+            "github": "V-T-V/reins",
+            "website": "https://github.com/V-T-V/reins",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "网络",
+              "进阶"
+            ],
+            "addedAt": "2026-12-24",
+            "stars": 184,
+            "pushedAt": "2026-12-24T01:47:26Z"
           }
         ]
       },
@@ -3325,6 +3424,22 @@
             "pushedAt": "2026-12-21T23:49:26Z",
             "license": "GPL-3.0",
             "addedAt": "2026-12-23"
+          },
+          {
+            "id": "rustxng",
+            "name": "RustXNG",
+            "desc": "基于 SearXNG 的 Rust 自托管元搜索引擎，提供 JSON API 与网页正文抓取，可为 AI 应用提供检索与事实依据。",
+            "license": "AGPL-3.0",
+            "github": "RustXNG/RustXNG",
+            "website": "https://github.com/RustXNG/RustXNG",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "AI相关"
+            ],
+            "addedAt": "2026-12-24",
+            "stars": 1655,
+            "pushedAt": "2026-12-24T01:54:01Z"
           }
         ]
       }

@@ -651,6 +651,22 @@
             "pushedAt": "2026-12-23T07:58:36Z",
             "license": "MIT",
             "addedAt": "2026-12-23"
+          },
+          {
+            "id": "tgdrive",
+            "name": "TGDrive",
+            "desc": "把 Telegram 频道变成自托管个人网盘，支持断点续传、媒体串流、限时分享链接与加密数据库备份。",
+            "license": "MIT",
+            "github": "TechShreyash/TGDrive",
+            "website": "https://github.com/TechShreyash/TGDrive",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "Docker部署"
+            ],
+            "addedAt": "2026-12-24",
+            "stars": 100,
+            "pushedAt": "2026-12-23T17:14:46Z"
           }
         ]
       },
