@@ -674,6 +674,22 @@
             "pushedAt": "2026-12-22T21:29:06Z",
             "license": "Apache-2.0",
             "addedAt": "2026-12-23"
+          },
+          {
+            "id": "kubemox",
+            "name": "kubemox",
+            "desc": "面向 Kubernetes 的 Proxmox VE Operator，可用 K8s 声明式资源统一管理与调度 Proxmox 虚拟机。",
+            "license": "Apache-2.0",
+            "github": "alperencelik/kubemox",
+            "website": "https://github.com/alperencelik/kubemox",
+            "tags": [
+              "开源免费",
+              "云原生",
+              "进阶"
+            ],
+            "stars": 107,
+            "pushedAt": "2026-12-24T02:45:33Z",
+            "addedAt": "2026-12-25"
           }
         ]
       },

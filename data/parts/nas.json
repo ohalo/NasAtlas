@@ -603,6 +603,39 @@
             "addedAt": "2026-12-24",
             "stars": 122,
             "pushedAt": "2026-12-19T15:12:32Z"
+          },
+          {
+            "id": "snacks",
+            "name": "Snacks",
+            "desc": "开源自托管的视频与音乐库自动转码工具，支持扫描、重封装、编码校验与集群化媒体服务。",
+            "license": "MIT",
+            "github": "derekshreds/Snacks",
+            "website": "https://github.com/derekshreds/Snacks",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "影音"
+            ],
+            "stars": 204,
+            "pushedAt": "2026-12-24T02:06:48Z",
+            "addedAt": "2026-12-25"
+          },
+          {
+            "id": "meridian",
+            "name": "Meridian",
+            "desc": "国产 Emby/Jellyfin 多站点反向代理与节点调度面板，支持自动回源发现、双栈 Agent、TLS 与流量统计。",
+            "license": "MIT",
+            "github": "chanhui800/Meridian",
+            "website": "https://github.com/chanhui800/Meridian",
+            "tags": [
+              "国产",
+              "开源免费",
+              "影音",
+              "网络"
+            ],
+            "stars": 114,
+            "pushedAt": "2026-12-24T14:40:12Z",
+            "addedAt": "2026-12-25"
           }
         ]
       },
@@ -1540,6 +1573,23 @@
             "pushedAt": "2026-10-20T19:51:54Z",
             "license": "AGPL-3.0",
             "addedAt": "2026-12-23"
+          },
+          {
+            "id": "papra",
+            "name": "Papra",
+            "desc": "开源自托管的轻量文档归档平台，支持邮件与文件夹归集、按规则自动打标签及全文检索，单容器 SQLite 部署。",
+            "license": "AGPL-3.0",
+            "github": "papra-hq/papra",
+            "website": "https://github.com/papra-hq/papra",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "轻量",
+              "笔记"
+            ],
+            "stars": 5867,
+            "pushedAt": "2026-12-18T13:58:55Z",
+            "addedAt": "2026-12-25"
           }
         ]
       },
@@ -2771,6 +2821,73 @@
             "addedAt": "2026-12-24",
             "stars": 184,
             "pushedAt": "2026-12-24T04:37:28Z"
+          },
+          {
+            "id": "awg-router",
+            "name": "AWG-Router",
+            "desc": "基于 AmneziaWG 的 VPN 级联管理面板，用 Web 界面配置多节点路由与负载均衡，增强抗封锁能力。",
+            "license": "MIT",
+            "github": "r-slashslash/AWG-Router",
+            "website": "https://github.com/r-slashslash/AWG-Router",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "网络",
+              "进阶"
+            ],
+            "stars": 516,
+            "pushedAt": "2026-12-25T02:04:08Z",
+            "addedAt": "2026-12-25"
+          },
+          {
+            "id": "fn-knock",
+            "name": "fn-knock 敲门",
+            "desc": "面向 NAS 与软路由的国产安全网关，集成反向代理、身份认证、WAF、SSL、DDNS 与内网穿透。",
+            "license": "MIT",
+            "github": "kci-lnk/fn-knock-turborepo",
+            "website": "https://github.com/kci-lnk/fn-knock-turborepo",
+            "tags": [
+              "国产",
+              "自托管",
+              "开源免费",
+              "网络"
+            ],
+            "stars": 223,
+            "pushedAt": "2026-12-24T18:52:29Z",
+            "addedAt": "2026-12-25"
+          },
+          {
+            "id": "rust-rpxy-l4",
+            "name": "rust-rpxy-l4",
+            "desc": "Rust 编写的四层反向代理与协议复用器，支持 TCP、QUIC、ECH 与 SSH 等多协议按端口智能分流。",
+            "license": "MIT",
+            "github": "junkurihara/rust-rpxy-l4",
+            "website": "https://github.com/junkurihara/rust-rpxy-l4",
+            "tags": [
+              "开源免费",
+              "网络",
+              "高性能",
+              "进阶"
+            ],
+            "stars": 130,
+            "pushedAt": "2026-12-24T10:16:15Z",
+            "addedAt": "2026-12-25"
+          },
+          {
+            "id": "minekube-gate",
+            "name": "Minekube Gate",
+            "desc": "面向 Minecraft 的轻量级多版本网关代理，支持 Bedrock 与 Java 版互联，内存占用约 10MB。",
+            "license": "Apache-2.0",
+            "github": "minekube/gate",
+            "website": "https://github.com/minekube/gate",
+            "tags": [
+              "开源免费",
+              "轻量",
+              "网络"
+            ],
+            "stars": 1099,
+            "pushedAt": "2026-12-25T01:12:28Z",
+            "addedAt": "2026-12-25"
           }
         ]
       },
@@ -3440,6 +3557,68 @@
             "addedAt": "2026-12-24",
             "stars": 1667,
             "pushedAt": "2026-12-24T08:07:24Z"
+          },
+          {
+            "id": "wppconnect-server",
+            "name": "WPPConnect Server",
+            "desc": "自托管的 WhatsApp REST API 服务，可管理会话、消息、联系人与群组，并提供 Webhook 和管理界面。",
+            "license": "Apache-2.0",
+            "github": "wppconnect-team/wppconnect-server",
+            "website": "https://github.com/wppconnect-team/wppconnect-server",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "Docker部署"
+            ],
+            "stars": 1074,
+            "pushedAt": "2026-12-25T00:27:01Z",
+            "addedAt": "2026-12-25"
+          },
+          {
+            "id": "hyscribe",
+            "name": "HyScribe",
+            "desc": "用 Rust 编写的自托管博客与 CMS，定位为 WordPress 的即插即用替代，支持区块编辑器与 REST API。",
+            "license": "AGPL-3.0",
+            "github": "hyscaler/HyScribe",
+            "website": "https://github.com/hyscaler/HyScribe",
+            "tags": [
+              "自托管",
+              "开源免费"
+            ],
+            "stars": 1029,
+            "pushedAt": "2026-12-25T01:50:59Z",
+            "addedAt": "2026-12-25"
+          },
+          {
+            "id": "paddleocr-local",
+            "name": "paddleocr-local",
+            "desc": "本地优先的文档 OCR 解析工作台，集成五种 OCR 模型，可将 PDF/Office 转为 Markdown 并提供 WebUI。",
+            "license": "Apache-2.0",
+            "github": "CHEN010325/paddleocr-local",
+            "website": "https://github.com/CHEN010325/paddleocr-local",
+            "tags": [
+              "AI相关",
+              "开源免费",
+              "自托管"
+            ],
+            "stars": 150,
+            "pushedAt": "2026-12-25T01:51:25Z",
+            "addedAt": "2026-12-25"
+          },
+          {
+            "id": "lurker",
+            "name": "Lurker",
+            "desc": "自托管的 IRC 跳板机与网页客户端，保留离线消息与连接状态，兼顾复古界面和现代使用体验。",
+            "license": "MPL-2.0",
+            "github": "amiantos/lurker",
+            "website": "https://github.com/amiantos/lurker",
+            "tags": [
+              "自托管",
+              "开源免费"
+            ],
+            "stars": 140,
+            "pushedAt": "2026-12-25T02:02:50Z",
+            "addedAt": "2026-12-25"
           }
         ]
       }
