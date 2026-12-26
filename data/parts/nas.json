@@ -920,6 +920,22 @@
             "stars": 154,
             "pushedAt": "2026-12-17T14:36:42Z",
             "addedAt": "2026-12-22"
+          },
+          {
+            "id": "tranga",
+            "name": "Tranga",
+            "desc": "运行在 Docker 中的漫画自动订阅下载器，监控来源并自动抓取更新，可与 Kavita、Komga 联动。",
+            "license": "GPL-3.0",
+            "github": "C9Glax/tranga",
+            "website": "https://github.com/C9Glax/tranga",
+            "tags": [
+              "Docker部署",
+              "下载",
+              "开源免费"
+            ],
+            "addedAt": "2026-12-26",
+            "stars": 396,
+            "pushedAt": "2026-12-26T02:27:15Z"
           }
         ]
       },
@@ -1349,6 +1365,22 @@
             "stars": 3613,
             "pushedAt": "2026-12-25T02:56:27Z",
             "addedAt": "2026-12-19"
+          },
+          {
+            "id": "evershelf",
+            "name": "EverShelf",
+            "desc": "自托管的智能食品储藏室管理工具，支持保质期追踪、条码扫描和购物清单，兼容安卓信息屏。",
+            "license": "MIT",
+            "github": "dadaloop82/EverShelf",
+            "website": "https://github.com/dadaloop82/EverShelf",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "Docker部署"
+            ],
+            "addedAt": "2026-12-26",
+            "stars": 167,
+            "pushedAt": "2026-12-25T21:10:55Z"
           }
         ]
       },
@@ -3619,6 +3651,69 @@
             "stars": 140,
             "pushedAt": "2026-12-25T07:21:11Z",
             "addedAt": "2026-12-25"
+          },
+          {
+            "id": "timetracker",
+            "name": "TimeTracker",
+            "desc": "开源自托管的时间追踪与开票工具，支持计时、项目管理和 PDF 及 Peppol 电子发票，可替代 Toggl。",
+            "license": "GPL-3.0",
+            "github": "DRYTRIX/TimeTracker",
+            "website": "https://github.com/DRYTRIX/TimeTracker",
+            "tags": [
+              "开源免费",
+              "自托管",
+              "Docker部署"
+            ],
+            "addedAt": "2026-12-26",
+            "stars": 661,
+            "pushedAt": "2026-12-25T19:41:44Z"
+          },
+          {
+            "id": "diction",
+            "name": "Diction",
+            "desc": "开源自托管的语音转文字服务，为 iPhone 语音键盘提供本地识别，Docker 部署无需 GPU。",
+            "license": "MIT",
+            "github": "DictionLabs/Diction",
+            "website": "https://github.com/DictionLabs/Diction",
+            "tags": [
+              "自托管",
+              "Docker部署",
+              "AI相关",
+              "开源免费"
+            ],
+            "addedAt": "2026-12-26",
+            "stars": 269,
+            "pushedAt": "2026-12-25T23:03:29Z"
+          },
+          {
+            "id": "mango-finder",
+            "name": "Mango Finder",
+            "desc": "使用自然语言跨设备检索 NAS 与本机文件的桌面应用，支持语义与文件内容搜索。",
+            "github": "moyangzhan/mango-finder",
+            "website": "https://github.com/moyangzhan/mango-finder",
+            "tags": [
+              "国产",
+              "AI相关",
+              "开源免费"
+            ],
+            "addedAt": "2026-12-26",
+            "stars": 261,
+            "pushedAt": "2026-12-25T06:36:24Z"
+          },
+          {
+            "id": "jawanndenn",
+            "name": "jawanndenn",
+            "desc": "开源自托管的 Doodle 替代品，用于发起投票与日程协调，支持 Docker Compose 部署。",
+            "github": "hartwork/jawanndenn",
+            "website": "https://github.com/hartwork/jawanndenn",
+            "tags": [
+              "自托管",
+              "Docker部署",
+              "开源免费"
+            ],
+            "addedAt": "2026-12-26",
+            "stars": 204,
+            "pushedAt": "2026-12-25T22:19:20Z"
           }
         ]
       }

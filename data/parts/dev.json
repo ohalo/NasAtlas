@@ -542,6 +542,38 @@
             "stars": 793,
             "pushedAt": "2026-12-20T21:09:42Z",
             "addedAt": "2026-12-17"
+          },
+          {
+            "id": "docksec",
+            "name": "DockSec",
+            "desc": "OWASP 实验室出品的 AI Docker 安全扫描器，用通俗语言解释镜像与容器漏洞并给出修复建议。",
+            "license": "MIT",
+            "github": "OWASP/DockSec",
+            "website": "https://github.com/OWASP/DockSec",
+            "tags": [
+              "开源免费",
+              "Docker部署",
+              "AI相关"
+            ],
+            "addedAt": "2026-12-26",
+            "stars": 523,
+            "pushedAt": "2026-12-25T22:54:48Z"
+          },
+          {
+            "id": "pve-microvm",
+            "name": "pve-microvm",
+            "desc": "为 Proxmox VE 提供 Firecracker 风格微虚拟机的工具，基于 KVM 隔离且启动时间低于 200 毫秒。",
+            "license": "Apache-2.0",
+            "github": "rcarmo/pve-microvm",
+            "website": "https://github.com/rcarmo/pve-microvm",
+            "tags": [
+              "开源免费",
+              "高性能",
+              "进阶"
+            ],
+            "addedAt": "2026-12-26",
+            "stars": 486,
+            "pushedAt": "2026-12-26T00:57:20Z"
           }
         ]
       },
@@ -690,6 +722,38 @@
             "stars": 107,
             "pushedAt": "2026-12-24T02:45:33Z",
             "addedAt": "2026-12-25"
+          },
+          {
+            "id": "oneclickvirt",
+            "name": "OneClickVirt",
+            "desc": "可扩展的通用虚拟化管理平台，统一纳管 Proxmox VE、LXD、Incus、Docker 与 Kubevirt 等环境。",
+            "license": "GPL-3.0",
+            "github": "oneclickvirt/oneclickvirt",
+            "website": "https://github.com/oneclickvirt/oneclickvirt",
+            "tags": [
+              "开源免费",
+              "云原生",
+              "进阶"
+            ],
+            "addedAt": "2026-12-26",
+            "stars": 392,
+            "pushedAt": "2026-12-25T23:42:21Z"
+          },
+          {
+            "id": "katenary",
+            "name": "Katenary",
+            "desc": "把 Docker 或 Podman Compose 配置转换为可定制 Helm Chart 的命令行工具，便于迁移到 Kubernetes。",
+            "license": "MIT",
+            "github": "Katenary/katenary",
+            "website": "https://github.com/Katenary/katenary",
+            "tags": [
+              "Docker部署",
+              "云原生",
+              "开源免费"
+            ],
+            "addedAt": "2026-12-26",
+            "stars": 217,
+            "pushedAt": "2026-12-25T19:07:52Z"
           }
         ]
       },
