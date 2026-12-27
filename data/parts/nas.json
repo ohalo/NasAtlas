@@ -1622,6 +1622,22 @@
             "stars": 5870,
             "pushedAt": "2026-12-25T22:36:19Z",
             "addedAt": "2026-12-25"
+          },
+          {
+            "id": "phpmyfaq",
+            "name": "phpMyFAQ",
+            "desc": "开源 FAQ 与知识库 Web 应用，基于 PHP 与 MySQL/PostgreSQL，支持多语言、全文检索与 MCP 服务。",
+            "license": "MPL-2.0",
+            "github": "thorsten/phpMyFAQ",
+            "website": "https://github.com/thorsten/phpMyFAQ",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "笔记"
+            ],
+            "addedAt": "2026-12-27",
+            "stars": 625,
+            "pushedAt": "2026-12-26T16:52:59Z"
           }
         ]
       },
@@ -2304,6 +2320,23 @@
             "addedAt": "2026-12-24",
             "stars": 748,
             "pushedAt": "2026-12-24T03:36:44Z"
+          },
+          {
+            "id": "remotepower",
+            "name": "RemotePower",
+            "desc": "自托管服务器与主机集群管理 Web 面板，集成补丁、SNMP 监控、CVE 扫描、CMDB 告警与 Proxmox 管理。",
+            "license": "MIT",
+            "github": "tyxak/remotepower",
+            "website": "https://github.com/tyxak/remotepower",
+            "tags": [
+              "自托管",
+              "监控",
+              "开源免费",
+              "企业级"
+            ],
+            "addedAt": "2026-12-27",
+            "stars": 86,
+            "pushedAt": "2026-12-27T04:34:24Z"
           }
         ]
       },
@@ -2920,6 +2953,71 @@
             "stars": 1099,
             "pushedAt": "2026-12-26T05:00:43Z",
             "addedAt": "2026-12-25"
+          },
+          {
+            "id": "dnsweaver",
+            "name": "dnsweaver",
+            "desc": "自动为容器、虚拟机与集群同步 DNS 记录的开源工具，支持 Traefik、Caddy、Docker 标签与 Proxmox 等多种来源。",
+            "license": "MIT",
+            "github": "maxfield-allison/dnsweaver",
+            "website": "https://github.com/maxfield-allison/dnsweaver",
+            "tags": [
+              "自托管",
+              "网络",
+              "开源免费"
+            ],
+            "addedAt": "2026-12-27",
+            "stars": 251,
+            "pushedAt": "2026-12-27T00:25:26Z"
+          },
+          {
+            "id": "hermes-secure-email-gateway",
+            "name": "Hermes Secure Email Gateway",
+            "desc": "开源安全邮件网关与邮件服务器，提供反垃圾、反钓鱼及 DKIM、DMARC 等邮件认证与加密能力。",
+            "license": "AGPL-3.0",
+            "github": "deeztek/Hermes-Secure-Email-Gateway",
+            "website": "https://github.com/deeztek/Hermes-Secure-Email-Gateway",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "网络",
+              "进阶"
+            ],
+            "addedAt": "2026-12-27",
+            "stars": 147,
+            "pushedAt": "2026-12-26T13:11:11Z"
+          },
+          {
+            "id": "portchecker-io",
+            "name": "portchecker.io",
+            "desc": "开源 TCP 端口可用性检测工具，提供 REST API 与网页界面，可用 Docker 自托管检查主机端口连通性。",
+            "license": "GPL-3.0",
+            "github": "dsgnr/portchecker.io",
+            "website": "https://github.com/dsgnr/portchecker.io",
+            "tags": [
+              "自托管",
+              "网络",
+              "开源免费",
+              "Docker部署"
+            ],
+            "addedAt": "2026-12-27",
+            "stars": 202,
+            "pushedAt": "2026-12-26T20:22:55Z"
+          },
+          {
+            "id": "uwas",
+            "name": "UWAS",
+            "desc": "把 Apache、Nginx、Varnish 与 Caddy 集成到单个 Go 程序的 Web 服务器，提供自动 HTTPS、缓存、反代与 WAF。",
+            "github": "uwaserver/uwas",
+            "website": "https://github.com/uwaserver/uwas",
+            "tags": [
+              "自托管",
+              "网络",
+              "高性能"
+            ],
+            "addedAt": "2026-12-27",
+            "stars": 148,
+            "pushedAt": "2026-12-27T01:04:17Z"
           }
         ]
       },
@@ -3714,6 +3812,22 @@
             "addedAt": "2026-12-26",
             "stars": 204,
             "pushedAt": "2026-12-25T22:19:20Z"
+          },
+          {
+            "id": "patzer",
+            "name": "Patzer",
+            "desc": "自托管的开源国际象棋平台，支持棋局复盘、对战 Stockfish、开局训练与接入本地 Ollama 的 AI 教练。",
+            "license": "MIT",
+            "github": "SikamikanikoBG/patzer",
+            "website": "https://github.com/SikamikanikoBG/patzer",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "AI相关"
+            ],
+            "addedAt": "2026-12-27",
+            "stars": 123,
+            "pushedAt": "2026-12-27T04:41:14Z"
           }
         ]
       }

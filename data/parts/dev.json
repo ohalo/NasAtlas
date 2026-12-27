@@ -920,6 +920,22 @@
             "pushedAt": "2026-12-24T08:43:21Z",
             "license": "AGPL-3.0",
             "addedAt": "2026-12-21"
+          },
+          {
+            "id": "runpool",
+            "name": "Runpool",
+            "desc": "在单台 Docker 主机上弹性运行自托管 GitHub Actions Runner，为每个任务分配独立 runner，无需 Kubernetes。",
+            "license": "Apache-2.0",
+            "github": "rhobuild/runpool",
+            "website": "https://github.com/rhobuild/runpool",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "云原生"
+            ],
+            "addedAt": "2026-12-27",
+            "stars": 406,
+            "pushedAt": "2026-12-27T03:04:51Z"
           }
         ]
       },
