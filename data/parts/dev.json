@@ -574,6 +574,22 @@
             "addedAt": "2026-12-26",
             "stars": 486,
             "pushedAt": "2026-12-26T00:57:20Z"
+          },
+          {
+            "id": "spin",
+            "name": "Spin",
+            "desc": "基于 Docker 的本地开发环境复刻工具，一条 spin up 命令即可在本机重建生产环境。",
+            "license": "GPL-3.0",
+            "github": "serversideup/spin",
+            "website": "https://github.com/serversideup/spin",
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "云原生"
+            ],
+            "addedAt": "2026-12-28",
+            "stars": 1491,
+            "pushedAt": "2026-12-27T19:54:41Z"
           }
         ]
       },
@@ -936,6 +952,22 @@
             "addedAt": "2026-12-27",
             "stars": 406,
             "pushedAt": "2026-12-27T03:04:51Z"
+          },
+          {
+            "id": "ferry",
+            "name": "Ferry",
+            "desc": "基于 SSH 的 Linux 应用部署与运维工具，支持 systemd/Docker、灰度发布与失败自动回滚。",
+            "license": "MIT",
+            "github": "shelbeii/ferry",
+            "website": "https://github.com/shelbeii/ferry",
+            "tags": [
+              "开源免费",
+              "进阶",
+              "云原生"
+            ],
+            "addedAt": "2026-12-28",
+            "stars": 117,
+            "pushedAt": "2026-12-27T15:55:49Z"
           }
         ]
       },

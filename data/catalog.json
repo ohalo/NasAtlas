@@ -5,9 +5,9 @@
     "slogan": "探索你的 NAS、自托管与开源工具",
     "description": "面向 NAS 玩家、开发者与运维工程师的开源工具导航站。收录自托管应用、数据库、存储、缓存、开发框架、中间件与学习资料，一站式找到你需要的全部工具。",
     "repo": "https://github.com/ohalo/NasAtlas",
-    "total": 374,
+    "total": 384,
     "sectionCount": 8,
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   "sections": [
     {
@@ -651,6 +651,22 @@
               "stars": 114,
               "pushedAt": "2026-12-25T04:00:04Z",
               "addedAt": "2026-12-25"
+            },
+            {
+              "id": "houndarr",
+              "name": "houndarr",
+              "desc": "自托管的 *arr 生态辅助工具，按需控制缺失、评分门槛与升级搜索，避免盲目批量下载。",
+              "license": "AGPL-3.0",
+              "github": "av1155/houndarr",
+              "website": "https://github.com/av1155/houndarr",
+              "tags": [
+                "自托管",
+                "影音",
+                "开源免费"
+              ],
+              "addedAt": "2026-12-28",
+              "stars": 326,
+              "pushedAt": "2026-12-28T01:08:54Z"
             }
           ]
         },
@@ -1396,6 +1412,21 @@
               "addedAt": "2026-12-26",
               "stars": 167,
               "pushedAt": "2026-12-26T16:42:06Z"
+            },
+            {
+              "id": "appdaemon",
+              "name": "AppDaemon",
+              "desc": "面向 Home Assistant 的 Python 自动化应用框架，用脚本编写复杂的家庭自动化逻辑。",
+              "github": "AppDaemon/appdaemon",
+              "website": "https://github.com/AppDaemon/appdaemon",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "进阶"
+              ],
+              "addedAt": "2026-12-28",
+              "stars": 968,
+              "pushedAt": "2026-12-28T00:16:14Z"
             }
           ]
         },
@@ -2354,6 +2385,22 @@
               "addedAt": "2026-12-27",
               "stars": 86,
               "pushedAt": "2026-12-27T04:34:24Z"
+            },
+            {
+              "id": "linux-update-dashboard",
+              "name": "Linux Update Dashboard",
+              "desc": "自托管的多服务器更新管理面板，通过 SSH 检查并批量应用 Linux 软件包与容器更新。",
+              "license": "AGPL-3.0",
+              "github": "TheDuffman85/linux-update-dashboard",
+              "website": "https://github.com/TheDuffman85/linux-update-dashboard",
+              "tags": [
+                "自托管",
+                "监控",
+                "开源免费"
+              ],
+              "addedAt": "2026-12-28",
+              "stars": 210,
+              "pushedAt": "2026-12-28T01:05:12Z"
             }
           ]
         },
@@ -3035,6 +3082,22 @@
               "addedAt": "2026-12-27",
               "stars": 148,
               "pushedAt": "2026-12-27T01:04:17Z"
+            },
+            {
+              "id": "esp32timeserver",
+              "name": "ESP32TimeServer",
+              "desc": "用 ESP32 搭建的 Stratum 1 授时服务器，为家庭网络提供 NTP 与 PTP 时间同步服务。",
+              "license": "MIT",
+              "github": "roblatour/ESP32TimeServer",
+              "website": "https://github.com/roblatour/ESP32TimeServer",
+              "tags": [
+                "开源免费",
+                "网络",
+                "轻量"
+              ],
+              "addedAt": "2026-12-28",
+              "stars": 99,
+              "pushedAt": "2026-12-28T02:10:33Z"
             }
           ]
         },
@@ -3847,6 +3910,70 @@
               "addedAt": "2026-12-27",
               "stars": 124,
               "pushedAt": "2026-12-27T07:17:00Z"
+            },
+            {
+              "id": "hortusfox",
+              "name": "HortusFox",
+              "desc": "开源自托管的植物管理与生长追踪系统，支持协作记录浇水、施肥、照片与养护日志。",
+              "license": "MIT",
+              "github": "danielbrendel/hortusfox-web",
+              "website": "https://github.com/danielbrendel/hortusfox-web",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "轻量"
+              ],
+              "addedAt": "2026-12-28",
+              "stars": 1714,
+              "pushedAt": "2026-12-27T22:10:02Z"
+            },
+            {
+              "id": "flight-finder",
+              "name": "Flight Finder",
+              "desc": "自托管的机票、酒店与租车价格追踪工具，提供降价提醒、历史价格与 Web/CLI 界面。",
+              "license": "MIT",
+              "github": "affromero/flight-finder",
+              "website": "https://github.com/affromero/flight-finder",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "轻量"
+              ],
+              "addedAt": "2026-12-28",
+              "stars": 202,
+              "pushedAt": "2026-12-28T00:49:14Z"
+            },
+            {
+              "id": "einvault",
+              "name": "EinVault",
+              "desc": "面向家庭实验室的自托管宠物健康与照护记录工具，支持用药提醒与 OIDC 登录。",
+              "license": "MIT",
+              "github": "davefatkin/EinVault",
+              "website": "https://github.com/davefatkin/EinVault",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "轻量"
+              ],
+              "addedAt": "2026-12-28",
+              "stars": 93,
+              "pushedAt": "2026-12-28T01:08:39Z"
+            },
+            {
+              "id": "trek",
+              "name": "TREK",
+              "desc": "开源自托管旅行规划工具，用地图与逐日行程管理预订、预算、打包清单和离线 PWA。",
+              "license": "AGPL-3.0",
+              "github": "liketrek/TREK",
+              "website": "https://github.com/liketrek/TREK",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "Docker部署"
+              ],
+              "addedAt": "2026-12-28",
+              "stars": 16627,
+              "pushedAt": "2026-12-27T23:09:03Z"
             }
           ]
         }
@@ -5590,6 +5717,22 @@
               "addedAt": "2026-12-26",
               "stars": 486,
               "pushedAt": "2026-12-26T00:57:20Z"
+            },
+            {
+              "id": "spin",
+              "name": "Spin",
+              "desc": "基于 Docker 的本地开发环境复刻工具，一条 spin up 命令即可在本机重建生产环境。",
+              "license": "GPL-3.0",
+              "github": "serversideup/spin",
+              "website": "https://github.com/serversideup/spin",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "云原生"
+              ],
+              "addedAt": "2026-12-28",
+              "stars": 1491,
+              "pushedAt": "2026-12-27T19:54:41Z"
             }
           ]
         },
@@ -5954,6 +6097,22 @@
               "addedAt": "2026-12-27",
               "stars": 406,
               "pushedAt": "2026-12-27T03:04:51Z"
+            },
+            {
+              "id": "ferry",
+              "name": "Ferry",
+              "desc": "基于 SSH 的 Linux 应用部署与运维工具，支持 systemd/Docker、灰度发布与失败自动回滚。",
+              "license": "MIT",
+              "github": "shelbeii/ferry",
+              "website": "https://github.com/shelbeii/ferry",
+              "tags": [
+                "开源免费",
+                "进阶",
+                "云原生"
+              ],
+              "addedAt": "2026-12-28",
+              "stars": 117,
+              "pushedAt": "2026-12-27T15:55:49Z"
             }
           ]
         },
