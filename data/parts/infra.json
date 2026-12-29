@@ -667,6 +667,23 @@
             "addedAt": "2026-12-24",
             "stars": 100,
             "pushedAt": "2026-12-28T08:24:59Z"
+          },
+          {
+            "id": "s3-proxy",
+            "name": "s3-proxy",
+            "desc": "面向 S3 兼容存储的认证反代，通过 Basic Auth 或 OIDC 对外暴露存储桶并支持上传与删除。",
+            "license": "Apache-2.0",
+            "github": "oxyno-zeta/s3-proxy",
+            "website": "https://oxyno-zeta.github.io/s3-proxy/",
+            "docs": "https://oxyno-zeta.github.io/s3-proxy/",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "网络"
+            ],
+            "addedAt": "2026-12-29",
+            "stars": 501,
+            "pushedAt": "2026-12-28T22:51:15Z"
           }
         ]
       },

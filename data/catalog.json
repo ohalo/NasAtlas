@@ -5,9 +5,9 @@
     "slogan": "探索你的 NAS、自托管与开源工具",
     "description": "面向 NAS 玩家、开发者与运维工程师的开源工具导航站。收录自托管应用、数据库、存储、缓存、开发框架、中间件与学习资料，一站式找到你需要的全部工具。",
     "repo": "https://github.com/ohalo/NasAtlas",
-    "total": 384,
+    "total": 396,
     "sectionCount": 8,
-    "updatedAt": "2026-12-28"
+    "updatedAt": "2026-12-29"
   },
   "sections": [
     {
@@ -667,6 +667,23 @@
               "addedAt": "2026-12-28",
               "stars": 326,
               "pushedAt": "2026-12-28T07:29:56Z"
+            },
+            {
+              "id": "muxarr",
+              "name": "Muxarr",
+              "desc": "自托管媒体轨道清理工具，按配置文件自动剥离影音文件中不需要的音轨与字幕轨，可对接 Sonarr。",
+              "license": "GPL-3.0",
+              "github": "KirovAir/muxarr",
+              "website": "https://muxarr.app/",
+              "docs": "https://muxarr.app/docs/",
+              "tags": [
+                "Docker部署",
+                "自托管",
+                "影音"
+              ],
+              "addedAt": "2026-12-29",
+              "stars": 205,
+              "pushedAt": "2026-12-28T13:50:44Z"
             }
           ]
         },
@@ -1427,6 +1444,22 @@
               "addedAt": "2026-12-28",
               "stars": 968,
               "pushedAt": "2026-12-28T00:16:14Z"
+            },
+            {
+              "id": "xiaomihub",
+              "name": "XiaomiHub",
+              "desc": "单文件 Rust 实现的小米中枢备用网关，为米家蓝牙与 Mesh 设备提供自动容灾接管和本地控制。",
+              "github": "elvin-li/xiaomihub",
+              "website": "https://github.com/elvin-li/xiaomihub",
+              "docs": "https://github.com/elvin-li/xiaomihub",
+              "tags": [
+                "自托管",
+                "国产",
+                "开源免费"
+              ],
+              "addedAt": "2026-12-29",
+              "stars": 162,
+              "pushedAt": "2026-12-28T19:52:36Z"
             }
           ]
         },
@@ -3098,6 +3131,23 @@
               "addedAt": "2026-12-28",
               "stars": 99,
               "pushedAt": "2026-12-28T03:42:59Z"
+            },
+            {
+              "id": "mosparo",
+              "name": "mosparo",
+              "desc": "开源的反垃圾表单保护服务，以多项校验方式替代传统验证码，减少网站表单收到的垃圾提交。",
+              "license": "MIT",
+              "github": "mosparo/mosparo",
+              "website": "https://mosparo.io/",
+              "docs": "https://github.com/mosparo/mosparo",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "网络"
+              ],
+              "addedAt": "2026-12-29",
+              "stars": 321,
+              "pushedAt": "2026-12-14T08:41:35Z"
             }
           ]
         },
@@ -3974,6 +4024,127 @@
               "addedAt": "2026-12-28",
               "stars": 16634,
               "pushedAt": "2026-12-27T23:09:03Z"
+            },
+            {
+              "id": "passwordpusher",
+              "name": "Password Pusher",
+              "desc": "自托管的敏感信息分享工具，用阅后即焚或限时链接传递密码、文件并记录访问审计日志。",
+              "license": "Apache-2.0",
+              "github": "pglombardo/PasswordPusher",
+              "website": "https://pwpush.com/",
+              "docs": "https://docs.pwpush.com/",
+              "docker": "docker run -d --name pwpush -p 5100:5100 pglombardo/pwpush:latest",
+              "tags": [
+                "Docker部署",
+                "自托管",
+                "密码管理"
+              ],
+              "addedAt": "2026-12-29",
+              "stars": 3292,
+              "pushedAt": "2026-12-29T02:17:37Z"
+            },
+            {
+              "id": "wallos",
+              "name": "Wallos",
+              "desc": "开源自托管的个人订阅管理工具，汇总周期性支出、预算与续费提醒，帮你看清每笔订阅花销。",
+              "license": "GPL-3.0",
+              "github": "ellite/Wallos",
+              "website": "https://wallosapp.com/",
+              "docs": "https://github.com/ellite/Wallos",
+              "docker": "docker run -d --name wallos -p 8282:80 -v wallos_db:/var/www/html/db -v wallos_logos:/var/www/html/images/uploads/logos bellamy/wallos:latest",
+              "tags": [
+                "Docker部署",
+                "自托管",
+                "开源免费"
+              ],
+              "addedAt": "2026-12-29",
+              "stars": 9072,
+              "pushedAt": "2026-12-25T23:20:45Z"
+            },
+            {
+              "id": "libre-closet",
+              "name": "Libre-Closet",
+              "desc": "自托管的电子衣橱工具，拍照登记衣物、搭配组合并生成穿搭，支持 PWA 离线使用。",
+              "license": "AGPL-3.0",
+              "github": "Lazztech/Libre-Closet",
+              "website": "https://librecloset.lazz.tech/",
+              "docs": "https://github.com/Lazztech/Libre-Closet",
+              "tags": [
+                "Docker部署",
+                "自托管",
+                "开源免费"
+              ],
+              "addedAt": "2026-12-29",
+              "stars": 460,
+              "pushedAt": "2026-12-29T00:35:38Z"
+            },
+            {
+              "id": "millionsend",
+              "name": "MillionSend",
+              "desc": "开源邮件发送平台，可部署在自有的 AWS SES 之上，提供兼容 Resend 的接口与送达状态面板。",
+              "license": "AGPL-3.0",
+              "github": "MillionSend/millionsend",
+              "website": "https://millionsend.com/",
+              "docs": "https://github.com/MillionSend/millionsend",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "后端"
+              ],
+              "addedAt": "2026-12-29",
+              "stars": 322,
+              "pushedAt": "2026-12-29T02:15:51Z"
+            },
+            {
+              "id": "mdmesh",
+              "name": "MDMesh",
+              "desc": "自托管的安卓移动设备管理平台，通过服务端与网页控制台分发应用、设定 kiosk 模式并推送签名更新。",
+              "license": "Apache-2.0",
+              "github": "MDMesh-app/MDMesh",
+              "website": "https://github.com/MDMesh-app/MDMesh",
+              "docs": "https://github.com/MDMesh-app/MDMesh",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "企业级"
+              ],
+              "addedAt": "2026-12-29",
+              "stars": 121,
+              "pushedAt": "2026-12-29T01:32:07Z"
+            },
+            {
+              "id": "gymcoach",
+              "name": "GymCoach",
+              "desc": "自托管的健身训练记录工具，记录每组动作与力量有氧数据，并可接入自有大模型生成每周训练建议。",
+              "license": "MIT",
+              "github": "gymcoach-app/gymcoach",
+              "website": "https://github.com/gymcoach-app/gymcoach",
+              "docs": "https://github.com/gymcoach-app/gymcoach",
+              "tags": [
+                "Docker部署",
+                "自托管",
+                "AI相关"
+              ],
+              "addedAt": "2026-12-29",
+              "stars": 217,
+              "pushedAt": "2026-12-10T15:28:06Z"
+            },
+            {
+              "id": "ovumcy",
+              "name": "Ovumcy",
+              "desc": "自托管的经期周期记录应用，追踪经期与症状并预测周期，数据只保留在自己的服务器上。",
+              "license": "AGPL-3.0",
+              "github": "ovumcy/ovumcy-web",
+              "website": "https://ovumcy.com/",
+              "docs": "https://github.com/ovumcy/ovumcy-web",
+              "tags": [
+                "Docker部署",
+                "自托管",
+                "开源免费"
+              ],
+              "addedAt": "2026-12-29",
+              "stars": 162,
+              "pushedAt": "2026-12-29T02:21:44Z"
             }
           ]
         }
@@ -4649,6 +4820,23 @@
               "addedAt": "2026-12-24",
               "stars": 100,
               "pushedAt": "2026-12-28T08:24:59Z"
+            },
+            {
+              "id": "s3-proxy",
+              "name": "s3-proxy",
+              "desc": "面向 S3 兼容存储的认证反代，通过 Basic Auth 或 OIDC 对外暴露存储桶并支持上传与删除。",
+              "license": "Apache-2.0",
+              "github": "oxyno-zeta/s3-proxy",
+              "website": "https://oxyno-zeta.github.io/s3-proxy/",
+              "docs": "https://oxyno-zeta.github.io/s3-proxy/",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "网络"
+              ],
+              "addedAt": "2026-12-29",
+              "stars": 501,
+              "pushedAt": "2026-12-28T22:51:15Z"
             }
           ]
         },
@@ -5913,6 +6101,23 @@
               "addedAt": "2026-12-26",
               "stars": 217,
               "pushedAt": "2026-12-28T04:17:51Z"
+            },
+            {
+              "id": "proxmox-gitops",
+              "name": "Proxmox-GitOps",
+              "desc": "面向 Proxmox VE 的 LXC 容器 IaC 自动化框架，用声明式配置批量创建与维护容器环境。",
+              "license": "MIT",
+              "github": "stevius10/Proxmox-GitOps",
+              "website": "https://github.com/stevius10/Proxmox-GitOps",
+              "docs": "https://github.com/stevius10/Proxmox-GitOps",
+              "tags": [
+                "自托管",
+                "开源免费",
+                "进阶"
+              ],
+              "addedAt": "2026-12-29",
+              "stars": 663,
+              "pushedAt": "2026-12-28T13:39:57Z"
             }
           ]
         },

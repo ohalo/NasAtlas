@@ -770,6 +770,23 @@
             "addedAt": "2026-12-26",
             "stars": 217,
             "pushedAt": "2026-12-28T04:17:51Z"
+          },
+          {
+            "id": "proxmox-gitops",
+            "name": "Proxmox-GitOps",
+            "desc": "面向 Proxmox VE 的 LXC 容器 IaC 自动化框架，用声明式配置批量创建与维护容器环境。",
+            "license": "MIT",
+            "github": "stevius10/Proxmox-GitOps",
+            "website": "https://github.com/stevius10/Proxmox-GitOps",
+            "docs": "https://github.com/stevius10/Proxmox-GitOps",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "进阶"
+            ],
+            "addedAt": "2026-12-29",
+            "stars": 663,
+            "pushedAt": "2026-12-28T13:39:57Z"
           }
         ]
       },
