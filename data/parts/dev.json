@@ -590,6 +590,36 @@
             "addedAt": "2026-12-28",
             "stars": 1491,
             "pushedAt": "2026-12-27T19:54:41Z"
+          },
+          {
+            "id": "cv4pve-autosnap",
+            "name": "cv4pve-autosnap",
+            "desc": "面向 Proxmox VE 的自动快照命令行工具，按标签批量创建虚拟机与容器快照并执行保留策略。",
+            "license": "GPL-3.0",
+            "github": "Corsinvest/cv4pve-autosnap",
+            "tags": [
+              "开源免费",
+              "进阶",
+              "自托管"
+            ],
+            "addedAt": "2026-12-30",
+            "stars": 572,
+            "pushedAt": "2026-12-29T10:14:17Z"
+          },
+          {
+            "id": "score-compose",
+            "name": "score-compose",
+            "desc": "Score 规范的 Docker Compose 参考实现，把平台无关应用描述转为本地可运行配置。",
+            "license": "Apache-2.0",
+            "github": "score-spec/score-compose",
+            "tags": [
+              "开源免费",
+              "云原生",
+              "Docker部署"
+            ],
+            "addedAt": "2026-12-30",
+            "stars": 457,
+            "pushedAt": "2026-12-29T19:44:22Z"
           }
         ]
       },
@@ -787,6 +817,22 @@
             "addedAt": "2026-12-29",
             "stars": 663,
             "pushedAt": "2026-12-28T13:39:57Z"
+          },
+          {
+            "id": "defang",
+            "name": "Defang",
+            "desc": "开源部署命令行工具，把本地 Docker Compose 应用一键发布到主流云平台，简化容器上线流程。",
+            "license": "MIT",
+            "github": "DefangLabs/defang",
+            "website": "https://defang.io",
+            "tags": [
+              "开源免费",
+              "云原生",
+              "Docker部署"
+            ],
+            "addedAt": "2026-12-30",
+            "stars": 172,
+            "pushedAt": "2026-12-30T01:42:21Z"
           }
         ]
       },

@@ -5,9 +5,9 @@
     "slogan": "探索你的 NAS、自托管与开源工具",
     "description": "面向 NAS 玩家、开发者与运维工程师的开源工具导航站。收录自托管应用、数据库、存储、缓存、开发框架、中间件与学习资料，一站式找到你需要的全部工具。",
     "repo": "https://github.com/ohalo/NasAtlas",
-    "total": 396,
+    "total": 404,
     "sectionCount": 8,
-    "updatedAt": "2026-12-29"
+    "updatedAt": "2026-12-30"
   },
   "sections": [
     {
@@ -684,6 +684,39 @@
               "addedAt": "2026-12-29",
               "stars": 205,
               "pushedAt": "2026-12-28T13:50:44Z"
+            },
+            {
+              "id": "oryx",
+              "name": "Oryx (SRS Stack)",
+              "desc": "开源一体化直播视频方案，支持 RTMP、WebRTC、HLS 与 SRT，可在云端或本机自托管搭建直播服务。",
+              "license": "MIT",
+              "github": "ossrs/oryx",
+              "website": "https://ossrs.io/oryx",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "影音",
+                "Docker部署"
+              ],
+              "addedAt": "2026-12-30",
+              "stars": 909,
+              "pushedAt": "2026-12-29T10:52:25Z"
+            },
+            {
+              "id": "vuio",
+              "name": "VuIO",
+              "desc": "Rust 编写的轻量级媒体服务器，把视频、音频与图片串流到 DLNA、Chromecast 和 AirPlay 设备。",
+              "license": "Apache-2.0",
+              "github": "vuiodev/vuio",
+              "tags": [
+                "开源免费",
+                "轻量",
+                "影音",
+                "Docker部署"
+              ],
+              "addedAt": "2026-12-30",
+              "stars": 191,
+              "pushedAt": "2026-12-29T19:40:33Z"
             }
           ]
         },
@@ -984,6 +1017,22 @@
               "addedAt": "2026-12-26",
               "stars": 396,
               "pushedAt": "2026-12-27T23:15:42Z"
+            },
+            {
+              "id": "cue",
+              "name": "Cue",
+              "desc": "国产电影自动入库工具，跟踪豆瓣想看并结合 115 网盘离线下载，把 4K 原盘收进 NAS 私人影院。",
+              "license": "Apache-2.0",
+              "github": "Mukicheung/Cue",
+              "tags": [
+                "国产",
+                "开源免费",
+                "下载",
+                "影音"
+              ],
+              "addedAt": "2026-12-30",
+              "stars": 165,
+              "pushedAt": "2026-12-29T16:32:11Z"
             }
           ]
         },
@@ -2434,6 +2483,23 @@
               "addedAt": "2026-12-28",
               "stars": 210,
               "pushedAt": "2026-12-28T01:05:12Z"
+            },
+            {
+              "id": "sib",
+              "name": "SIB (SIEM in a Box)",
+              "desc": "基于 Falco、VictoriaLogs 与 Grafana 的自托管安全监控栈，用 eBPF 检测主机与容器异常行为。",
+              "license": "Apache-2.0",
+              "github": "matijazezelj/sib",
+              "website": "https://in-a-box-tools.tech",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "监控",
+                "Docker部署"
+              ],
+              "addedAt": "2026-12-30",
+              "stars": 101,
+              "pushedAt": "2026-12-29T16:07:30Z"
             }
           ]
         },
@@ -4145,6 +4211,20 @@
               "addedAt": "2026-12-29",
               "stars": 162,
               "pushedAt": "2026-12-29T03:58:46Z"
+            },
+            {
+              "id": "localdoc",
+              "name": "LocalDoc",
+              "desc": "单文件离线 PDF 与图片工具箱，提供批量打码脱敏、元数据检查、合同比对、合并与拆分等功能。",
+              "license": "MIT",
+              "github": "liuguowei4/LocalDoc",
+              "tags": [
+                "开源免费",
+                "轻量"
+              ],
+              "addedAt": "2026-12-30",
+              "stars": 424,
+              "pushedAt": "2026-12-30T01:45:24Z"
             }
           ]
         }
@@ -5921,6 +6001,36 @@
               "addedAt": "2026-12-28",
               "stars": 1491,
               "pushedAt": "2026-12-27T19:54:41Z"
+            },
+            {
+              "id": "cv4pve-autosnap",
+              "name": "cv4pve-autosnap",
+              "desc": "面向 Proxmox VE 的自动快照命令行工具，按标签批量创建虚拟机与容器快照并执行保留策略。",
+              "license": "GPL-3.0",
+              "github": "Corsinvest/cv4pve-autosnap",
+              "tags": [
+                "开源免费",
+                "进阶",
+                "自托管"
+              ],
+              "addedAt": "2026-12-30",
+              "stars": 572,
+              "pushedAt": "2026-12-29T10:14:17Z"
+            },
+            {
+              "id": "score-compose",
+              "name": "score-compose",
+              "desc": "Score 规范的 Docker Compose 参考实现，把平台无关应用描述转为本地可运行配置。",
+              "license": "Apache-2.0",
+              "github": "score-spec/score-compose",
+              "tags": [
+                "开源免费",
+                "云原生",
+                "Docker部署"
+              ],
+              "addedAt": "2026-12-30",
+              "stars": 457,
+              "pushedAt": "2026-12-29T19:44:22Z"
             }
           ]
         },
@@ -6118,6 +6228,22 @@
               "addedAt": "2026-12-29",
               "stars": 663,
               "pushedAt": "2026-12-28T13:39:57Z"
+            },
+            {
+              "id": "defang",
+              "name": "Defang",
+              "desc": "开源部署命令行工具，把本地 Docker Compose 应用一键发布到主流云平台，简化容器上线流程。",
+              "license": "MIT",
+              "github": "DefangLabs/defang",
+              "website": "https://defang.io",
+              "tags": [
+                "开源免费",
+                "云原生",
+                "Docker部署"
+              ],
+              "addedAt": "2026-12-30",
+              "stars": 172,
+              "pushedAt": "2026-12-30T01:42:21Z"
             }
           ]
         },
