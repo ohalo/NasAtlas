@@ -5,9 +5,9 @@
     "slogan": "探索你的 NAS、自托管与开源工具",
     "description": "面向 NAS 玩家、开发者与运维工程师的开源工具导航站。收录自托管应用、数据库、存储、缓存、开发框架、中间件与学习资料，一站式找到你需要的全部工具。",
     "repo": "https://github.com/ohalo/NasAtlas",
-    "total": 404,
+    "total": 411,
     "sectionCount": 8,
-    "updatedAt": "2026-12-30"
+    "updatedAt": "2026-12-31"
   },
   "sections": [
     {
@@ -1033,6 +1033,23 @@
               "addedAt": "2026-12-30",
               "stars": 236,
               "pushedAt": "2026-12-29T16:32:11Z"
+            },
+            {
+              "id": "haul",
+              "name": "Haul",
+              "desc": "自托管网盘文件下载管理器，作为 JDownloader 的无界面替代，支持网盘插件与自动解压。",
+              "license": "AGPL-3.0",
+              "github": "firsttris/haul",
+              "website": "https://github.com/firsttris/haul",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "自托管",
+                "下载"
+              ],
+              "addedAt": "2026-12-31",
+              "stars": 52,
+              "pushedAt": "2026-12-31T02:37:32Z"
             }
           ]
         },
@@ -2500,6 +2517,23 @@
               "addedAt": "2026-12-30",
               "stars": 101,
               "pushedAt": "2026-12-30T07:24:48Z"
+            },
+            {
+              "id": "tori-cli",
+              "name": "Tori CLI",
+              "desc": "单二进制 Docker 服务器监控终端工具，通过 SSH 获取指标、日志与告警，无需开放端口。",
+              "license": "MIT",
+              "github": "thobiasn/tori-cli",
+              "website": "https://github.com/thobiasn/tori-cli",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "轻量",
+                "监控"
+              ],
+              "addedAt": "2026-12-31",
+              "stars": 322,
+              "pushedAt": "2026-12-30T00:51:36Z"
             }
           ]
         },
@@ -3214,6 +3248,37 @@
               "addedAt": "2026-12-29",
               "stars": 321,
               "pushedAt": "2026-12-14T08:41:35Z"
+            },
+            {
+              "id": "simplerelay",
+              "name": "SimpleRelay",
+              "desc": "自托管 SMTP 中继服务，提供 Web 管理面板、DNS 校验与按发件人控制访问权限。",
+              "github": "toinbox/simplerelay",
+              "website": "https://github.com/toinbox/simplerelay",
+              "tags": [
+                "Docker部署",
+                "自托管",
+                "网络"
+              ],
+              "addedAt": "2026-12-31",
+              "stars": 194,
+              "pushedAt": "2026-12-30T18:45:46Z"
+            },
+            {
+              "id": "oonfeewrt",
+              "name": "oonfeeWRT",
+              "desc": "面向 OpenWrt 的自托管集中控制器，把多台原厂固件路由器统一纳管并配置。",
+              "license": "Apache-2.0",
+              "github": "aiden0rchad/oonfeeWRT",
+              "website": "https://github.com/aiden0rchad/oonfeeWRT",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "网络"
+              ],
+              "addedAt": "2026-12-31",
+              "stars": 85,
+              "pushedAt": "2026-12-31T02:32:59Z"
             }
           ]
         },
@@ -4225,6 +4290,39 @@
               "addedAt": "2026-12-30",
               "stars": 435,
               "pushedAt": "2026-12-30T08:30:55Z"
+            },
+            {
+              "id": "freelingo",
+              "name": "FreeLingo",
+              "desc": "开源自托管的 AI 语言学习平台，支持本地或云端模型、AI 家教、语音对话与间隔重复记忆。",
+              "license": "AGPL-3.0",
+              "github": "artcc/freelingo",
+              "website": "https://github.com/artcc/freelingo",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "AI相关"
+              ],
+              "addedAt": "2026-12-31",
+              "stars": 415,
+              "pushedAt": "2026-12-30T17:28:04Z"
+            },
+            {
+              "id": "krss",
+              "name": "Krss",
+              "desc": "自托管 RSS 阅读器，单二进制加 SQLite 开箱即用，内置 AI 摘要翻译与规则引擎。",
+              "license": "GPL-2.0",
+              "github": "kue02/Krss",
+              "website": "https://github.com/kue02/Krss",
+              "tags": [
+                "国产",
+                "开源免费",
+                "自托管",
+                "AI相关"
+              ],
+              "addedAt": "2026-12-31",
+              "stars": 181,
+              "pushedAt": "2026-12-31T02:22:04Z"
             }
           ]
         }
@@ -6444,6 +6542,23 @@
               "addedAt": "2026-12-28",
               "stars": 117,
               "pushedAt": "2026-12-30T06:47:31Z"
+            },
+            {
+              "id": "pipewright",
+              "name": "PipeWright",
+              "desc": "轻量自托管的 CI/CD、部署与运维一体化平台，单二进制零依赖即可运行。",
+              "license": "MIT",
+              "github": "huangchengsir/pipewright",
+              "website": "https://github.com/huangchengsir/pipewright",
+              "tags": [
+                "国产",
+                "开源免费",
+                "自托管",
+                "轻量"
+              ],
+              "addedAt": "2026-12-31",
+              "stars": 185,
+              "pushedAt": "2026-12-31T01:35:45Z"
             }
           ]
         },

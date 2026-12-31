@@ -1031,6 +1031,23 @@
             "addedAt": "2026-12-28",
             "stars": 117,
             "pushedAt": "2026-12-30T06:47:31Z"
+          },
+          {
+            "id": "pipewright",
+            "name": "PipeWright",
+            "desc": "轻量自托管的 CI/CD、部署与运维一体化平台，单二进制零依赖即可运行。",
+            "license": "MIT",
+            "github": "huangchengsir/pipewright",
+            "website": "https://github.com/huangchengsir/pipewright",
+            "tags": [
+              "国产",
+              "开源免费",
+              "自托管",
+              "轻量"
+            ],
+            "addedAt": "2026-12-31",
+            "stars": 185,
+            "pushedAt": "2026-12-31T01:35:45Z"
           }
         ]
       },
