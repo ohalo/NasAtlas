@@ -118,6 +118,23 @@
             "stars": 59609,
             "pushedAt": "2026-12-31T08:54:46Z",
             "addedAt": "2026-12-03"
+          },
+          {
+            "id": "open-geocode",
+            "name": "open-geocode",
+            "desc": "纯 Rust 编写的轻量自托管地理编码引擎，基于 OpenStreetMap 数据提供正反向地址检索。",
+            "license": "Apache-2.0",
+            "github": "open-geocode-rs/open-geocode",
+            "website": "https://github.com/open-geocode-rs/open-geocode",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "高性能",
+              "后端"
+            ],
+            "addedAt": "2027-01-01",
+            "stars": 146,
+            "pushedAt": "2027-01-01T02:00:41Z"
           }
         ]
       },
@@ -620,6 +637,21 @@
             "addedAt": "2026-12-30",
             "stars": 457,
             "pushedAt": "2026-12-29T19:44:22Z"
+          },
+          {
+            "id": "dpad",
+            "name": "dpad",
+            "desc": "面向 Docker 与 Podman 的终端界面和命令行工具，集中管理容器状态、统计信息与日志。",
+            "license": "GPL-3.0",
+            "github": "spar/dpad",
+            "website": "https://github.com/spar/dpad",
+            "tags": [
+              "开源免费",
+              "Docker部署"
+            ],
+            "addedAt": "2027-01-01",
+            "stars": 127,
+            "pushedAt": "2026-12-31T23:10:03Z"
           }
         ]
       },

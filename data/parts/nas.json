@@ -702,6 +702,22 @@
             "addedAt": "2026-12-30",
             "stars": 191,
             "pushedAt": "2026-12-29T19:40:33Z"
+          },
+          {
+            "id": "scrob",
+            "name": "Scrob",
+            "desc": "自托管观影记录应用，同步 Jellyfin、Plex 与 Emby 片库，追踪观看历史、评分和个人片单。",
+            "license": "GPL-3.0",
+            "github": "ellite/scrob",
+            "website": "https://github.com/ellite/scrob",
+            "tags": [
+              "自托管",
+              "影音",
+              "Docker部署"
+            ],
+            "addedAt": "2027-01-01",
+            "stars": 656,
+            "pushedAt": "2027-01-01T00:00:47Z"
           }
         ]
       },
@@ -1035,6 +1051,40 @@
             "addedAt": "2026-12-31",
             "stars": 53,
             "pushedAt": "2026-12-31T08:36:06Z"
+          },
+          {
+            "id": "reaparr",
+            "name": "Reaparr",
+            "desc": "自托管 Plex 媒体拉取工具，可从其他 Plex 服务器把影片同步到本机并集成 Sonarr 与 Radarr。",
+            "license": "GPL-3.0",
+            "github": "Reaparr/Reaparr",
+            "website": "https://github.com/Reaparr/Reaparr",
+            "tags": [
+              "自托管",
+              "下载",
+              "影音",
+              "Docker部署"
+            ],
+            "addedAt": "2027-01-01",
+            "stars": 707,
+            "pushedAt": "2027-01-01T00:43:31Z"
+          },
+          {
+            "id": "tapedeck",
+            "name": "tapedeck",
+            "desc": "自托管直播录制工具，自动录制 Twitch、YouTube 与 Kick 直播并保留聊天回放与媒体库。",
+            "license": "MIT",
+            "github": "Mindus1/tapedeck",
+            "website": "https://github.com/Mindus1/tapedeck",
+            "tags": [
+              "自托管",
+              "下载",
+              "Docker部署",
+              "影音"
+            ],
+            "addedAt": "2027-01-01",
+            "stars": 70,
+            "pushedAt": "2027-01-01T02:34:30Z"
           }
         ]
       },
@@ -1888,6 +1938,23 @@
             "addedAt": "2026-12-16",
             "stars": 1153,
             "pushedAt": "2026-12-28T08:03:35Z"
+          },
+          {
+            "id": "curio",
+            "name": "Curio",
+            "desc": "本地优先的数字资产管理应用，支持桌面与 Docker 自托管 Web 访问，整理图片、视频、文档与 3D 模型。",
+            "license": "GPL-3.0",
+            "github": "Erehr/curio",
+            "website": "https://github.com/Erehr/curio",
+            "tags": [
+              "自托管",
+              "相册",
+              "Docker部署",
+              "开源免费"
+            ],
+            "addedAt": "2027-01-01",
+            "stars": 88,
+            "pushedAt": "2027-01-01T01:47:00Z"
           }
         ]
       },
@@ -2517,6 +2584,21 @@
             "addedAt": "2026-12-31",
             "stars": 322,
             "pushedAt": "2026-12-30T00:51:36Z"
+          },
+          {
+            "id": "github-release-monitor",
+            "name": "GitHub Release Monitor",
+            "desc": "自托管代码仓库 Release 监控工具，支持 GitHub、GitLab 与 Codeberg 并推送通知。",
+            "github": "iamspido/github-release-monitor",
+            "website": "https://github.com/iamspido/github-release-monitor",
+            "tags": [
+              "自托管",
+              "监控",
+              "开源免费"
+            ],
+            "addedAt": "2027-01-01",
+            "stars": 462,
+            "pushedAt": "2026-12-31T13:59:23Z"
           }
         ]
       },
@@ -3262,6 +3344,39 @@
             "addedAt": "2026-12-31",
             "stars": 85,
             "pushedAt": "2026-12-31T03:06:18Z"
+          },
+          {
+            "id": "xfrpc",
+            "name": "xfrpc",
+            "desc": "C 语言实现的轻量级 FRP 客户端，兼容 frps，面向 OpenWRT 与物联网设备提供内网穿透。",
+            "license": "GPL-3.0",
+            "github": "liudf0716/xfrpc",
+            "website": "https://github.com/liudf0716/xfrpc",
+            "tags": [
+              "国产",
+              "开源免费",
+              "网络",
+              "轻量"
+            ],
+            "addedAt": "2027-01-01",
+            "stars": 866,
+            "pushedAt": "2026-12-31T05:48:47Z"
+          },
+          {
+            "id": "go-avahi-cname",
+            "name": "go-avahi-cname",
+            "desc": "轻量 mDNS 子域名发布工具，为局域网内的机器附加多个易记别名，适配 homelab 环境。",
+            "license": "MIT",
+            "github": "grishy/go-avahi-cname",
+            "website": "https://github.com/grishy/go-avahi-cname",
+            "tags": [
+              "开源免费",
+              "网络",
+              "轻量"
+            ],
+            "addedAt": "2027-01-01",
+            "stars": 128,
+            "pushedAt": "2026-12-31T05:51:50Z"
           }
         ]
       },
@@ -4304,6 +4419,88 @@
             "addedAt": "2026-12-31",
             "stars": 181,
             "pushedAt": "2026-12-31T02:22:04Z"
+          },
+          {
+            "id": "bento",
+            "name": "Bento",
+            "desc": "开源自托管单文件办公套件，把文档、表格与演示等办公能力打包进一个文件里离线使用。",
+            "license": "MIT",
+            "github": "nyblnet/bento",
+            "website": "https://github.com/nyblnet/bento",
+            "tags": [
+              "开源免费",
+              "自托管",
+              "轻量"
+            ],
+            "addedAt": "2027-01-01",
+            "stars": 5964,
+            "pushedAt": "2027-01-01T02:27:28Z"
+          },
+          {
+            "id": "tracktor",
+            "name": "Tracktor",
+            "desc": "自托管车辆管理应用，记录加油、保养、保险与年检信息并到期提醒，基于 SvelteKit 与 SQLite。",
+            "license": "MIT",
+            "github": "javedh-dev/tracktor",
+            "website": "https://github.com/javedh-dev/tracktor",
+            "tags": [
+              "自托管",
+              "开源免费"
+            ],
+            "addedAt": "2027-01-01",
+            "stars": 1059,
+            "pushedAt": "2026-12-31T17:04:47Z"
+          },
+          {
+            "id": "linkbreeze",
+            "name": "LinkBreeze",
+            "desc": "自托管的 Linktree 替代服务，支持多页面链接聚合、隐私统计与从竞品快速导入。",
+            "license": "MIT",
+            "github": "OmniRise/LinkBreeze",
+            "website": "https://github.com/OmniRise/LinkBreeze",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "轻量",
+              "Docker部署"
+            ],
+            "addedAt": "2027-01-01",
+            "stars": 293,
+            "pushedAt": "2027-01-01T00:56:58Z"
+          },
+          {
+            "id": "go-wind-cms",
+            "name": "go-wind-cms",
+            "desc": "基于 Go 的自托管 AI 内容中心与多渠道发布平台，支持实时协作编辑、RAG 检索与多平台分发。",
+            "license": "MIT",
+            "github": "tx7do/go-wind-cms",
+            "website": "https://github.com/tx7do/go-wind-cms",
+            "tags": [
+              "自托管",
+              "开源免费",
+              "AI相关",
+              "后端"
+            ],
+            "addedAt": "2027-01-01",
+            "stars": 233,
+            "pushedAt": "2027-01-01T01:59:06Z"
+          },
+          {
+            "id": "docker-chatgpt",
+            "name": "docker-chatgpt",
+            "desc": "不足 10MB 的一键自托管 ChatGPT 网页客户端，可接入多种数据源与非 OpenAI 模型。",
+            "license": "WTFPL",
+            "github": "soulteary/docker-chatgpt",
+            "website": "https://github.com/soulteary/docker-chatgpt",
+            "tags": [
+              "自托管",
+              "AI相关",
+              "轻量",
+              "Docker部署"
+            ],
+            "addedAt": "2027-01-01",
+            "stars": 141,
+            "pushedAt": "2027-01-01T02:16:30Z"
           }
         ]
       }
