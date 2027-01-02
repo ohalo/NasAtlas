@@ -169,6 +169,22 @@
             "stars": 35630,
             "pushedAt": "2027-01-01T08:55:02Z",
             "addedAt": "2026-12-22"
+          },
+          {
+            "id": "webduck",
+            "name": "WebDuck",
+            "desc": "自托管 DuckDB 即服务，提供 REST API 与 Web 管理界面，方便在自有服务器做数据分析。",
+            "github": "autumoswitzerland/Webduck",
+            "website": "https://webduck.autumo.ch",
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "自托管"
+            ],
+            "stars": 57,
+            "pushedAt": "2027-01-02T02:10:09Z",
+            "license": "AGPL-3.0",
+            "addedAt": "2027-01-02"
           }
         ]
       },

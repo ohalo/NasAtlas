@@ -5,9 +5,9 @@
     "slogan": "探索你的 NAS、自托管与开源工具",
     "description": "面向 NAS 玩家、开发者与运维工程师的开源工具导航站。收录自托管应用、数据库、存储、缓存、开发框架、中间件与学习资料，一站式找到你需要的全部工具。",
     "repo": "https://github.com/ohalo/NasAtlas",
-    "total": 425,
+    "total": 432,
     "sectionCount": 8,
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
   },
   "sections": [
     {
@@ -733,6 +733,40 @@
               "addedAt": "2027-01-01",
               "stars": 656,
               "pushedAt": "2027-01-01T00:00:47Z"
+            },
+            {
+              "id": "trackferry",
+              "name": "TrackFerry",
+              "desc": "开源家庭音乐中枢，优先播放飞牛 NAS 本地曲库并对接小爱音箱等设备，支持跨设备续播。",
+              "github": "madrays/trackferry",
+              "website": "https://github.com/madrays/trackferry",
+              "tags": [
+                "国产",
+                "开源免费",
+                "自托管",
+                "影音"
+              ],
+              "stars": 608,
+              "pushedAt": "2027-01-01T19:51:53Z",
+              "license": "MIT",
+              "addedAt": "2027-01-02"
+            },
+            {
+              "id": "medialyze",
+              "name": "MediaLyze",
+              "desc": "自托管媒体库分析工具，用 ffprobe 扫描影音与有声书的技术元数据、画质评分并支持安全转码。",
+              "github": "frederikemmer/MediaLyze",
+              "website": "https://www.medialyze.app",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "自托管",
+                "影音"
+              ],
+              "stars": 518,
+              "pushedAt": "2027-01-02T01:46:53Z",
+              "license": "AGPL-3.0",
+              "addedAt": "2027-01-02"
             }
           ]
         },
@@ -4520,6 +4554,38 @@
               "addedAt": "2027-01-01",
               "stars": 141,
               "pushedAt": "2027-01-01T02:16:30Z"
+            },
+            {
+              "id": "textbee",
+              "name": "textbee",
+              "desc": "开源自托管短信网关，把安卓手机变成短信 API，通过 REST、Webhook 与 MCP 收发短信。",
+              "github": "textbee/textbee",
+              "website": "https://textbee.dev",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "轻量"
+              ],
+              "stars": 3484,
+              "pushedAt": "2027-01-02T02:28:04Z",
+              "license": "AGPL-3.0",
+              "addedAt": "2027-01-02"
+            },
+            {
+              "id": "spacebin",
+              "name": "Spacebin",
+              "desc": "Go 编写的自托管 Pastebin 服务，用于分享文本、笔记与代码片段，注重稳定与易维护。",
+              "github": "lukewhrit/spacebin",
+              "website": "https://spaceb.in",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "轻量"
+              ],
+              "stars": 170,
+              "pushedAt": "2027-01-02T02:21:22Z",
+              "license": "Apache-2.0",
+              "addedAt": "2027-01-02"
             }
           ]
         }
@@ -4697,6 +4763,22 @@
               "stars": 35630,
               "pushedAt": "2027-01-01T08:55:02Z",
               "addedAt": "2026-12-22"
+            },
+            {
+              "id": "webduck",
+              "name": "WebDuck",
+              "desc": "自托管 DuckDB 即服务，提供 REST API 与 Web 管理界面，方便在自有服务器做数据分析。",
+              "github": "autumoswitzerland/Webduck",
+              "website": "https://webduck.autumo.ch",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "自托管"
+              ],
+              "stars": 57,
+              "pushedAt": "2027-01-02T02:10:09Z",
+              "license": "AGPL-3.0",
+              "addedAt": "2027-01-02"
             }
           ]
         },
@@ -6358,6 +6440,22 @@
               "addedAt": "2027-01-01",
               "stars": 130,
               "pushedAt": "2027-01-01T05:50:51Z"
+            },
+            {
+              "id": "pbs-plus",
+              "name": "PBS Plus",
+              "desc": "Proxmox Backup Server 扩展服务，补足文件级备份恢复、数据库备份、FUSE 挂载与磁带迁移能力。",
+              "github": "pbs-plus/pbs-plus",
+              "website": "https://github.com/pbs-plus/pbs-plus",
+              "tags": [
+                "开源免费",
+                "自托管",
+                "进阶"
+              ],
+              "stars": 106,
+              "pushedAt": "2027-01-01T02:02:44Z",
+              "license": "MIT",
+              "addedAt": "2027-01-02"
             }
           ]
         },
@@ -6571,6 +6669,22 @@
               "addedAt": "2026-12-30",
               "stars": 172,
               "pushedAt": "2026-12-30T06:09:32Z"
+            },
+            {
+              "id": "serverkit",
+              "name": "ServerKit",
+              "desc": "轻量现代服务器控制面板，用于部署管理 VPS 上的 Web 应用、数据库、Docker 容器与安全策略。",
+              "github": "jhd3197/ServerKit",
+              "website": "https://github.com/jhd3197/ServerKit",
+              "tags": [
+                "Docker部署",
+                "开源免费",
+                "自托管"
+              ],
+              "stars": 1918,
+              "pushedAt": "2026-12-31T00:32:26Z",
+              "license": "MIT",
+              "addedAt": "2027-01-02"
             }
           ]
         },

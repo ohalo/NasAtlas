@@ -718,6 +718,40 @@
             "addedAt": "2027-01-01",
             "stars": 656,
             "pushedAt": "2027-01-01T00:00:47Z"
+          },
+          {
+            "id": "trackferry",
+            "name": "TrackFerry",
+            "desc": "开源家庭音乐中枢，优先播放飞牛 NAS 本地曲库并对接小爱音箱等设备，支持跨设备续播。",
+            "github": "madrays/trackferry",
+            "website": "https://github.com/madrays/trackferry",
+            "tags": [
+              "国产",
+              "开源免费",
+              "自托管",
+              "影音"
+            ],
+            "stars": 608,
+            "pushedAt": "2027-01-01T19:51:53Z",
+            "license": "MIT",
+            "addedAt": "2027-01-02"
+          },
+          {
+            "id": "medialyze",
+            "name": "MediaLyze",
+            "desc": "自托管媒体库分析工具，用 ffprobe 扫描影音与有声书的技术元数据、画质评分并支持安全转码。",
+            "github": "frederikemmer/MediaLyze",
+            "website": "https://www.medialyze.app",
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "自托管",
+              "影音"
+            ],
+            "stars": 518,
+            "pushedAt": "2027-01-02T01:46:53Z",
+            "license": "AGPL-3.0",
+            "addedAt": "2027-01-02"
           }
         ]
       },
@@ -4501,6 +4535,38 @@
             "addedAt": "2027-01-01",
             "stars": 141,
             "pushedAt": "2027-01-01T02:16:30Z"
+          },
+          {
+            "id": "textbee",
+            "name": "textbee",
+            "desc": "开源自托管短信网关，把安卓手机变成短信 API，通过 REST、Webhook 与 MCP 收发短信。",
+            "github": "textbee/textbee",
+            "website": "https://textbee.dev",
+            "tags": [
+              "开源免费",
+              "自托管",
+              "轻量"
+            ],
+            "stars": 3484,
+            "pushedAt": "2027-01-02T02:28:04Z",
+            "license": "AGPL-3.0",
+            "addedAt": "2027-01-02"
+          },
+          {
+            "id": "spacebin",
+            "name": "Spacebin",
+            "desc": "Go 编写的自托管 Pastebin 服务，用于分享文本、笔记与代码片段，注重稳定与易维护。",
+            "github": "lukewhrit/spacebin",
+            "website": "https://spaceb.in",
+            "tags": [
+              "开源免费",
+              "自托管",
+              "轻量"
+            ],
+            "stars": 170,
+            "pushedAt": "2027-01-02T02:21:22Z",
+            "license": "Apache-2.0",
+            "addedAt": "2027-01-02"
           }
         ]
       }

@@ -652,6 +652,22 @@
             "addedAt": "2027-01-01",
             "stars": 130,
             "pushedAt": "2027-01-01T05:50:51Z"
+          },
+          {
+            "id": "pbs-plus",
+            "name": "PBS Plus",
+            "desc": "Proxmox Backup Server 扩展服务，补足文件级备份恢复、数据库备份、FUSE 挂载与磁带迁移能力。",
+            "github": "pbs-plus/pbs-plus",
+            "website": "https://github.com/pbs-plus/pbs-plus",
+            "tags": [
+              "开源免费",
+              "自托管",
+              "进阶"
+            ],
+            "stars": 106,
+            "pushedAt": "2027-01-01T02:02:44Z",
+            "license": "MIT",
+            "addedAt": "2027-01-02"
           }
         ]
       },
@@ -865,6 +881,22 @@
             "addedAt": "2026-12-30",
             "stars": 172,
             "pushedAt": "2026-12-30T06:09:32Z"
+          },
+          {
+            "id": "serverkit",
+            "name": "ServerKit",
+            "desc": "轻量现代服务器控制面板，用于部署管理 VPS 上的 Web 应用、数据库、Docker 容器与安全策略。",
+            "github": "jhd3197/ServerKit",
+            "website": "https://github.com/jhd3197/ServerKit",
+            "tags": [
+              "Docker部署",
+              "开源免费",
+              "自托管"
+            ],
+            "stars": 1918,
+            "pushedAt": "2026-12-31T00:32:26Z",
+            "license": "MIT",
+            "addedAt": "2027-01-02"
           }
         ]
       },
